@@ -6,8 +6,11 @@
 |**Filename**
 |`version.dll` (with `dxgi.dll` & `winmm.dll` FG swapchain crashing the game)
 
-|**Tested With**
-|-
+|**OS**
+|Windows
+
+|**GPU**
+|NVidia
 
 |**SR-Settings**
 |-
