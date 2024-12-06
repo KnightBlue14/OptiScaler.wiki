@@ -7,7 +7,10 @@
 |**Filename**
 |-
 
-|**Tested With**
+|**OS**
+|-
+
+|**GPU**
 |-
 
 |**SR-Settings**
