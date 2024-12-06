@@ -20,7 +20,7 @@
 
 |**Known Issues**
 a|
-- With `dxgi.dll` & `winmm.dll` when using FG swapchain game is crashing +
+- With `dxgi.dll` & `winmm.dll` when using FG swapchain game is crashing
 - To be able to use DLSS Presets need to set `UseGenericAppIdWithDlss=true`
 
 |**Notes**
