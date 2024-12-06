@@ -4,7 +4,7 @@
 |v0.7.0-pre71 
 
 |**Filename**
-|`version.dll` (with `dxgi.dll` & `winmm.dll` FG swapchain crashing the game)
+|`version.dll` 
 
 |**OS**
 |Windows
@@ -19,7 +19,7 @@
 |-
 
 |**Known Issues**
-|-
+|With `dxgi.dll` & `winmm.dll` when using FG swapchain game is crashing 
 
 |**Notes**
 |-
