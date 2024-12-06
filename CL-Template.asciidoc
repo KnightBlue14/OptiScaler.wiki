@@ -67,7 +67,7 @@ a|
 
 |**FG-Settings**
 a|
-Settings neededed for FrameGen, for example:
+.Settings neededed for FrameGen, for example:
 * `HighPriority=true`
 * `AllowAsync=false`
 
