@@ -15,6 +15,9 @@
 |**FG-Settings**
 |-
 
+|**Known Issues**
+|-
+
 |**Notes**
 |-
 |=== 
