@@ -47,7 +47,7 @@
 |Settings suggested for OptiScaler to work correctly, for example `ColorResourceBarrier=4`, `OverlayMenu=false`, etc.
 
 |**FG-Settings**
-|Settings neededed for FrameGen, for example `HighPriority=true`, `AllowAsync=false`, ` etc.
+|Settings neededed for FrameGen, for example `HighPriority=true`, `AllowAsync=false`, etc.
 
 |**Known Issues**
 |With FG crosshair flickers, need to use `Capture List`, etc.
