@@ -10,9 +10,9 @@
 |Windows
 
 |**GPU**
-|NVidia
+|Nvidia
 
-|**SR-Settings**
+|**Settings**
 |-
 
 |**FG-Settings**
