@@ -24,6 +24,9 @@
 
 |**Notes**
 |-
+
+|**Reported By**
+|-
 |=== 
 ```
 
@@ -82,4 +85,7 @@ a|
 .For example:
 * Videos have flickering
 * To prevent shimmer use XeSS is possible
+
+|**Reported By**
+|-
 |=== 
