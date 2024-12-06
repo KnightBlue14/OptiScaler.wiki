@@ -1,1 +1,1 @@
-Welcome to the OptiScaler wiki!
+Welcome to the OptiScaler compatability wiki!
