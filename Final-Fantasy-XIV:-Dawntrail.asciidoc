@@ -1,0 +1,65 @@
+[cols="1,1"]
+|===
+|**Version**
+|v0.6.8-pre4
+
+|**Filename**
+|`winmm.dll`
+
+|**OS**
+|Windows
+
+|**GPU**
+|Nvidia
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* OptiScaler needs to be injected as `winmm.dll`, it crashes as anything else
+* Changes to the resolution scale require a game restart to apply.
+
+|**Notes**
+|-
+
+|**Reported By**
+|Maple
+|=== 
+
+---
+
+[cols="1,1"]
+|===
+|**Version**
+|v0.6.8-pre4
+
+|**Filename**
+|`winmm.dll`
+
+|**OS**
+|Linux/Steam Deck
+
+|**GPU**
+|AMD
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* OptiScaler needs to be injected as `winmm.dll`, it crashes as anything else
+* Changes to the resolution scale require a game restart to apply.
+
+|**Notes**
+|-
+
+|**Reported By**
+|Maple
+|=== 
