@@ -28,7 +28,7 @@ a|* Some ghosting between colors and grayscale, this varies with chosen DLSS pre
 |Notes
 a|When testing with ingame settings High, LOD and TLOD 150 - Frametime: 10.50ms, 94 fps landed in Valletta harbor. Res 2293x960 upscaled to 3440x1440  DLSS Ultra Quality: 12.10ms 82fps)
 
-Can be downloaded from link:https://flightsim.to/file/85872/optiscaler-framegeneration-and-dlss-preset-change-on-the-fly[flightsim.to] too.
+Can be downloaded from link:https://flightsim.to/file/85872/optiscaler-framegeneration-and-dlss-preset-change-on-the-fly[flightsim.to].
 
 |Reported By
 |Spiffle
