@@ -1,10 +1,11 @@
 [Template](CL-Template) for entries
 
+## D
+[Dead Space Remastered](Dead-Space-Remastered)  
+[DOOM Eternal](DOOM-Eternal)
+
 ## F
 [Final Fantasy XIV: Dawntrail](https://github.com/cdozdil/OptiScaler/wiki/Final-Fantasy-XIV:-Dawntrail)
-
-## D
-[Dead Space Remastered](Dead-Space-Remastered)
 
 ## G
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
