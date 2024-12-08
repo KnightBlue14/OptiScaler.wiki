@@ -5,7 +5,7 @@
 [DOOM Eternal](DOOM-Eternal)
 
 ## F
-[Final Fantasy XIV: Dawntrail](Final-Fantasy-XIV:-Dawntrail)
+[Final Fantasy XIV: Dawntrail](https://github.com/cdozdil/OptiScaler/wiki/Final-Fantasy-XIV:-Dawntrail)
 
 ## G
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
