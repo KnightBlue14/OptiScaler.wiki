@@ -1,0 +1,30 @@
+[cols="1,1"]
+|===
+|**Version**
+|v0.7.0-pre71
+
+|**Filename**
+|`winhttp.dll`
+
+|**OS**
+|Windows
+
+|**GPU**
+|AMD
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|Sandbox mode is not working with latest patches
+
+|**Notes**
+|Needs Goghor's link:https://www.nexusmods.com/doometernal/mods/1170[DLSS Unlocker]
+
+
+|**Reported By**
+|Apricorum & bluestang
+|=== 
