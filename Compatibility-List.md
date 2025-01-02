@@ -19,5 +19,6 @@
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)
 
 ## T
+[The Talos Principle 2](The-Talos-Principle-2)  
 [The Callisto Protocol](The-Callisto-Protocol)  
 [Thymesia](Thymesia)
