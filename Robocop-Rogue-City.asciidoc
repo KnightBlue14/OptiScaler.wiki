@@ -25,7 +25,7 @@
 |Native coupled FSR 3.0 FG doesn't play well with Optiscaler inputs (not smooth, drunken feeling)
 
 |**Notes**
-|-
+|FSR2 hooking works
 
 |**Reported By**
 |RazzerBrazzer
