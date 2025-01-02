@@ -15,6 +15,9 @@
 ## M
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
 
+## R
+[Robocop Rogue City](Robocop-Rogue-City)
+
 ## S
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)
 
