@@ -13,6 +13,9 @@
 ## M
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
 
+## S
+[Silent Hill 2 Remake](Silent-Hill-2-Remake)
+
 ## T
 [The Callisto Protocol](The-Callisto-Protocol)  
 [Thymesia](Thymesia)
