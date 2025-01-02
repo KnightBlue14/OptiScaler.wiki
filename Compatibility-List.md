@@ -9,6 +9,7 @@
 [Forgive me Father 2](Forgive-me-Father-2)
 
 ## G
+[God of War Ragnarok](God-of-War-Ragnarok)  
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
 
 ## M
