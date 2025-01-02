@@ -6,6 +6,7 @@
 
 ## F
 [Final Fantasy XIV: Dawntrail](https://github.com/cdozdil/OptiScaler/wiki/Final-Fantasy-XIV:-Dawntrail)
+[Forgive me Father 2](Forgive-me-Father-2)
 
 ## G
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
