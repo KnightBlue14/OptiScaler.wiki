@@ -13,6 +13,9 @@
 |**GPU**
 |-
 
+|**Inputs**
+|-
+
 |**Settings**
 |-
 
@@ -61,6 +64,15 @@ a|
 * AMD
 * Nvidia
 * Intel
+
+|**Inputs**
+a|
+.For example:
+* DLSS
+* XeSS
+* FSR2
+* FSR3
+* FSR3.1/FFX
 
 |**Settings**
 a|
