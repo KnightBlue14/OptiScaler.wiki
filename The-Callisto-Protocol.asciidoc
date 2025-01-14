@@ -28,5 +28,5 @@
 |Everything works properly
 
 |**Reported By**
-|RazzerBrazzer
+|TheRazerMD
 |=== 
