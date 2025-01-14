@@ -28,5 +28,5 @@
 |FSR2 hooking works
 
 |**Reported By**
-|RazzerBrazzer
+|TheRazerMD
 |=== 
