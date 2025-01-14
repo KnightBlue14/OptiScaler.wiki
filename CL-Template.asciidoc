@@ -1,3 +1,5 @@
+Entry document format is **`AsciiDoc`**
+
 ```
 [cols="1,1"]
 |===
