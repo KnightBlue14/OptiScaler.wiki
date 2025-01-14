@@ -12,6 +12,9 @@
 [God of War Ragnarok](God-of-War-Ragnarok)  
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
 
+## H
+[Hogwarts Legacy](Hogwarts-Legacy)
+
 ## M
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
 
