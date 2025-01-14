@@ -19,7 +19,8 @@
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
 
 ## R
-[Robocop Rogue City](Robocop-Rogue-City)
+[Robocop Rogue City](Robocop-Rogue-City)   
+[Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)
 
 ## S
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)
