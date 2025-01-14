@@ -25,7 +25,7 @@
 |As previous game, might be recommended to disable in-game Depth of Field, Film Grain if present
 
 |**Notes**
-|XeSS inputs work fine. For DLSS inputs, requires Michau's https://github.com/FakeMichau/fakenvapi[FakeNVapi] for properly exposing DLSS and setting `OverrideNvapiDll=true` in `nvngx.ini`. If you get weird Xmas artifacts, try disabling in-game Screen Effects~
+|XeSS inputs work fine. For DLSS inputs, requires Michau's https://github.com/FakeMichau/fakenvapi[FakeNVapi] for properly exposing DLSS and setting `OverrideNvapiDll=true` in `nvngx.ini`. If you get weird Xmas artifacts, try disabling in-game Screen Effects
 
 |**Reported By**
 |TheRazerMD
