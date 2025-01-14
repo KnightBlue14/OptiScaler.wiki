@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|Optiscaler 0.7.0-pre93
+
+|**Filename**
+|`dxgi.dll`, `version.dll`, `dbghelp.dll` for DLSS Enabler for latest game version
+
+|**OS**
+|Windows 11 24H2
+
+|**GPU**
+|AMD Radeon 6950XT
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|`UseFGSwapChain=false`, `DisableOverlays=false`
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in `nvngx.ini`)
+
+|**Notes**
+|-
+
+|**Reported By**
+|TheRazerMD
+|=== 
