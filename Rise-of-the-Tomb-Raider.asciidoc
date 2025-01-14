@@ -25,10 +25,11 @@
 |Disable in-game Depth of Field, Film Grain, maybe Vignette Blur too
 
 |**Notes**
-|Should expose DLSS with dxgi method and spoofing. If it still doesn't expose DLSS, try using Michau's https://github.com/FakeMichau/fakenvapi[FakeNVapi] and set `OverrideNvapiDll=true` in `nvngx.ini`. If you get weird Xmas artifacts, try disabling in-game Screen Effects (other possible fixes - `AutoExposure=true` or in imGUI overlay, or `ColorResourceBarrier=4` in `nvngx.ini`)
+|Should expose DLSS with dxgi method and spoofing. If it still doesn't expose DLSS, try using Michau's https://github.com/FakeMichau/fakenvapi[FakeNVapi] and set `OverrideNvapiDll=true` in `nvngx.ini`. If you get weird Xmas artifacts, try disabling in-game Screen Effects (other possible fixes - `AutoExposure=true` or in imGUI overlay, or `ColorResourceBarrier=4` in `nvngx.ini`) +
+https://github.com/user-attachments/assets/237c852c-4f8c-4f81-8397-ca06385bcf89[Xmas artifacts]
 
 |**Reported By**
 |TheRazerMD
 |=== 
-[Xmas artifacts](https://github.com/user-attachments/assets/237c852c-4f8c-4f81-8397-ca06385bcf89)
+
 
