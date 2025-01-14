@@ -24,7 +24,8 @@
 
 ## S
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
-[Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)
+[Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)   
+[STAR WARS Jedi: Survivor](STAR-WARS-Jedi-Survivor)   
 
 ## T
 [The Talos Principle 2](The-Talos-Principle-2)  
