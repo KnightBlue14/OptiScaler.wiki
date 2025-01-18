@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|OptiScaler v0.70-pre72
+
+|**Filename**
+|-
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|-
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|XeSS needs Auto Exposure ON in overlay - otherwise flickery (or `Autoexposure=true` in nvngx.ini) 
+
+|**Notes**
+|-
+
+|**Reported By**
+|FakeMichau
+|=== 
