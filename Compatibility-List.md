@@ -14,7 +14,7 @@
 
 ## H
 [Hogwarts Legacy](Hogwarts-Legacy)  
-[Horizon Zero Dawn 2017](Horizon Zero Dawn 2017)
+[Horizon Zero Dawn](Horizon-Zero-Dawn)
 
 ## M
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
