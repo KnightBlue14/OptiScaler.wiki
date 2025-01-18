@@ -13,11 +13,14 @@
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
 
 ## H
-[Hogwarts Legacy](Hogwarts-Legacy)
+[Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Zero Dawn 2017](Horizon Zero Dawn 2017)
 
 ## M
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
+
+## P
+[Palworld](Palworld)
 
 ## R
 [Robocop Rogue City](Robocop-Rogue-City)   
