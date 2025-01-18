@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|XeSS needs Auto Exposure ON in overlay - otherwise flickery (or `Autoexposure=true` in nvngx.ini) 
+|XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in nvngx.ini) 
 
 |**Notes**
 |-
