@@ -1,7 +1,8 @@
 Games known to be incompatible with Hudfix:
 
-* Cyberpunk 2077
-* Alan Wake 2
 * AC: Mirage
-* Shadow of the Tomb Raider
+* Alan Wake 2
+* Cyberpunk 2077
+* Dying Light 2
 * Rise of the Tomb Raider
+* Shadow of the Tomb Raider
