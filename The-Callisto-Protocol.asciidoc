@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|Requires at least 1.01 scaling tho, 1.0 disables upscaling, XeSS needs Auto Exposure ON
+|Requires at least 1.01 scaling tho, 1.0 disables upscaling, XeSS needs **Auto Exposure ON**
 
 |**Notes**
 |Game doesn't support DLSS, but still requires following the `non-nvngx` installation steps (if you want to use DLSS, might also require providing the usual DLSS dll too (nvngx_dlss.dll)
