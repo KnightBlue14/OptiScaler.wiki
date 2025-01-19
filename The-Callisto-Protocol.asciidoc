@@ -13,7 +13,7 @@
 |AMD Radeon 6950XT
 
 |**Inputs**
-|FSR2
+|FSR2 only game
 
 |**Settings**
 |`UseFGSwapChain=false`, `DisableOverlays=false`, `Dxgi=false`
