@@ -4,7 +4,7 @@
 |Optiscaler 0.7.0-pre86
 
 |**Filename**
-|-
+|`dxgi`
 
 |**OS**
 |Windows 11 24H2
@@ -13,7 +13,7 @@
 |AMD Radeon 6950XT
 
 |**Inputs**
-|DLSS
+|FSR3, DLSS
 
 |**Settings**
 |`UseFGSwapChain=false`, `DisableOverlays=false`, `Dxgi=false`
