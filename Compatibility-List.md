@@ -1,5 +1,8 @@
 [Template](CL-Template) for entries
 
+## C
+[The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol)
+
 ## D
 [Dead Space Remastered](Dead-Space-Remastered)  
 [DOOM Eternal](DOOM-Eternal)
