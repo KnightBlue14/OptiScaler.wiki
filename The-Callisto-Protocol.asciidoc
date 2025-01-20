@@ -16,7 +16,7 @@
 |FSR2 only game
 
 |**Settings**
-|`UseFGSwapChain=false`, `DisableOverlays=false`, `Dxgi=false`
+|`DisableOverlays=false`, `Dxgi=false`
 
 |**FG-Settings**
 |-
