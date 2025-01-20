@@ -19,7 +19,7 @@
 |`DisableOverlays=false`, `Dxgi=false`
 
 |**FG-Settings**
-| Working, tested on 0.7.7 pre3
+|-
 
 |**Known Issues**
 |Requires at least 1.01 scaling tho, 1.0 disables upscaling, XeSS needs **Auto Exposure ON**
