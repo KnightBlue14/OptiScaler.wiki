@@ -28,5 +28,5 @@
 |Game doesn't support DLSS, but still requires following the `non-nvngx` installation steps (if you want to use DLSS, might also require providing the usual DLSS dll too (nvngx_dlss.dll)
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD & Vladzor
 |=== 
