@@ -10,7 +10,7 @@
 |Windows 11 24H2
 
 |**GPU**
-|AMD Radeon 6950XT | RTX 3080
+|AMD Radeon 6950XT / RTX 3080
 
 |**Inputs**
 |FSR2 only game
