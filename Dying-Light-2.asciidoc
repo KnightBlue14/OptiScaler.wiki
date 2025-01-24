@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|OptiScaler v0.7.7-pre4
+
+|**Filename**
+|`dxgi.dll`, try `version.dll` if not working
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 6950XT
+
+|**Inputs**
+|DLSS, XeSS
+
+|**Settings**
+|Recommend `UseFGSwapChain=false` since HUDfix doesn't work, also `DisableOverlays=false`
+
+|**FG-Settings**
+|None
+
+|**Known Issues**
+|DLSS FG HUDless broken (no point using Nukem's mod), HUDfix broken (no point using OptiFG), changing in-game Sharpness may result in crash - recommend using Sharpness Override in Optiscaler overlay, mouse click input not hooked properly - use keyboard to navigate and apply settings, FSR2 inputs not working, Fakenvapi AL2 injection not working (causes microstutters) - try using LFX (and restart the game if live switching)
+
+|**Notes**
+|For AMD(Intel) users, requires using Michau's `Fakenvapi` to expose DLSS properly. Changing upscaler inputs might cause the game to have a spasm, so recommended to restart the game afterwards. Overall, game is held up by duct tape and good wishes.
+
+|**Reported By**
+|TheRazerMD
+|=== 
