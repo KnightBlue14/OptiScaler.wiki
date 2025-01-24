@@ -1,30 +1,30 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler v0.7.0-pre23, v0.7.0-pre66, v0.7.0-pre92, or v0.7.7-pre2 loaded
+|Tested on v0.7-pre23, v0.7-pre66, v0.7-pre92, v0.7.7-pre2, 0.7.7-pre4
 
 |**Filename**
-|dxgi
+|`dxgi.dll`
 
 |**OS**
-|Windows 11 Home 23H2
+|Windows 11 Home 23H2, Win 11 24H2
 
 |**GPU**
-|AMD Radeon RX 6600M
+|AMD Radeon RX 6600M, RX 6950XT
 
 |**Inputs**
 |DLSS
 
 |**Settings**
-|OverrideNvapiDll=true (AMD/Intel only - to enable fakeNVapi) +
-Dxgi=false (AMD/Intel only - for foliage Known Issue)
+|`OverrideNvapiDll=true` (AMD/Intel only - to enable fakeNVapi) +
+`Dxgi=false` (AMD/Intel only - for foliage Known Issue)
 
 |**FG-Settings**
 |Disable Motion Blur in the game settings. +
 Turn on Opti Frame Generation through Optiscaler menu after pausing game. (Press Esc then Insert)
 
 |**Known Issues**
-|[Foliage and trees flicker/disappear](https://github.com/cdozdil/OptiScaler/issues/38) if spoofing a non Nvidia GPU with dxgi=true +
+|[Foliage and trees flicker/disappear](https://github.com/cdozdil/OptiScaler/issues/38) if spoofing a non Nvidia GPU with `dxgi=true` +
 DLSS not showing: [Goghor's Mod](https://www.nexusmods.com/horizonzerodawn/mods/133) is needed to unlock DLSS. Only the winmm.dll file is needed. +
 
 |**Notes**
@@ -49,5 +49,5 @@ HZD FG works even with optiscaler v0.7.0-pre1 https://discord.com/channels/99529
 **
 
 |**Reported By**
-|ViamoIam
+|ViamoIam, TheRazerMD
 |=== 
