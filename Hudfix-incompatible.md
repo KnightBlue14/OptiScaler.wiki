@@ -5,5 +5,6 @@ Games known to be incompatible with Hudfix:
 * Cyberpunk 2077
 * Dragon Age: The Veilguard
 * Dying Light 2
+* Final Fantasy VII Rebirth
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
