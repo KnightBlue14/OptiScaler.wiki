@@ -5,7 +5,8 @@
 
 ## D
 [Dead Space Remastered](Dead-Space-Remastered)  
-[DOOM Eternal](DOOM-Eternal)
+[DOOM Eternal](DOOM-Eternal)  
+[Dying Light 2](Dying-Light-2)
 
 ## F
 [Final Fantasy XIV: Dawntrail](https://github.com/cdozdil/OptiScaler/wiki/Final-Fantasy-XIV:-Dawntrail)  
