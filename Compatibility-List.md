@@ -22,6 +22,7 @@
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
 ## M
+[Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
 
 ## P
