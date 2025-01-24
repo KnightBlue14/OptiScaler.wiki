@@ -24,7 +24,8 @@
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
 
 ## P
-[Palworld](Palworld)
+[Palworld](Palworld)  
+[A Plague Tale: Requiem](A-Plague-Tale-Requiem)
 
 ## R
 [Robocop Rogue City](Robocop-Rogue-City)   
