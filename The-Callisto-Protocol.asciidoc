@@ -25,7 +25,7 @@
 |Requires at least 1.01 scaling tho, 1.0 disables upscaling, XeSS needs **Auto Exposure ON**
 
 |**Notes**
-|Game doesn't support DLSS, but still requires following the `non-nvngx` installation steps (if you want to use DLSS, might also require providing the usual DLSS dll too (nvngx_dlss.dll)). For 0.7.7-pre3 and above, may require `Fsr2Pattern=true` in `nvngx.ini`.
+|Game itself doesn't have DLSS, but to hook FSR2 inputs still requires following the `non-nvngx` installation steps (if you want to use DLSS, might also require providing the usual DLSS dll too (nvngx_dlss.dll)). For 0.7.7-pre3 and above, may require `Fsr2Pattern=true` in `nvngx.ini`.
 
 |**Reported By**
 |TheRazerMD & Vladzor
