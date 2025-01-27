@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|-
+
+|**Filename**
+|-
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|Upscalers work, but Optiscaler Overlay does not and can’t be invoked due to not being able to capture keyboard inputs - change settings in `nvngx.ini` only
+
+|**Notes**
+|XeSS 1.1 has the best compatibility with Minecraft RTX. But there've been other reports that with 3rd party launchers, e.g. https://github.com/MCMrARM/mc-w10-version-launcher/releases[MCLauncher], it's possible to use 1.2 and above as well.
+
+|**Reported By**
+|-
+|=== 
