@@ -26,7 +26,8 @@
 ## M
 [Metro Exodus Enhanced Edition](Metro-Exodus-Enhanced-Edition)  
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
-[Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)
+[Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
+[Minecraft RTX](Minecraft-RTX)  
 
 ## P
 [Palworld](Palworld)  
