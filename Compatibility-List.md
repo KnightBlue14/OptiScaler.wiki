@@ -18,6 +18,7 @@
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
 
 ## H
+[HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
 [Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
