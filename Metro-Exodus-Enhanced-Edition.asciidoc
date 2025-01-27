@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|OptiScaler v0.7.7-pre5
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|Upscalers work, but Optiscaler Overlay does not and can't be invoked due to not being able to capture keyboard inputs - change settings in nvngx.ini only
+
+|**Notes**
+|-
+
+|**Reported By**
+|Leonidas
+|=== 
