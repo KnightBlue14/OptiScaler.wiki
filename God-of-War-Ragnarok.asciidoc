@@ -13,7 +13,7 @@
 |AMD Radeon 6950XT
 
 |**Inputs**
-|DLSS, FSR3.1
+|DLSS, FSR3.1, XeSS
 
 |**Settings**
 |`UseFGSwapChain=false`, `DisableOverlays=false`, `Dxgi=false`
@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|Hardcoded FSR 3.1 scale ratios (preset override doesn't work)
+|Hardcoded FSR 3.1 scale ratios (preset override doesn't work), OptiFG swapchain causes freezes/crashes
 
 |**Notes**
 |-
