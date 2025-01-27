@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|OptiScaler v0.7.7-pre5
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|HUDfix doesn't work properly, so OptiFG can't work without HUD ghosting or just duplicating frames - no working FG since no DLSS FG either
+
+|**Notes**
+|-
+
+|**Reported By**
+|-
+|=== 
