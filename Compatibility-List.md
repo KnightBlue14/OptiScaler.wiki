@@ -23,6 +23,9 @@
 [Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
+## L
+[Lies of P](Lies-of-P)  
+
 ## M
 [Metro Exodus Enhanced Edition](Metro-Exodus-Enhanced-Edition)  
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
