@@ -34,6 +34,7 @@
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)
 
 ## R
+[Red Dead Redemption](Red-Dead-Redemption)  
 [Robocop Rogue City](Robocop-Rogue-City)   
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)
 
