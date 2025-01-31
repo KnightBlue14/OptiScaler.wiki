@@ -11,3 +11,6 @@ Games known to be incompatible with Hudfix using own Optiscaler FG:
 * Marvel's Spider-man
 * Marvel’s Spider-Man: Miles Morales
 * Marvel's spider man 2
+
+
+_**Instead, you can try using the DLSS G option.**_
