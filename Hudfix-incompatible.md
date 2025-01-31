@@ -1,4 +1,4 @@
-Games known to be incompatible with Hudfix using own Optiscaler FG:
+## Games known to be incompatible with Hudfix using own Optiscaler FG:
 
 * AC: Mirage
 * Alan Wake 2
@@ -13,4 +13,8 @@ Games known to be incompatible with Hudfix using own Optiscaler FG:
 * Marvel's spider man 2
 
 
+
+***
 _**Instead, you can try using the DLSS G option.**_
+
+(DLSS G option requires RTX card, for AMD or Intel use DLSS Enabler)
