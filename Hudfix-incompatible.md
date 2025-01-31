@@ -8,4 +8,6 @@ Games known to be incompatible with Hudfix using own Optiscaler FG:
 * Final Fantasy VII Rebirth
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
-* Spider-man 2
+* Marvel's Spider-man
+* Marvel’s Spider-Man: Miles Morales
+* Marvel's spider man 2
