@@ -8,3 +8,4 @@ Games known to be incompatible with Hudfix:
 * Final Fantasy VII Rebirth
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
+* Spider-man 2
