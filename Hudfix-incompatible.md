@@ -1,4 +1,4 @@
-Games known to be incompatible with Hudfix:
+Games known to be incompatible with Hudfix using own Optiscaler FG:
 
 * AC: Mirage
 * Alan Wake 2
