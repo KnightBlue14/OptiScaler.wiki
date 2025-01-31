@@ -6,11 +6,11 @@
 * Dragon Age: The Veilguard
 * Dying Light 2
 * Final Fantasy VII Rebirth
+* Marvel's Spider-Man
+* Marvel's Spider-Man: Miles Morales
+* Marvel's Spider-Man 2
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
-* Marvel's Spider-man
-* Marvel’s Spider-Man: Miles Morales
-* Marvel's spider man 2
 
 
 
