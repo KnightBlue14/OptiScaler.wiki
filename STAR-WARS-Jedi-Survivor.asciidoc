@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre93
+|Optiscaler 0.7.0-pre93, 0.7.7-pre6
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `dbghelp.dll` for DLSS Enabler for latest game version
@@ -16,7 +16,7 @@
 |DLSS, FSR2 (not supported)
 
 |**Settings**
-|`UseFGSwapChain=false`, `DisableOverlays=false`
+|`UseFGSwapChain=false`
 
 |**FG-Settings**
 |-
