@@ -13,7 +13,7 @@
 |AMD Radeon 6950XT
 
 |**Inputs**
-|DLSS
+|DLSS, FSR2 (not supported)
 
 |**Settings**
 |`UseFGSwapChain=false`, `DisableOverlays=false`
@@ -22,10 +22,10 @@
 |-
 
 |**Known Issues**
-|XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in `nvngx.ini`)
+|XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in `nvngx.ini`), FSR2 inputs not supported
 
 |**Notes**
-|-
+|Recommended to use DLSS as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed)
 
 |**Reported By**
 |TheRazerMD
