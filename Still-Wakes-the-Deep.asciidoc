@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|For DLSSD (RR) you need `FG Scale Depth to fix DLSS RR`
+|When using OptiFG with DLSSD (RR) you need `FG Scale Depth to fix DLSS RR`
 
 |**Known Issues**
 |XeSS input is bugged
