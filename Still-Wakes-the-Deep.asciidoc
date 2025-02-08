@@ -26,7 +26,7 @@
 
 |**Notes**
 | You need do deactivate vignette to prevent FG borders
-add this lines to `Engine.ini` in `%localappdata%  \Habitat\Saved\Config\Windows`
+add these lines to `Engine.ini` in `%localappdata%  \Habitat\Saved\Config\Windows`
 
 `[SystemSettings]
 r.Tonemapper.Quality=0`
