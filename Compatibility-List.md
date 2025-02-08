@@ -34,7 +34,8 @@
 
 ## P
 [Palworld](Palworld)  
-[A Plague Tale: Requiem](A-Plague-Tale-Requiem)
+[Path of Exile 2](Path-of-Exile-2)  
+[A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 
 ## R
 [Red Dead Redemption](Red-Dead-Redemption)  
