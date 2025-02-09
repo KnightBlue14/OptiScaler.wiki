@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|Requires at least 1.01 scaling tho, 1.0 disables upscaling
+|Requires an upscaling ratio of atleast 1.01, 1.0 disables upscaling
 
 |**Notes**
 |Seems to work properly regarding FSR2 inputs, OptiFG not tested
