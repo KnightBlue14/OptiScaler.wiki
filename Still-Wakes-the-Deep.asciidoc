@@ -25,8 +25,8 @@
 |XeSS input is bugged
 
 |**Notes**
-| You need do deactivate vignette to prevent FG borders
-add these lines to `Engine.ini` in `%localappdata%  \Habitat\Saved\Config\Windows`
+| You need do deactivate vignette to prevent FG borders.
+Add these lines to `Engine.ini` in `%localappdata%  \Habitat\Saved\Config\Windows`
 
 `[SystemSettings]
 r.Tonemapper.Quality=0`
