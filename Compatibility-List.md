@@ -46,6 +46,7 @@
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)
 
 ## S
+[Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
 [Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)   
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
