@@ -1,5 +1,8 @@
 [Template](CL-Template) for entries
 
+## A
+[Alan Wake II](Alan-Wake-II)  
+
 ## C
 [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol)
 
