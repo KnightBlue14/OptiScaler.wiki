@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|Optiscaler 0.7.7-pre6
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 6950XT
+
+|**Inputs**
+|DLSS, FSR2 (not supported)
+
+|**Settings**
+|`UseFGSwapChain=false` due to OptiFG being HUDfix incompatible
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|FSR2 inputs not supported, recommended to use DLSS since it unlocks Frame Generation too with Nukem `dlssg-to-fsr3` mod (and Fakenvapi for AL2/LFX injection)
+
+|**Notes**
+|To disable ghosting with FG, requires _disabling Lens Distortion_ in game config `renderer.ini` (`"m_bLensDistortion": false` - check **PCGW** for more info), might also require _disabling Vignette_ if still present
+
+|**Reported By**
+|TheRazerMD
+|=== 
