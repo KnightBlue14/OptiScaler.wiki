@@ -1,3 +1,5 @@
+For compatibility with Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
+
 [Template](CL-Template) for entries
 
 ## A
