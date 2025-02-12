@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|Nightly 2025 02 12
+
+|**Filename**
+|winmm.dll
+
+|**OS**
+|-
+
+|**GPU**
+|RTX 2070 Super
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|Either use the default settings for spoofing OR set both ``Dxgi`` and ``Vulkan`` to true. 
+
+|**FG-Settings**
+|Nukem's dlssg-to-fsr3
+
+|**Known Issues**
+|FG constantly disabling itself. DLSS Upscaling by itself might cause low fps after alt-tabbing. Trying to open the Opti's overlay when DLSSG is active will freeze the game.
+
+|**Notes**
+|Wrong spoofing option will make DLSSG not show up in the options and you will see vulkan errors in the log.
+
+|**Reported By**
+|FakeMichau
+|=== 
