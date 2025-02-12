@@ -37,6 +37,9 @@ For compatibility with Nukem's dlssg-to-fsr3 check [this wiki](https://github.co
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
 [Minecraft RTX](Minecraft-RTX)  
 
+## N
+[No Man's Sky](No-Man's-Sky)
+
 ## P
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
