@@ -4,6 +4,7 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 
 ## A
 [Alan Wake II](Alan-Wake-II)  
+[Avowed](Avowed)
 
 ## C
 [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol)
