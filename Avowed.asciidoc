@@ -1,0 +1,36 @@
+[cols="1,1"]
+|===
+|**Version**
+|Optiscaler v0.7.7-pre7
+
+|**Filename**
+|`version.dll`
+
+|**OS**
+|Windows 10
+
+|**GPU**
+|RTX 2080S
+
+|**Inputs**
+|DLSS + DLSS-G
+
+|**Settings**
+|`ColorResourceBarrier=0` to prevent crashing past title screen
+
+|**FG-Settings**
+|`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.120
+
+|**Known Issues**
+|-
+
+|**Notes**
+|Haven't seen any issues after hours of playing. Framegen works well.
+
+
+|**Reported By**
+|congle & 𝔏𝔲𝔠𝔦𝔣𝔢𝔯
+|=== 
+
+
+image::https://github.com/user-attachments/assets/9afccb44-8dad-474e-a56c-abefd1cdea5a[Menu]
