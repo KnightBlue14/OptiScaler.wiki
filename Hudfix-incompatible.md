@@ -5,6 +5,7 @@
 * Cyberpunk 2077
 * Dragon Age: The Veilguard
 * Dying Light 2
+* F1 2020
 * Final Fantasy VII Rebirth
 * Marvel's Spider-Man
 * Marvel's Spider-Man: Miles Morales
