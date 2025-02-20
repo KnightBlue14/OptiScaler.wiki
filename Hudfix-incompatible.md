@@ -11,6 +11,7 @@
 * Marvel's Spider-Man
 * Marvel's Spider-Man: Miles Morales
 * Marvel's Spider-Man 2
+* Metro Exodus Enhanced Edition
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
 
