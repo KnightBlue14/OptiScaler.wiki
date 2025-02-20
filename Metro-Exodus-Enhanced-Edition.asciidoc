@@ -24,7 +24,7 @@
 |**Known Issues**
 |Upscalers work, but Optiscaler Overlay does not and can't be invoked due to not being able to capture keyboard inputs - change settings in nvngx.ini only.
 
-Hudfix doesnt work
+OptiFG being HUDfix incompatible
 |**Notes**
 |Enhanced edition is the only version with DLSS 2, Standard edition is not supported due to DLSS1
 
