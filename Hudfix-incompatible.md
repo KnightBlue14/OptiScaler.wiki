@@ -1,7 +1,7 @@
 ## Games known to be incompatible with Hudfix using own OptiScaler FG:
 
-* Assassin's Creed: Mirage
 * Alan Wake 2
+* Assassin's Creed: Mirage
 * Cyberpunk 2077
 * Dragon Age: The Veilguard
 * Dying Light 2
