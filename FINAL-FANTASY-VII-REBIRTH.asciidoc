@@ -25,7 +25,7 @@
 |HUDfix doesn't work properly, so OptiFG can't work without HUD ghosting or just duplicating frames - no working FG since no DLSS FG either
 
 |**Notes**
-|-
+|GPU's without Dirext 12 Ultimate should use latest nightly and set `D3DFeatureLevel=true` from `OptiScaler.ini`
 
 |**Reported By**
 |-
