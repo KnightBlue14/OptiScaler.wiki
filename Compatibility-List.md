@@ -37,6 +37,7 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
 [Minecraft RTX](Minecraft-RTX)  
+[Minecraft RTX (Minecraft Education)](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX-%28Minecraft-Education%29)
 
 ## N
 [No Man's Sky](No-Man's-Sky)
