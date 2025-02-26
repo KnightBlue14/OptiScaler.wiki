@@ -22,11 +22,11 @@
 |-
 
 |**Known Issues**
-|HUDfix doesn't work properly, so OptiFG can't work without HUD ghosting or just duplicating frames - no working FG since no DLSS FG either
+|HUDfix doesn't work properly, so OptiFG can't work without HUD ghosting or it just duplicates frames - no working FG since no DLSS FG either, using `Output Scaling` (with DLSS) might cause graphical corruption after cutscenes 
 
 |**Notes**
 |GPU's without Dirext 12 Ultimate support should use latest https://github.com/cdozdil/OptiScaler/releases/tag/nightly[nightly] and set `D3DFeatureLevel=true` from `OptiScaler.ini`
 
 |**Reported By**
-|-
+|mbvtouched
 |=== 
