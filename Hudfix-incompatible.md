@@ -8,6 +8,7 @@
 * F1 2020
 * F1 2021
 * Final Fantasy VII Rebirth
+* Ghost of Tsushima
 * Marvel's Spider-Man
 * Marvel's Spider-Man: Miles Morales
 * Marvel's Spider-Man 2
