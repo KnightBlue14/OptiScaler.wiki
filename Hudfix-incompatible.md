@@ -15,6 +15,7 @@
 * Metro Exodus Enhanced Edition
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
+* Star Wars Outlaws
 
 
 
