@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|-
+|FGType = nofg
 
 |**Known Issues**
 |crashing or black screen in cracked version of the game unless SelfProtect=0 used in steam_emu.ini, OptiFG causes crash
