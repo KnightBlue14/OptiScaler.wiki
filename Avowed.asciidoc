@@ -16,7 +16,7 @@
 |DLSS + DLSS-G, FSR3 (inputs not supported)
 
 |**Settings**
-|`ColorResourceBarrier=0` and `Fsr3=false` to prevent crashing past title screen
+|`ColorResourceBarrier=0` and `Fsr3=false` in `Optiscaler.ini` to prevent crashing past title screen
 
 |**FG-Settings**
 |`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.120
