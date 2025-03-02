@@ -16,8 +16,7 @@
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
 * Star Wars Outlaws
-
-
+* Watch Dogs:Legion
 
 ***
 _**In some of those games you can use Nukem's dlssg-to-fsr3 mod.**_
