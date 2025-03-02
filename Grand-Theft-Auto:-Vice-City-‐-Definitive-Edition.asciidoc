@@ -17,7 +17,7 @@
 
 |**FG-Settings**
 |- Hud Fix 1
-   Allow Async
+|-  Allow Async
 
 |**Known Issues**
 |- N/A
