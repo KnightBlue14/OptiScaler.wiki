@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|crashing or black screen in cracked version of the game unless SelfProtect=0 used in steam_emu.ini
+|crashing or black screen in cracked version of the game unless SelfProtect=0 used in steam_emu.ini, OptiFG causes crash
 
 |**Notes**
 |Disable `upscale` option in Debug Options to actually see the OptiScaler's menu and enable the option back to see the changes made in OptiScaler
