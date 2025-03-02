@@ -13,7 +13,7 @@
 |NVIDIA 
 
 |**Settings**
-a|- N/A
+|- N/A
 
 |**FG-Settings**
 |- Hud Fix 1
@@ -23,7 +23,7 @@ a|- N/A
 |- N/A
 
 |**Notes**
-|-
+|- Use Launch Command -dx12 on steam ect
 
 |**Reported By**
 |Switchwise
