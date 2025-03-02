@@ -49,6 +49,7 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 
 ## R
 [Red Dead Redemption](Red-Dead-Redemption)  
+[Resident Evil 7](Resident-Evil-7)
 [Robocop Rogue City](Robocop-Rogue-City)   
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)
 
