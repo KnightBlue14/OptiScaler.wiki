@@ -25,7 +25,11 @@
 |OptiFG causes crash
 
 |**Notes**
-|Use https://github.com/praydog/REFramework/actions?query=branch%3Apd-upscaler++[REFramework] from pd-upscaler branch. Disable `upscale` option in Debug Options in REFramework menu to actually see the OptiScaler's menu and enable the option back to see the changes made in OptiScaler
+|Use https://github.com/praydog/REFramework/actions?query=branch%3Apd-upscaler++[REFramework] from pd-upscaler branch.
+
+Place DLSS/FSR/XeSS, latest REFramework (dinput8.dll) and 1.1.2 version of UpscalerBasePlugin (PDPerfPlugin.dll) files in the root folder of the game.
+
+Disable `upscale` option in Debug Options in REFramework menu to actually see the OptiScaler's menu and enable the option back to see the changes made in OptiScaler
 
 |**Reported By**
 |krispy
