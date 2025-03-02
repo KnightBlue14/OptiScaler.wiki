@@ -22,7 +22,7 @@
 |FGType = nofg
 
 |**Known Issues**
-|crashing or black screen in cracked version of the game unless SelfProtect=0 used in steam_emu.ini, OptiFG causes crash
+|OptiFG causes crash
 
 |**Notes**
 |Use https://github.com/praydog/REFramework/actions?query=branch%3Apd-upscaler++[REFramework] from pd-upscaler branch. Disable `upscale` option in Debug Options in REFramework menu to actually see the OptiScaler's menu and enable the option back to see the changes made in OptiScaler
