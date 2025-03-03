@@ -20,7 +20,8 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)
-[GTA: Vice City - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-Vice-City-%E2%80%90-Definitive-Edition)
+[Grand Theft Auto: 
+Vice City - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-Vice-City-%E2%80%90-Definitive-Edition)
 
 ## H
 [HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
