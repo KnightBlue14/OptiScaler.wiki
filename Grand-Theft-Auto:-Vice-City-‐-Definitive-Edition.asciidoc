@@ -22,7 +22,8 @@
 |- N/A
 
 |**Notes**
-|- Use Launch Command -dx12 on steam ect
+|- Use Launch Command
+ -dx12 on steam ect
 
 |**Reported By**
 |Switchwise
