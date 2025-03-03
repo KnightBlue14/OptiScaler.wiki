@@ -4,7 +4,7 @@
 |Optiscaler v0.7.7-pre7
 
 |**Filename**
-|`version.dll`, `dxgi.dll`
+|`version.dll`, `winmm.dll` (for UWP version), `dxgi.dll` (Steam)
 
 |**OS**
 |Windows 10, Win 11 24H2
