@@ -13,7 +13,7 @@
 |RTX 2080S, RX 6950XT
 
 |**Inputs**
-|DLSS + DLSS-G, FSR3 (inputs not supported)
+|DLSS + DLSS-G, FSR3 (check Known Issues)
 
 |**Settings**
 |`ColorResourceBarrier=0` and `Fsr3=false` in `Optiscaler.ini` to prevent crashing past title screen
@@ -22,7 +22,7 @@
 |`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.120
 
 |**Known Issues**
-|Slight ghosting on weapons with Nukem mod
+|Slight ghosting on weapons with Nukem mod, adding `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file might be enough to fix FSR3 inputs to stop crashing and avoid the above commands
 
 |**Notes**
 |Haven't seen any issues after hours of playing. Framegen works well.
@@ -32,5 +32,7 @@
 |congle & 𝔏𝔲𝔠𝔦𝔣𝔢𝔯, TheRazerMD
 |=== 
 
-
 image::https://github.com/user-attachments/assets/9afccb44-8dad-474e-a56c-abefd1cdea5a[Menu]
+
+image::https://github.com/user-attachments/assets/a199f6e4-9ba0-4df8-b275-dd7f1edbe00a[engine ini]
+
