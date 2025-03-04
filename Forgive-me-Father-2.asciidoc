@@ -22,7 +22,7 @@
 |`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.122
 
 |**Known Issues**
-|In order to fix FSR3 inputs crashing - use -dx12 as launch command to force DX12 and add `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file (check screenshot below, and PCGW for config files' location)
+|In order to fix FSR3 inputs crashing - use `-dx12` as launch command to force DX12 and add `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file (check screenshot below, and PCGW for config files' location)
 
 |**Notes**
 |-
