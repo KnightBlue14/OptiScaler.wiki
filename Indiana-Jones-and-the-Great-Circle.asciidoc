@@ -22,10 +22,10 @@
 |-
 
 |**Known Issues**
-|Menu will be invisible when opened. DLSSG to FSR3 works.
+|Menu will be invisible when opened. DLSS disabled in menu when using OptiScaler, but still works when selecting FSR/XeSS in-game (confirmed with overlay). DLSSG to FSR3 works separately when not using OptiScaler.
 
 |**Notes**
-|Using ASI method because of https://github.com/Lyall/GreatCircleFix, which uses ASI loader.
+|Using ASI method because of https://github.com/Lyall/GreatCircleFix, which uses ASI loader. UWP version used.
 
 |**Reported By**
 |Youqi
