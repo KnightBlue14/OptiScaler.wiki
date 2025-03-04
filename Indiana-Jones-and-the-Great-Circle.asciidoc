@@ -28,5 +28,5 @@
 |Using ASI method because of https://github.com/Lyall/GreatCircleFix, which uses ASI loader.
 
 |**Reported By**
-|-Youqi
+|Youqi
 |=== 
