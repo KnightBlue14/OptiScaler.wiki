@@ -4,7 +4,7 @@
 |Optiscaler v0.7.7-pre7
 
 |**Filename**
-|`version.dll`, `winmm.dll` (for UWP version), `dxgi.dll` (Steam)
+|`version.dll`, `winmm.dll` (UWP/GP), `dxgi.dll` (avoid for UWP/GP)
 
 |**OS**
 |Windows 10, Win 11 24H2
@@ -13,16 +13,16 @@
 |RTX 2080S, RX 6950XT
 
 |**Inputs**
-|DLSS + DLSS-G, FSR3 (check Known Issues)
+|DLSS + DLSS FG, FSR3 (check Known Issues)
 
 |**Settings**
-|`ColorResourceBarrier=0` and `Fsr3=false` in `Optiscaler.ini` to prevent crashing past title screen
+|`ColorResourceBarrier=0` in `Optiscaler.ini` to prevent crashing past title screen
 
 |**FG-Settings**
-|`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.120
+|`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.120+
 
 |**Known Issues**
-|Slight ghosting on weapons with Nukem mod, adding `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file might be enough to fix FSR3 inputs to stop crashing and avoid the above commands
+|Slight ghosting on weapons with Nukem mod; adding `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file (check screenshot below, and PCGW for config files' location) to fix FSR3 inputs and stop crashing (might crash on switch to 3rd person perspective)
 
 |**Notes**
 |Haven't seen any issues after hours of playing. Framegen works well.
