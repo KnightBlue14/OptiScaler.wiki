@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|Game will crash when opening menu. DLSSG to FSR3 works.
+|Menu will be invisible when opened. DLSSG to FSR3 works.
 
 |**Notes**
 |Using ASI method because of https://github.com/Lyall/GreatCircleFix, which uses ASI loader.
