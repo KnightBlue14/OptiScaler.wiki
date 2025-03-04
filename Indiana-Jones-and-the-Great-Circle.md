@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|-v0.7.0-pre715
+|'v0.7.0-pre715
 
 |**Filename**
 |-OptiScaler.asi
