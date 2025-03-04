@@ -30,7 +30,7 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
 ## I
-[Indiana Jones and the Great Circle](https://github.com/cdozdil/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle-(Game-Pass-UWP))
+[Indiana Jones and the Great Circle](https://github.com/cdozdil/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle-%E2%80%90-Game-Pass-UWP)
 
 ## L
 [Lies of P](Lies-of-P)  
