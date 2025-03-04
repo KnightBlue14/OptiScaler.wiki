@@ -29,6 +29,9 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 [Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
+## I
+[Indiana Jones and the Great Circle](https://github.com/cdozdil/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle)
+
 ## L
 [Lies of P](Lies-of-P)  
 
