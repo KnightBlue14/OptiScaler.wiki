@@ -6,6 +6,9 @@ For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/
 [Alan Wake II](Alan-Wake-II)  
 [Avowed](Avowed)
 
+## B
+[Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden)  
+
 ## D
 [Dead Space Remastered](Dead-Space-Remastered)  
 [DOOM Eternal](DOOM-Eternal)  
