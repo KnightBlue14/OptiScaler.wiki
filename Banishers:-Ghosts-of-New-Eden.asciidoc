@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre86, 0.7.7-pre7
+|Optiscaler 0.7.7-pre7 & nightly
 
 |**Filename**
 |`dxgi.dll`
