@@ -29,4 +29,4 @@
 
 ## S
 * Starfield ❌ 
-* Senua's Saga: Hellblade 2 ✔️
+* Senua's Saga: Hellblade 2 (tested on FSR3 input) ✔️
