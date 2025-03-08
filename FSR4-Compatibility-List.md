@@ -10,7 +10,7 @@
 ## C
 * Control ✔️
 * Control (with HDR-Ultrawide-DLSS-RT unofficial patch) ❌
-* Cyberpunk 2077 ✔️ 
+* Cyberpunk 2077 ✔️ (Need to use FSR or XeSS inputs)
 
 ## D
 * Deep Rock Galactic ✔️ 
