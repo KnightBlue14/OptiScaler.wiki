@@ -23,3 +23,4 @@
 
 ## S
 * Starfield ❌ 
+* Senua's Saga: Hellblade 2 ✔️
