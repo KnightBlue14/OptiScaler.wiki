@@ -4,7 +4,12 @@
 > [!NOTE]
 > Until we implement a detection, you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.
 
+## A
+* Alan Wake 2 ❌
+
 ## C
+* Control ✔️
+* Control (with HDR-Ultrawide-DLSS-RT unofficial patch) ❌
 * Cyberpunk 2077 ✔️ 
 
 ## D
