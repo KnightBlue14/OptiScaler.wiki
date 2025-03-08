@@ -8,6 +8,7 @@
 
 ## A
 * Alan Wake 2 ❌
+* Avowed ✔️
 
 ## B  
 * Black Myth: Wukong ✔️
