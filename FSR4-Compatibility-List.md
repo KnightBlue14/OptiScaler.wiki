@@ -21,8 +21,12 @@
 ## F
 * Final Fantasy VII Rebirth ✔️ 
 
+## G
+* Ghost of Tsushima ✔️  
+
 ## H
 * Hitman: World of Assassination ✔️
+* Horizon Zero Dawn Remastered ✔️  
 
 ## K
 * Kingdom Come: Deliverance II ✔️ 
