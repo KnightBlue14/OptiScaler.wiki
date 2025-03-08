@@ -7,6 +7,9 @@
 ## A
 * Alan Wake 2 ❌
 
+## B  
+* Black Myth: Wukong ✔️
+
 ## C
 * Control ✔️
 * Control (with HDR-Ultrawide-DLSS-RT unofficial patch) ❌
