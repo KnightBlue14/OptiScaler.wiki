@@ -5,10 +5,13 @@
 > Until we implement a detection, you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.
 
 ## C
-* Cyberpunk 2077
-
-## K
-* Kingdom Come: Deliverance II
+* Cyberpunk 2077 ✔️ 
 
 ## F
-* Final Fantasy VII Rebirth
+* Final Fantasy VII Rebirth ✔️ 
+
+## K
+* Kingdom Come: Deliverance II ✔️ 
+
+## S
+* Starfield ❌ 
