@@ -18,8 +18,14 @@
 ## F
 * Final Fantasy VII Rebirth ✔️ 
 
+## H
+* Hitman: World of Assassination ✔️
+
 ## K
 * Kingdom Come: Deliverance II ✔️ 
+
+## M
+* Metro Exodus: Enhanced Edition ❌ (On-screen corruption, doesn't crash)
 
 ## S
 * Starfield ❌ 
