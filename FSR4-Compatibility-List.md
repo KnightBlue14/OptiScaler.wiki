@@ -28,7 +28,7 @@
 * Ghost of Tsushima ✔️  
 
 ## H
-* Hitman: World of Assassination ✔️
+* Hitman: World of Assassination (Use DLSS or XeSS)✔️
 * Horizon Zero Dawn Remastered ✔️  
 
 ## K
