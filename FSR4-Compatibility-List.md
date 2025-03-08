@@ -7,6 +7,9 @@
 ## C
 * Cyberpunk 2077 ✔️ 
 
+## D
+* Deep Rock Galactic ✔️ 
+
 ## F
 * Final Fantasy VII Rebirth ✔️ 
 
