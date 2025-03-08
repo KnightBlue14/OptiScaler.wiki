@@ -30,6 +30,9 @@
 ## M
 * Metro Exodus: Enhanced Edition ❌ (On-screen corruption, doesn't crash)
 
+## N
+* No Man's Sky ❌ (Cursed Vulkan Renderer, can work with 3.1 though)
+
 ## S
 * Starfield ❌ 
 * Senua's Saga: Hellblade 2 (tested on FSR3 input) ✔️
