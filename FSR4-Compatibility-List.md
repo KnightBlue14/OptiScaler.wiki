@@ -2,7 +2,9 @@
 > FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPU's 
 
 > [!NOTE]
-> Until we implement a detection, you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.
+> Until we implement a detection, you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
+> 
+> **This is `not` a complete list of games supported by OptiScaler.**
 
 ## A
 * Alan Wake 2 ❌
