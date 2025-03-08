@@ -40,6 +40,9 @@
 ## N
 * No Man's Sky ❌ (Cursed Vulkan Renderer, can work with 3.1 though)
 
+## R
+* Red Dead Redemption 2 ✔️
+
 ## S
 * Starfield ❌ 
 * Senua's Saga: Hellblade 2 (tested on FSR3 input) ✔️
