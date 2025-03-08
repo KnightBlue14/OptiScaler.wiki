@@ -8,7 +8,7 @@
 
 ## A
 * Alan Wake 2 ❌
-* Avowed ✔️
+* Avowed (tested on DLSS input) ✔️
 
 ## B  
 * Black Myth: Wukong ✔️
