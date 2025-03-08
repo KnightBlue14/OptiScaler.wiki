@@ -46,3 +46,4 @@
 ## S
 * Starfield ❌ 
 * Senua's Saga: Hellblade 2 (tested on FSR3 input) ✔️
+* Silent Hill 2 Remake (tested on DLSS inputs) ✔️
