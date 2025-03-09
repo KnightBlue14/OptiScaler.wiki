@@ -38,6 +38,9 @@
 ## I
 * Indiana Jones and the Great Circle ❌ (Game doesn't start)
 
+## J
+* Jusant ✔️ (DLSS inputs)
+
 ## K
 * Kingdom Come: Deliverance II ✔️ 
 
