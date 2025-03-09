@@ -51,7 +51,7 @@
 * Party Animals ❌
 
 ## R
-* Red Dead Redemption 2 ✔️
+* Red Dead Redemption 2 (use DX12) ✔️
 
 ## S
 * Starfield ❌ 
