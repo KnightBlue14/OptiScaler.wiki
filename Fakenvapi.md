@@ -1,4 +1,3 @@
-## Fakenvapi Installation
 **0.** **Do not use with Nvidia**, only required for AMD/Intel  
 **1.** Download the mod - [**Fakenvapi**](https://github.com/FakeMichau/fakenvapi)  
 **2.** Extract the files and transfer `nvapi64.dll` and `fakenvapi.ini` to the same folder as Optiscaler (by the main game exe)   
