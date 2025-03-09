@@ -48,3 +48,6 @@
 * Starfield ❌ 
 * Senua's Saga: Hellblade 2 (tested on FSR3 input) ✔️
 * Silent Hill 2 Remake (tested on DLSS inputs) ✔️
+
+## U
+* Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️
