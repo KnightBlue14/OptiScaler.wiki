@@ -41,6 +41,9 @@
 ## K
 * Kingdom Come: Deliverance II ✔️ 
 
+## L
+* Lies of P (tested on DLSS input) ✔️ 
+
 ## M
 * Metro Exodus: Enhanced Edition ❌ (On-screen corruption, doesn't crash)
 
