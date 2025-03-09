@@ -62,6 +62,9 @@
 * Silent Hill 2 Remake (tested on DLSS inputs) ✔️
 * Shadow of the Tomb Raider (tested on DLSS inputs) ✔️
 
+## T
+* Tokyo Xtreme Racer (tested on DLSS inputs) ✔️
+
 ## U
 * Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️  
 
