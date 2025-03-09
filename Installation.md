@@ -11,7 +11,7 @@
 * [Manual Installation](Manual-Installation)
 
 ### Nukem's dlssg-to-fsr3 Installation
-[Installation]()
+[Installation](Nukem's-dlssg‐to‐fsr3)
 
 ### Fakenvapi  
-[Installation]()
+[Installation](Fakenvapi)
