@@ -35,7 +35,7 @@
 * Hitman: World of Assassination (Use DLSS or XeSS)✔️
 * Horizon Zero Dawn Remastered ✔️  
 
-##I
+## I
 * Indiana Jones and the Great Circle (Game doesn't start) ❌
 
 ## K
