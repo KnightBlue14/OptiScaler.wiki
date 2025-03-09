@@ -50,4 +50,8 @@
 * Silent Hill 2 Remake (tested on DLSS inputs) ✔️
 
 ## U
-* Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️
+* Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️  
+
+## W
+* The Witcher 3 (tested on XeSS inputs) ✔️
+
