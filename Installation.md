@@ -17,6 +17,9 @@
 ### Fakenvapi Installation
 [Installation](Fakenvapi)
 
+### Update OptiScaler when using DLSS Enabler  
+[Update DLSS Enabler](Update-OptiScaler-when-using-DLSS-Enabler)
+
 ---
 > [!NOTE]
 > ### _Example of correct installation (with additional Fakenvapi and Nukem mod)_
