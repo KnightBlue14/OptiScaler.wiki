@@ -1,5 +1,7 @@
 > [!IMPORTANT]
 > FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPU's 
+>
+> According to compatibility reports most probably FSR4 is not supportted on Vulkan yet
 
 > [!NOTE]
 > Until we implement a detection, you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
