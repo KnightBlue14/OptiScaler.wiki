@@ -7,8 +7,8 @@
 > _Fair warning, Nightly builds have Debug logging forced by default due to being bleeding-edge. If everything is working fine, then you can save storage space by disabling it by leaving `LogFile=` blank._
 
 ### OptiScaler Installation
-* [Automated Installation]()
-* [Manual Installation]()
+* [Automated Installation](Automated -Installation)
+* [Manual Installation](Manual-Installation)
 
 ### Nukem's dlssg-to-fsr3 Installation
 [Installation]()
