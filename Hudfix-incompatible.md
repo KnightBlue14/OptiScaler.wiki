@@ -9,6 +9,7 @@
 * F1 2021
 * Final Fantasy VII Rebirth
 * Ghost of Tsushima
+* Grand Theft Auto V Enhanced
 * Marvel's Spider-Man
 * Marvel's Spider-Man: Miles Morales
 * Marvel's Spider-Man 2
