@@ -58,7 +58,7 @@
 
 ## S
 * Starfield ❌ 
-* Senua's Saga: Hellblade 2 (tested on FSR3 input) ✔️
+* Senua's Saga: Hellblade 2 (tested on FSR3 and DLSS input, rare crashing, unsure if driver or optiscaler) ✔️
 * Silent Hill 2 Remake (tested on DLSS inputs) ✔️
 * Shadow of the Tomb Raider (tested on DLSS inputs) ✔️
 
