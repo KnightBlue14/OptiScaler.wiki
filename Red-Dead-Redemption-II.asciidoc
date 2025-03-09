@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|Optiscaler 0.7.7-pre7
+
+|**Filename**
+|`winmm.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS, FSR2
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|OptiFG HUDfix might not be working properly, depending on the version
+
+|**Notes**
+|Use Optiscaler as `winmm.dll` to successfully load, **AMD/Intel** users might also need `Fakenvapi` if DLSS isn't exposed
+
+|**Reported By**
+|-
+|=== 
