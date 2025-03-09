@@ -19,7 +19,7 @@
 ## C
 * Control ✔️
 * Control (with HDR-Ultrawide-DLSS-RT unofficial patch) ❌
-* Cyberpunk 2077 ✔️ (Need to use FSR or XeSS inputs)
+* Cyberpunk 2077 ✔️ (Need to use FSR or XeSS inputs, Crashes on Windows 10)
 
 ## D
 * Deep Rock Galactic (tested on DLSS Input) ✔️ 
