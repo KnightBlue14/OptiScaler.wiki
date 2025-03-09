@@ -36,7 +36,7 @@
 * Horizon Zero Dawn Remastered ✔️  
 
 ## I
-* Indiana Jones and the Great Circle (Game doesn't start) ❌
+* Indiana Jones and the Great Circle ❌ (Game doesn't start)
 
 ## K
 * Kingdom Come: Deliverance II ✔️ 
