@@ -20,10 +20,10 @@
 * Cyberpunk 2077 ✔️ (Need to use FSR or XeSS inputs)
 
 ## D
-* Deep Rock Galactic ✔️ 
+* Deep Rock Galactic (tested on DLSS Input) ✔️ 
 
 ## F
-* Final Fantasy VII Rebirth ✔️ 
+* Final Fantasy VII Rebirth (tested on DLSS Input) ✔️ 
 
 ## G
 * Ghost of Tsushima ✔️  
