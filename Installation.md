@@ -9,6 +9,7 @@
 ### OptiScaler Installation
 * [Automated Installation](Automated-Installation)
 * [Manual Installation](Manual-Installation)
+* [Legacy Installation (Deprecated)](Legacy-Installation)
 
 ### Nukem's dlssg-to-fsr3 Installation
 [Installation](Nukem's-dlssg‐to‐fsr3)
