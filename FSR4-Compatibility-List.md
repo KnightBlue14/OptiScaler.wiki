@@ -21,6 +21,7 @@
 
 ## D
 * Deep Rock Galactic (tested on DLSS Input) ✔️ 
+* Doom Eternal ❌
 
 ## F
 * Final Fantasy VII Rebirth (tested on DLSS Input) ✔️ 
@@ -40,6 +41,9 @@
 
 ## N
 * No Man's Sky ❌ (Cursed Vulkan Renderer, can work with 3.1 though)
+
+## P
+* Party Animals ❌
 
 ## R
 * Red Dead Redemption 2 ✔️
