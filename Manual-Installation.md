@@ -1,4 +1,3 @@
-## Manual Installation
 #### For Nvidia
 
 **`Step-by-step installation:`**  
