@@ -1,4 +1,3 @@
-## Installation
 > [!CAUTION]
 > _**Warning**: **Do not use this mod with online games.** It may trigger anti-cheat software and cause bans!_
 
