@@ -1,10 +1,15 @@
 > [!IMPORTANT]
-> #### This is `not` a complete list of games supported by OptiScaler.
+> **This is `not` a complete list of games supported by OptiScaler.**
+>
 > OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
 > The list below includes games and configuration options shared by our community members.
 
 > [!NOTE]
 > For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
+
+
+[Template](CL-Template) for entries
+
 
 ## A
 [Alan Wake II](Alan-Wake-II)  
@@ -77,5 +82,3 @@
 [The Callisto Protocol](The-Callisto-Protocol)  
 [Thymesia](Thymesia)
 
----
-[Template](CL-Template) for entries
