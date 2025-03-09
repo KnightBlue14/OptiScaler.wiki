@@ -8,6 +8,7 @@
 
 ## A
 * Alan Wake 2 ❌
+* Atomic Heart (tested on DLSS Input) ✔️
 * Avowed (tested on DLSS input) ✔️
 
 ## B  
