@@ -13,7 +13,7 @@
 |`AMD 6700XT`
 
 |**Inputs**
-|`DLSS` enabled in-game
+|`DLSS` enabled in-game -> had to set up `fakenvapi` for this
 
 |**Settings**
 |`XeSS` and all `FSR` upscalers work fine
