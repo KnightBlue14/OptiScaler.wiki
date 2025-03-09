@@ -4,7 +4,7 @@
 > According to compatibility reports most probably FSR4 is not supportted on Vulkan yet
 
 > [!NOTE]
-> Until we implement a detection, you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
+> With latest nightly OptiScaler will try to locate `amdxcffx64.dll`, if it fails you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler. For games that's not compatible, FSR4 can be disabled by setting `Fsr4Update=false` in `OptiScaler.ini` file.
 > 
 > **This is `not` a complete list of games supported by OptiScaler.**
 
