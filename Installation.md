@@ -19,6 +19,9 @@
 ### Update OptiScaler when using DLSS Enabler  
 [Update DLSS Enabler](Update-OptiScaler-when-using-DLSS-Enabler)
 
+### Uninstallation
+[Uninstalation](Uninstallation)
+
 ---
 > [!NOTE]
 > ### _Example of correct installation (with additional Fakenvapi and Nukem mod)_
