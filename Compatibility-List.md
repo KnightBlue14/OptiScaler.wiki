@@ -53,7 +53,8 @@
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
 [Minecraft RTX](Minecraft-RTX)  
-[Minecraft RTX (Minecraft Education)](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX-%28Minecraft-Education%29)
+[Minecraft RTX (Minecraft Education)](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX-%28Minecraft-Education%29)  
+[Monster Hunter Wilds](Monster-Hunter-Wilds)
 
 ## N
 [No Man's Sky](No-Man's-Sky)
