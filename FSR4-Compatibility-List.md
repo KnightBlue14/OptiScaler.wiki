@@ -16,7 +16,7 @@
 * Avowed (tested on DLSS input) ✔️
 
 ## B  
-* Baldur's Gate 3 (tested on DLSS input, need to use DX11 .exe)
+* Baldur's Gate 3 (tested on DLSS input, need to use DX11 .exe) ✔️
 * Black Myth: Wukong ✔️
 
 ## C
