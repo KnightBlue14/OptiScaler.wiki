@@ -1,12 +1,12 @@
 > [!IMPORTANT]
-> FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPU's 
+> FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPUs 
 >
-> According to compatibility reports most probably FSR4 is not supportted on Vulkan yet
+> According to compatibility reports, FSR4 most likely doesn't support Vulkan yet
 
 > [!NOTE]
-> With latest nightly OptiScaler will try to locate `amdxcffx64.dll`, if it fails you need to search `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
+> With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
 >
-> For games that's not compatible, FSR4 can be disabled by setting `Fsr4Update=false` in `OptiScaler.ini` file.
+> For games that are not compatible, FSR4 can be disabled by setting `Fsr4Update=false` in `OptiScaler.ini` file.
 > 
 > **This is `not` a complete list of games supported by OptiScaler.**
 
@@ -16,7 +16,7 @@
 * Avowed (tested on DLSS input) ✔️
 
 ## B  
-* Baldur's Gate 3 (tested on DLSS input, need to use DX11 .exe. Arguably not worth due to lower performance to Vulkan during tests) ✔️
+* Baldur's Gate 3 ✔️ (tested on DLSS input, need to use DX11 .exe. Arguably not worth due to lower performance to Vulkan during tests)
 * Black Myth: Wukong ✔️
 
 ## C
@@ -79,5 +79,5 @@
 * Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️  
 
 ## W
-* The Witcher 3 (tested on XeSS inputs) ✔️
+* The Witcher 3 Next Gen (tested on XeSS inputs) ✔️
 
