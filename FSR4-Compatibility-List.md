@@ -12,6 +12,7 @@
 
 ## A
 * Alan Wake 2 ❌
+* Amid Evil ✔️
 * Atomic Heart (tested on DLSS Input) ✔️
 * Avowed (tested on DLSS input) ✔️
 
