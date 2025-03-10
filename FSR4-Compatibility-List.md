@@ -28,6 +28,7 @@
 * Death Stranding Director's Cut ❌
 * Deep Rock Galactic (tested on DLSS Input) ✔️ 
 * Doom Eternal ❌
+* Dragon's Dogma II (set FGType=nofg) ✔️ 
 
 ## E
 * Enshrouded ❌ (Cursed Vulkan Renderer, shimmering like crazy on grass and fog with DLSS translated inputs; have to fake NV)
