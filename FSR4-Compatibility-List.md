@@ -20,8 +20,7 @@
 * Black Myth: Wukong ✔️
 
 ## C
-* Control ✔️
-* Control (with HDR-Ultrawide-DLSS-RT unofficial patch) ❌
+* Control ❌
 * Cyberpunk 2077 ✔️ (Need to use FSR or XeSS inputs, Crashes on Windows 10)
 
 ## D
