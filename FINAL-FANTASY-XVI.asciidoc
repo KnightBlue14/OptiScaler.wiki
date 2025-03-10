@@ -22,10 +22,10 @@
 |-
 
 |**Known Issues**
-|DLSS FG doesn’t provide a HUDless resource, so using Nukem’s `dlssg-to-fsr3` mod will result in HUD ghosting
+|-
 
 |**Notes**
-|FSR 3.1 FG is coupled, can only be used with FSR upscaler
+|FSR 3.1 FG is coupled, can only be used with FSR upscaler, use latest `Nukems` mod 0.122 to ensure proper HUDless
 
 |**Reported By**
 |Voodoo
