@@ -16,7 +16,7 @@
 * Avowed (tested on DLSS input) ✔️
 
 ## B  
-* Baldur's Gate 3 (tested on DLSS input, need to use DX11 .exe. Arguably not worth due to lower performance to Vulkan) ✔️
+* Baldur's Gate 3 (tested on DLSS input, need to use DX11 .exe. Arguably not worth due to lower performance to Vulkan during tests) ✔️
 * Black Myth: Wukong ✔️
 
 ## C
