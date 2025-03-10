@@ -27,6 +27,9 @@
 * Deep Rock Galactic (tested on DLSS Input) ✔️ 
 * Doom Eternal ❌
 
+## E
+* Enshrouded ❌ (Cursed Vulkan Renderer, shimmering like crazy on grass and fog with DLSS translated inputs; have to fake NV)
+
 ## F
 * Final Fantasy VII Rebirth (tested on DLSS Input) ✔️ 
 
