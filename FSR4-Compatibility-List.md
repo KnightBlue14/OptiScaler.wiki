@@ -25,6 +25,7 @@
 * Cyberpunk 2077 ✔️ (Need to use FSR or XeSS inputs, Crashes on Windows 10)
 
 ## D
+* Death Stranding Director's Cut ❌
 * Deep Rock Galactic (tested on DLSS Input) ✔️ 
 * Doom Eternal ❌
 
