@@ -54,6 +54,7 @@
 
 ## L
 * Lies of P (tested on DLSS input) ✔️ 
+* Like A Dragon: Infinite Wealth (Use DLSS) ✔️ 
 
 ## M
 * Metro Exodus: Enhanced Edition ❌ (On-screen corruption, doesn't crash)
