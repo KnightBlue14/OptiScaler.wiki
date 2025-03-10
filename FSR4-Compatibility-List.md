@@ -64,6 +64,7 @@
 
 ## P
 * Party Animals ❌
+* Postal 4 ✔️
 
 ## R
 * Red Dead Redemption 2 (use DX12) ✔️
