@@ -31,7 +31,7 @@
 * Final Fantasy VII Rebirth (tested on DLSS Input) ✔️ 
 
 ## G
-* Ghost of Tsushima ✔️  
+* Ghost of Tsushima (tested on FSR3 input) ✔️  
 
 ## H
 * Hitman: World of Assassination (Use DLSS or XeSS)✔️
