@@ -61,6 +61,7 @@
 ## M
 * Metro Exodus: Enhanced Edition ❌ (On-screen corruption, doesn't crash)
 * Microsoft Flight Simulator 2020 ❌ (Tested on DLSS Input, Windows 10)
+* Microsoft Flight Simulator 2024 ✔️ 
 
 ## N
 * No Man's Sky ❌ (Cursed Vulkan Renderer, can work with 3.1 though)
