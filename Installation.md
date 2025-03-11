@@ -20,7 +20,7 @@
 [Update DLSS Enabler](Update-OptiScaler-when-using-DLSS-Enabler)
 
 ### Uninstallation
-[Uninstalation](Uninstallation)
+[Uninstallation](Uninstallation)
 
 ---
 > [!NOTE]
