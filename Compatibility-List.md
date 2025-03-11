@@ -34,7 +34,8 @@
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)  
 [Grand Theft Auto III - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-Vice-City-%E2%80%90-Definitive-Edition)  
 [Grand Theft Auto: Vice City - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-Vice-City-%E2%80%90-Definitive-Edition)  
-[Grand Theft Auto: San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition)  
+[Grand Theft Auto: San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition)    
+[Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced)
 
 ## H
 [Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice)  
