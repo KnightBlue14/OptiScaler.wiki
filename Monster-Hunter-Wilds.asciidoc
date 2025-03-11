@@ -22,7 +22,7 @@
 |Set `FGType=nofg` or `FGType=nukems` if you use Nukem mod in `Optiscaler.ini` in order to avoid the game hanging on closing
 
 |**Known Issues**
-|With default OptiFG setting, game hangs after closing - check FG settings above for the fix
+|With default OptiFG setting, game hangs after closing - check FG settings above for the fix; if crashing, use `Dxgi=false`
 
 |**Notes**
 |-
