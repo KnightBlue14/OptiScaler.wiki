@@ -84,7 +84,7 @@
 
 
 ## U
-* Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️  
+* Uncharted: Legacy of Thieves Collection (tested on DLSS inputs, set FG to nofg) ✔️  
 
 ## W
 * The Witcher 3 Next Gen (tested on XeSS inputs) ✔️
