@@ -11,7 +11,7 @@
 > **This is `not` a complete list of games supported by OptiScaler.**
 
 ## A
-* Alan Wake 2 ❌
+* Alan Wake 2 ✔️ (Crashes on Windows 10)
 * Amid Evil ✔️
 * Atomic Heart (tested on DLSS Input) ✔️
 * Avowed (tested on DLSS input) ✔️
