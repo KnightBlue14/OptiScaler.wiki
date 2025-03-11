@@ -25,7 +25,7 @@
 |With default OptiFG setting, game hangs after closing - check FG settings above for the fix; if crashing, use `Dxgi=false`
 
 |**Notes**
-|-
+|Requires REFramework to work
 
 |**Reported By**
 |-
