@@ -28,6 +28,7 @@
 * Death Stranding Director's Cut ❌
 * Deep Rock Galactic (tested on DLSS Input) ✔️ 
 * Doom Eternal ❌
+* Dragon Age: The Veilguard (DLSS crashes, FSR2 has broken graphics) ❌
 * Dragon's Dogma II (set FGType=nofg) ✔️ 
 
 ## E
