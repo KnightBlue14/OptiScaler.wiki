@@ -35,6 +35,7 @@
 
 ## F
 * Final Fantasy VII Rebirth (tested on DLSS Input) ✔️ 
+* Final Fantasy XVI (tested on DLSS input) ✔️ 
 
 ## G
 * Ghost of Tsushima (tested on FSR3 input) ✔️  
