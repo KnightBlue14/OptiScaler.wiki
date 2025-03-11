@@ -7,3 +7,8 @@
 > ```
 > WINEDLLOVERRIDES=dxgi=n,b %COMMAND% 
 > ```
+
+---
+> [!NOTE]
+> ### _Example of correct installation (with additional Fakenvapi and Nukem mod)_
+> ![Installation](https://github.com/user-attachments/assets/977a2a68-d117-42ea-a928-78ec43eedd28)
