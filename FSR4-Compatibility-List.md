@@ -76,7 +76,11 @@
 * Shadow of the Tomb Raider (tested on DLSS inputs) ✔️
 
 ## T
+* The Outer Worlds Spacer Choice Edition ✔️
+* Tiny Tina's Wonderlands ✔️
 * Tokyo Xtreme Racer (tested on DLSS inputs) ✔️
+
+
 
 ## U
 * Uncharted: Legacy of Thieves Collection (tested on DLSS inputs) ✔️  
