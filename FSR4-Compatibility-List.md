@@ -76,7 +76,8 @@
 * Starfield ❌ 
 * Senua's Saga: Hellblade 2 (tested on DLSS input) ✔️
 * Silent Hill 2 Remake (tested on DLSS inputs) ✔️
-* Shadow of the Tomb Raider (tested on DLSS inputs) ✔️
+* Shadow of the Tomb Raider (tested on DLSS inputs) ✔️  
+* S.T.A.L.K.E.R. 2: Heart of Chornobyl ✔️  
 
 ## T
 * The Outer Worlds Spacer Choice Edition ✔️
