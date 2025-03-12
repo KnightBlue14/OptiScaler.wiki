@@ -41,7 +41,7 @@
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ❌  | DLSS  | On-screen corruption, doesn't crash  |
 | Microsoft Flight Simulator 2020 |  ❌  |   | Tested with Windows 10, need to test with Windows 11  |
-| Microsoft Flight Simulator 2024 |  ✔️  |   |   |
+| Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
 | No Man's Sky |  ❌  |   | Vulkan |
 | Party Animals |  ❌  |   |   |
 | Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
