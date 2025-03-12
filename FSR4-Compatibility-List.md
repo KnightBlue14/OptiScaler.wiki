@@ -5,13 +5,16 @@
 > **Windows 10** support is **hit and miss** - problem with AGS/Agility SDK
 
 > [!NOTE]
-> With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
+> **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
 >
-> **With latest nightly FSR4 will be enabled when a RDNA4 card detected.  
-> If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.  
-> If you have IQ issues please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
+> **With latest nightly PotatoOfDoom added experimental support for updating of the DirectX 12 Agility SDK. Which would help games crashing on Windows 10. To make it work copy `D3D12_Optiscaler` folder in OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
+>
+> With latest nightly FSR4 will be enabled when a RDNA4 card detected.  
+> If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.
+>
+> **If you have IQ issues please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
-> 
+>
 > **This is `not` a complete list of games supported by OptiScaler.**
 
 
