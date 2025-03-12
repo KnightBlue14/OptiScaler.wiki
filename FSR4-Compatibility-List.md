@@ -43,7 +43,7 @@
 | No Man's Sky |  ❌  |   | Vulkan |
 | Party Animals |  ❌  |   |   |
 | Postal 4 |  ✔️  |   |   |
-| Red Dead Redemption 2 |  ✔️  |   |  Use DX12 |
+| Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Starfield |  ❌  |   |   |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  |   |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) |
@@ -53,4 +53,4 @@
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  |
-| The Witcher 3 Next Gen |  ✔️  | XeSS |   |
+| The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
