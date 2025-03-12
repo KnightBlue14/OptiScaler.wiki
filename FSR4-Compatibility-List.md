@@ -11,9 +11,9 @@
 > **This is `not` a complete list of games supported by OptiScaler.**
 
 
-| Game | FSR4 | Inputs | Notes |
-| ---- | :----: | :------: | ----- |
-| Alan Wake 2 |  ✔️ | DLSS | Crashes on Windows 10, needs Nukem's mod?? |
+| Game | FSR4 | Inputs | Notes | Images | 
+| ---- | :----: | :------: | ----- | :-----: |
+| Alan Wake 2 |  ✔️ | DLSS | Crashes on Windows 10, needs Nukem's mod?? | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Amid Evil |  ✔️  |   |   |
 | Atomic Heart |  ✔️  | DLSS |   |
 | Avowed |  ✔️  | DLSS |   |
