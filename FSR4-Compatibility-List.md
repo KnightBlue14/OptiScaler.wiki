@@ -22,7 +22,7 @@
 | Control  |  ❌  | DLSS  |   |
 | Cyberpunk 2077|  ✔️ | FSR, XeSS  |  Crashes on Windows 10 |
 | Death Stranding Director's Cut |  ❌  | DLSS  |   |
-| Deep Rock Galactic |  ✔️  | DLSS |   |
+| Deep Rock Galactic |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Doom Eternal |  ❌  | DLSS  |   |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
@@ -46,7 +46,7 @@
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 |
 | Starfield |  ❌  |   |   |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  |   |
-| Silent Hill 2 Remake |  ✔️  | DLSS  |   |
+| Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
