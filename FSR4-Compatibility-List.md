@@ -35,6 +35,7 @@
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |   |
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable `Non-Linear PQ Input` for better IQ |
 | Ghost of Tsushima |  ✔️  | FSR3  |   |
+| God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   |
 | Hogwarts Legacy |  ✔️  |   |   |    |
