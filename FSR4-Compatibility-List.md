@@ -16,7 +16,7 @@
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
 | Alan Wake 2 |  ✔️ | DLSS | Crashes on Windows 10, needs Nukem's mod enabled?? | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
-| Amid Evil |  ✔️  |   |   |
+| Amid Evil |  ✔️  | DLSS |   |
 | Atomic Heart |  ✔️  | DLSS |   |
 | Avowed |  ✔️  | DLSS |   |
 | Baldur's Gate 3 |  ✔️  | DLSS | DX11 version. Arguably not worth due to lower performance. |
@@ -36,7 +36,7 @@
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jusant |  ✔️  | DLSS  |   |
-| Kingdom Come: Deliverance II |  ✔️  |   |   |
+| Kingdom Come: Deliverance II |  ✔️  | DLSS |   |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ❌  | DLSS  | On-screen corruption, doesn't crash  |
@@ -45,7 +45,7 @@
 | No Man's Sky |  ❌  |   | Vulkan |
 | Party Animals |  ❌  |   |   |
 | Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
-| Postal 4 |  ✔️  |   |   |
+| Postal 4 |  ✔️  | DLSS |   |
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Starfield |  ❌  |   |   |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  |   |
