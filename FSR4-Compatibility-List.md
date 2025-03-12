@@ -1,13 +1,14 @@
 > [!IMPORTANT]
 > FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPUs 
 >
-> According to compatibility reports, FSR4 most likely doesn't support Vulkan yet
-> Windows 10 support is hit and miss - problem with AGS/Agility SDK
+> According to compatibility reports, FSR4 most likely **doesn't support Vulkan** yet  
+> **Windows 10** support is **hit and miss** - problem with AGS/Agility SDK
 
 > [!NOTE]
 > With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.  
 >
-> **With latest nightly FSR4 will be enabled when a RDNA4 card detected. Sometimes detection might fail, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.**
+> **With latest nightly FSR4 will be enabled when a RDNA4 card detected.  
+> If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.**
 > 
 > **This is `not` a complete list of games supported by OptiScaler.**
 
