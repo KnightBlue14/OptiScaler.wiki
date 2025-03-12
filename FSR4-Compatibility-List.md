@@ -47,8 +47,9 @@
 | Party Animals |  ❌  |   |   |
 | Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
 | Postal 4 |  ✔️  | DLSS |   |
-| Rise of the Ronin |  ❌  |   |   |
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
+| Rise of the Ronin |  ❌  |   |   |
+| RoboCop: Rogue City |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |
 | Starfield |  ❌  |   |   |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4)  |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) |
