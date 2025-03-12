@@ -35,11 +35,14 @@
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |   |
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable `Non-Linear PQ Input` for better IQ |
 | Ghost of Tsushima |  ✔️  | FSR3  |   |
+| Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   |
 | Hogwarts Legacy |  ✔️  |   |   |    |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
+| Horizon Zero Dawn Complete Edition |  ✔️  | DLSS  | Not the Remastered version  |
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jusant |  ✔️  | DLSS  |   |
+| Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS |   |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
@@ -51,6 +54,7 @@
 | Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
 | Postal 4 |  ✔️  | DLSS |   |
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
+| Returnal |  ✔️  | XeSS, DLSS  |  |   |
 | Rise of the Ronin |  ❌  |   |   |
 | RoboCop: Rogue City |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |
 | Starfield |  ❌  |   |   |
@@ -59,8 +63,9 @@
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
 | Star Wars: Outlaws |  ❌  |   |   |
-| The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
+| Talos Principle 2 |  ✔️  | FSR  | XeSS & DLSS cause graphics problems  |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
+| The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  |
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
