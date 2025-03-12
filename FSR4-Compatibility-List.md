@@ -44,6 +44,7 @@
 | Microsoft Flight Simulator 2024 |  ✔️  |   |   |
 | No Man's Sky |  ❌  |   | Vulkan |
 | Party Animals |  ❌  |   |   |
+| Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
 | Postal 4 |  ✔️  |   |   |
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Starfield |  ❌  |   |   |
