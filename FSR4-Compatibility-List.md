@@ -22,7 +22,7 @@
 | Baldur's Gate 3 |  ✔️  | DLSS | DX11 version. Arguably not worth due to lower performance. |
 | Black Myth: Wukong |  ✔️  |   |   |
 | Control  |  ❌  | DLSS  |   |
-| Cyberpunk 2077|  ✔️ | FSR, XeSS  |  Crashes on Windows 10 |
+| Cyberpunk 2077|  ✔️ | FSR, XeSS  |  Crashes on Windows 10 | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
 | Death Stranding Director's Cut |  ❌  | DLSS  |   |
 | Deep Rock Galactic |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Doom Eternal |  ❌  | DLSS  |   |
