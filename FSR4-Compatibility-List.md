@@ -36,8 +36,8 @@
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable `Non-Linear PQ Input` for better IQ |
 | Ghost of Tsushima |  ✔️  | FSR3  |   |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   |
-| Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Hogwarts Legacy |  ✔️  |   |   |    |
+| Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jusant |  ✔️  | DLSS  |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS |   |
