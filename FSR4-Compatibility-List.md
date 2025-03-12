@@ -46,6 +46,7 @@
 | Party Animals |  ❌  |   |   |
 | Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
 | Postal 4 |  ✔️  | DLSS |   |
+| Rise of the Ronin |  ❌  |   |   |
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Starfield |  ❌  |   |   |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  |   |
