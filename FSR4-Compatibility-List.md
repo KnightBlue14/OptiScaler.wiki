@@ -52,6 +52,7 @@
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
+| Star Wars: Outlaws |  ❌  |   |   |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
