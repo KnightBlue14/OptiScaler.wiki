@@ -73,5 +73,4 @@
 | The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
-
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
