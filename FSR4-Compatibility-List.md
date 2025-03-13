@@ -38,6 +38,7 @@
 | Dead Island 2 |  ✔️  | FSR 2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
+| Destroy All Humans! 2 - Reprobed | ✔️ | DLSS | Use DX12 |
 | Diablo II: Resurrected |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | Doom Eternal |  ❌  | DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
@@ -45,6 +46,7 @@
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) |
+| F1 Manager 2024 | ✔️ | DLSS |   |
 | Ghost of Tsushima |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |
 | God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
