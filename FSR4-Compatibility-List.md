@@ -76,6 +76,7 @@
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4)  |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
+| Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
 | Star Wars: Outlaws |  ❌  |   |   |
 | Talos Principle 2 |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
