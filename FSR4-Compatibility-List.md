@@ -47,7 +47,7 @@
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jusant |  ✔️  | DLSS  |   |
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
-| Kingdom Come: Deliverance II |  ✔️  | DLSS |   |
+| Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR |   |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ❌  | DLSS  | On-screen corruption, doesn't crash  |
