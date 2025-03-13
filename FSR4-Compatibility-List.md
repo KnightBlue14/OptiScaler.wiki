@@ -2,7 +2,7 @@
 > FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPUs 
 >
 > According to compatibility reports, FSR4 most likely **doesn't support Vulkan** yet  
-> **Windows 10** might need Agility SDK, check [here](DirectX-12-Agility-SDK)
+> **Windows 10** might need Agility SDK, check [here](#DirectX-12-Agility-SDK)
 
 > [!NOTE]
 > **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
@@ -34,7 +34,7 @@
 | Banishers: Ghosts of New Eden |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Black Myth: Wukong |  ✔️  |   |   |
 | Control  |  ❌  | DLSS  |   |
-| Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs `FsrAgilitySDKUpgrade` | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
+| Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs [FsrAgilitySDKUpgrade]((#DirectX-12-Agility-SDK)) | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Diablo II: Resurrected |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
@@ -43,7 +43,7 @@
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |   |
-| Final Fantasy XVI |  ✔️  | DLSS  | Enable `Non-Linear PQ Input` for better IQ |
+| Final Fantasy XVI |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  |
 | Ghost of Tsushima |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) |
 | God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
@@ -54,7 +54,7 @@
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jusant |  ✔️  | DLSS  |   |
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
-| Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs `FsrAgilitySDKUpgrade`  |
+| Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade]((#DirectX-12-Agility-SDK))  |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ❌  | DLSS  | On-screen corruption, doesn't crash  |
