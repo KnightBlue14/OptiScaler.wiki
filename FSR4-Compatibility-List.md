@@ -42,7 +42,7 @@
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
-| Final Fantasy VII Rebirth |  ✔️  | DLSS  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
+| Final Fantasy VII Rebirth |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  |
 | Ghost of Tsushima |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) |
 | God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
