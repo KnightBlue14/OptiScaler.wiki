@@ -22,6 +22,7 @@
 [Control Ultimate Edition](Control-Ultimate-Edition)
 
 ## D
+[Dead Island 2](Dead-Island-2)
 [Dead Space Remastered](Dead-Space-Remastered)  
 [DOOM Eternal](DOOM-Eternal)  
 [Dying Light 2](Dying-Light-2)
