@@ -23,11 +23,11 @@
 
 |**Known Issues**
 a|
-Optiscaler doesn't detect Hogwarts Legacy correctly as a UE game, and doesn't apply Xmas lights fix properly +
-https://github.com/user-attachments/assets/80d6a112-9704-4335-8da3-9f9859ba0eda[Xmas lights-sparkles sample], XeSS requires AutoExposure ON to work properly
+Optiscaler doesn't detect Hogwarts correctly as a UE game, and doesn't apply Xmas lights fix +
+https://github.com/user-attachments/assets/80d6a112-9704-4335-8da3-9f9859ba0eda[Xmas lights-sparkles sample]; **XeSS** requires AutoExposure ON to work properly
 
 |**Notes**
-|Setting the above commands in `nvngx.ini` should fix FSR upscaler
+|Setting the above commands in `Optiscaler.ini`/`nvngx.ini` should fix FSR upscaler
 
 |**Reported By**
 |FakeMichau
