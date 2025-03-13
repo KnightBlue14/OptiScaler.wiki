@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPUs 
 >
-> According to compatibility reports, FSR4 most likely **doesn't support Vulkan** yet  
+> According to compatibility reports, FSR4 **doesn't support Vulkan** yet  
 > **Windows 10** might need Agility SDK, check [here](#DirectX-12-Agility-SDK)
 
 > [!NOTE]
@@ -30,7 +30,7 @@
 | Amid Evil |  ✔️  | DLSS |   |
 | Atomic Heart |  ✔️  | DLSS |   |
 | Avowed |  ✔️  | DLSS |   |
-| Baldur's Gate 3 |  ✔️  | DLSS | DX11 version. Arguably not worth due to lower performance. |
+| Baldur's Gate 3 |  ✔️  | DLSS | DX11 version, use FSR3 w/Dx12. Arguably not worth due to lower performance. |
 | Banishers: Ghosts of New Eden |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Black Myth: Wukong |  ✔️  |   |   |
 | Control  |  ❌  | DLSS  |   |
@@ -39,7 +39,7 @@
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Diablo II: Resurrected |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
-| Doom Eternal |  ❌  | DLSS  |   |
+| Doom Eternal |  ❌  | DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
