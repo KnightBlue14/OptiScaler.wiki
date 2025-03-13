@@ -12,7 +12,7 @@
 > With latest nightly FSR4 will be enabled when a RDNA4 card detected.  
 > If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.
 >
-> **If you have IQ issues please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
+> **If you have image quality issues please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
 >
 > **This is `not` a complete list of games supported by OptiScaler.**
