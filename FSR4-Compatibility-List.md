@@ -36,6 +36,7 @@
 | Control  |  ❌  | DLSS  |   |
 | Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK) | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
 | Dead Island 2 |  ✔️  | FSR 2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
+| Dead Space (2023) |  ❌  | FSR2, DLSS  |  Crashes when applying FSR3 Upscaling  |
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Destroy All Humans! 2 - Reprobed | ✔️ | DLSS | Use DX12 |
