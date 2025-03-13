@@ -68,7 +68,7 @@
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
 | Star Wars: Jedi Survivor |  ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. |
 | Star Wars: Outlaws |  ❌  |   |   |
-| Talos Principle 2 |  ✔️  | FSR  | XeSS & DLSS cause graphics problems  |
+| Talos Principle 2 |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
