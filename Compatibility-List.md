@@ -18,6 +18,9 @@
 ## B
 [Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden)  
 
+## C
+[Control Ultimate Edition](Control-Ultimate-Edition)
+
 ## D
 [Dead Space Remastered](Dead-Space-Remastered)  
 [DOOM Eternal](DOOM-Eternal)  
