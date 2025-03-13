@@ -58,7 +58,7 @@
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
-| Metro Exodus: Enhanced Edition |  ❌  | DLSS  | On-screen corruption with Performance and Quality presets  |
+| Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
 | Microsoft Flight Simulator 2020 |  ❌  |   | Tested with Windows 10, need to test with Windows 11  |
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
 | No Man's Sky |  ❌  |   | Vulkan |
