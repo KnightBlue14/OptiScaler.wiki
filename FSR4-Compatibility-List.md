@@ -63,7 +63,7 @@
 | No Man's Sky |  ❌  |   | Vulkan |
 | NINJA GAIDEN 2 Black | ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) |
 | Party Animals |  ❌  |   |   |
-| Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
+| Pacific Drive |  ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi) |
 | Postal 4 |  ✔️  | DLSS |   |
 | Red Dead Redemption 2 |  ✔️  |   |  Use DX12 | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Returnal |  ✔️  | XeSS, DLSS  |  |   |
