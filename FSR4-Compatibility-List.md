@@ -44,7 +44,7 @@
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  |
-| Ghost of Tsushima |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) |
+| Ghost of Tsushima |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |
 | God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa) |
@@ -70,6 +70,7 @@
 | Rise of the Ronin |  ❌  |   |   |
 | RoboCop: Rogue City |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |
 | Starfield |  ❌  |   |   |
+| Star Wars Jedi: Survivor | ✔️  | DLSS  | | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4)  |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
