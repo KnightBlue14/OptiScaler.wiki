@@ -88,4 +88,4 @@
 [Thymesia](Thymesia)
 
 ## W
-[Way of the Hunter](Way of the Hunter)
+[Way of the Hunter](Way-of-the-Hunter)
