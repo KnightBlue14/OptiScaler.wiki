@@ -66,6 +66,7 @@
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
+| Star Wars: Jedi Survivor |  ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. |
 | Star Wars: Outlaws |  ❌  |   |   |
 | Talos Principle 2 |  ✔️  | FSR  | XeSS & DLSS cause graphics problems  |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
