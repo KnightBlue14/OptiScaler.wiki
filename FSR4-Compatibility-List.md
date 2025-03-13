@@ -42,7 +42,7 @@
 | God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa) |
-| Hogwarts Legacy |  ✔️  |   |   |    |
+| Hogwarts Legacy |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/93efac59-5a15-4d24-991c-2d45ec02923c)   |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Horizon Zero Dawn Complete Edition |  ✔️  | DLSS  | Not the Remastered version  |
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
@@ -55,6 +55,7 @@
 | Microsoft Flight Simulator 2020 |  ❌  |   | Tested with Windows 10, need to test with Windows 11  |
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
 | No Man's Sky |  ❌  |   | Vulkan |
+| NINJA GAIDEN 2 Black | ✔️  | DLSS  |  |  |
 | Party Animals |  ❌  |   |   |
 | Pacific Drive |  ✔️  | DLSS  | Use Fakenvapi |
 | Postal 4 |  ✔️  | DLSS |   |
