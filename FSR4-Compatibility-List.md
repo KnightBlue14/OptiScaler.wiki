@@ -67,7 +67,7 @@
 | Pacific Drive |  ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi) |
 | Postal 4 |  ✔️  | DLSS |   |
 | Red Dead Redemption |  ✔️  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
-| Red Dead Redemption 2 |  ✔️  |   |  Use DX12, [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
+| Red Dead Redemption 2 |  ✔️  | DLSS |  Use DX12, [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Returnal |  ✔️  | XeSS, DLSS  |  |   |
 | Rise of the Ronin |  ❌  |   |   |
 | RoboCop: Rogue City |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |
