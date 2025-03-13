@@ -25,6 +25,7 @@
 | Atomic Heart |  ✔️  | DLSS |   |
 | Avowed |  ✔️  | DLSS |   |
 | Baldur's Gate 3 |  ✔️  | DLSS | DX11 version. Arguably not worth due to lower performance. |
+| Banishers: Ghosts of New Eden |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Black Myth: Wukong |  ✔️  |   |   |
 | Control  |  ❌  | DLSS  |   |
 | Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  Crashes on Windows 10 | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
