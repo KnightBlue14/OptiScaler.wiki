@@ -62,7 +62,8 @@
 | Guardians of the Galaxy |  ✔️  | DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hi-Fi RUSH | ✔️ | DLSS, XeSS |   |
-| Hitman: World of Assassination |  ✔️  | DLSS, XeSS  | Spoofing disables RT options, better use XeSS inputs on Intel/AMD  | [1](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa) [2](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) |
+| Hitman 3 |  ✔️  | DLSS, XeSS  | Spoofing disables RT options, better use XeSS inputs on Intel/AMD  | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) |
+| Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa)  |
 | Hogwarts Legacy |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/93efac59-5a15-4d24-991c-2d45ec02923c)   |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Horizon Zero Dawn Complete Edition |  ✔️  | DLSS  | Not the Remastered version  |
