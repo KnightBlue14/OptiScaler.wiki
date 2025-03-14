@@ -51,7 +51,7 @@
 | F1 Manager 2024 | ✔️ | DLSS |   |
 | Ghost of Tsushima |  ✔️  | FSR3, DLSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |
 | God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
-| Guardians of the Galaxy |  ❌  |   |   |
+| Guardians of the Galaxy |  ❌  | DLSS | causes crashes upon reaching main menu |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hi-Fi RUSH | ✔️ | DLSS, XeSS |   |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa) |
