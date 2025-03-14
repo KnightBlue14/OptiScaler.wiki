@@ -96,7 +96,7 @@
 | Talos Principle 2 |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with Nukems  |
-| The Outer Worlds Spacer Choice Edition |  ✔️  |   |   |
+| The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
