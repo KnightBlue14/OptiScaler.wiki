@@ -100,6 +100,7 @@
 | Star Wars: Outlaws |  ❌  |   |   |
 | Supraland |  ✔️  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | Talos Principle 2 |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
+| The Thaumaturge |  ❌  | DLSS XeSS  | FSR input crashes, other inputs boot but fail to render dialogue/conversations  |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with Nukems  |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
