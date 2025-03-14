@@ -53,7 +53,7 @@
 | F1 Manager 2024 | ✔️ | DLSS |   |
 | Ghost of Tsushima |  ✔️  | FSR3, DLSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |  
 | Ghostrunner |  ✔️  | DLSS  | Game must run in DX12  | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
-| Ghostwire: Tokyo |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
+| Ghostwire: Tokyo |  ✔️  | DLSS, FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
 | God of War |  ✔️  | DLSS  | **Dx11 game**, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Guardians of the Galaxy |  ✔️  | DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
