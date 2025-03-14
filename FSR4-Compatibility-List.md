@@ -28,7 +28,8 @@
 | ---- | :----: | :------: | ----- | :-----: |
 | Alan Wake 2 |  ✔️ | DLSS | Crashes on Windows 10, needs Nukem's mod enabled?? | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Amid Evil |  ✔️  | DLSS |   |
-| Atomic Heart |  ✔️  | DLSS |   |
+| Atomic Heart |  ✔️  | DLSS |   |  
+| A Plaque Tale Requiem | ✔️ | DLSS | Use ´fakenvapi´ ; Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |  
 | Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3 | Was not able to test DLSS |
 | Avowed |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
 | Baldur's Gate 3 |  ✔️  | DLSS | DX11 version, use FSR3 w/Dx12. Arguably not worth due to lower performance than just using Vulkan or dx11 w/ FSR2 + TAA. |
