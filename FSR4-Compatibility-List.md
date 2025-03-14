@@ -73,7 +73,7 @@
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
-| Microsoft Flight Simulator 2020 |  ❌  |   |  Tested with Windows 10 & FsrAgilitySDKUpgrade, need to test with Windows 11  |
+| Microsoft Flight Simulator 2020 |  ❌  |   |  Tested with Windows 10 & FsrAgilitySDKUpgrade, crashes with both DLSS & FSR2, need to test with Windows 11  |
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
 | No Man's Sky |  ❌  |   | Vulkan |
 | NINJA GAIDEN 2 Black | ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) |
