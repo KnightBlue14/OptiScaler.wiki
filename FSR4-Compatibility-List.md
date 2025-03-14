@@ -29,6 +29,7 @@
 | Alan Wake 2 |  ✔️ | DLSS | Crashes on Windows 10, needs Nukem's mod enabled?? | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Amid Evil |  ✔️  | DLSS |   |
 | Atomic Heart |  ✔️  | DLSS |   |
+| Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3 |   |
 | Avowed |  ✔️  | DLSS |   |
 | Baldur's Gate 3 |  ✔️  | DLSS | DX11 version, use FSR3 w/Dx12. Arguably not worth due to lower performance. |
 | Banishers: Ghosts of New Eden |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
