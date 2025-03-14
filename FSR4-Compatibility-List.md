@@ -30,9 +30,9 @@
 | Amid Evil |  ✔️  | DLSS |   |
 | Atomic Heart |  ✔️  | DLSS |   |  
 | A Plaque Tale Requiem | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) ; Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |  
-| Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3, DLSS |  |
+| Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3 | Was not able to test DLSS |
 | Avowed |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
-| Baldur's Gate 3 |  ✔️  | DLSS | DX11 version, use FSR3 w/Dx12. Arguably not worth due to lower performance than just using Vulkan or dx11 w/ FSR2 + TAA. |
+| Baldur's Gate 3 |  ✔️  | DLSS | **DX11 game**, Arguably not worth due to lower performance than just using Vulkan or Dx11 w/ FSR2 + TAA. *Need to check Sync options for performance* |
 | Banishers: Ghosts of New Eden |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Black Myth: Wukong |  ✔️  |   |   |
 | Control  |  ❌  | DLSS  |   |
@@ -47,12 +47,14 @@
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
+| Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, don't use ReShade, causes crashes | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) |
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | Final Fantasy XVI |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) |
 | F1 Manager 2024 | ✔️ | DLSS |   |
 | Ghost of Tsushima |  ✔️  | FSR3, DLSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |  
 | Ghostrunner |  ✔️  | DLSS  | Game must run in DX12  | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
-| God of War |  ✔️  | DLSS  | Dx11 game 👀, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
+| Ghostwire: Tokyo |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
+| God of War |  ✔️  | DLSS  | **Dx11 game**, use FSR3 w/Dx12  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Guardians of the Galaxy |  ✔️  | DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Hellblade: Senua's Sacrifice |  ✔️  | DLSS  |   |
 | Hi-Fi RUSH | ✔️ | DLSS, XeSS |   |
@@ -64,6 +66,7 @@
 | Jusant |  ✔️  | DLSS  |   |
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
+| The Last of Us | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
