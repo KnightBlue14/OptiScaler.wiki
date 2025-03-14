@@ -31,7 +31,7 @@
 | Atomic Heart |  ✔️  | DLSS |   |
 | Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3 | Was not able to test DLSS |
 | Avowed |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
-| Baldur's Gate 3 |  ✔️  | DLSS | DX11 version, use FSR3 w/Dx12. Arguably not worth due to lower performance. |
+| Baldur's Gate 3 |  ✔️  | DLSS | DX11 version, use FSR3 w/Dx12. Arguably not worth due to lower performance than just using Vulkan or dx11 w/ FSR2 + TAA. |
 | Banishers: Ghosts of New Eden |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Black Myth: Wukong |  ✔️  |   |   |
 | Control  |  ❌  | DLSS  |   |
