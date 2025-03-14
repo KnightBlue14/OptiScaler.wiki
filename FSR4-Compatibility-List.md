@@ -78,7 +78,7 @@
 | RoboCop: Rogue City |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |
 | Starfield |  ❌  |   |   |
 | Star Wars Jedi: Survivor | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
-| Senua's Saga: Hellblade 2 |  ✔️  | DLSS  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
+| Senua's Saga: Hellblade 2 |  ✔️  | DLSS, FSR3  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
