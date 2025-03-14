@@ -46,6 +46,7 @@
 | Doom Eternal |  ❌  | DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
+| Elden Ring |  ✔️  |  FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, don't use ReShade, causes crashes | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) |
 | Final Fantasy VII Rebirth |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
