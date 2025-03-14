@@ -16,16 +16,16 @@
 |DLSS, FSR3.1
 
 |**Settings**
-|-
+|`Dxgi=false` to stop crashing for just FSR inputs; for DLSS inputs - requires `Fakenvapi` for **AMD/Intel**
 
 |**FG-Settings**
 |Recommend just using `FGType=nofg`
 
 |**Known Issues**
-|For Optiscaler to work, requires disabling Battleye anticheat - check the screenshot below
+|For Optiscaler to work, requires **disabling Battleye** anticheat - check the screenshot below
 
 |**Notes**
-|Both DLSS and FSR3.1 inputs seem to work fine, requires `Fakenvapi` for **AMD/Intel** users to prevent crashes if you want DLSS inputs (otherwise `Dxgi=false` works for FSR inputs), AL2 injection with Fakenvapi also seems to work well
+|Both DLSS and FSR3.1 inputs seem to work fine, AL2 injection with Fakenvapi also seems to work well
 
 |**Reported By**
 |TheRazerMD
