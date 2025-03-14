@@ -53,7 +53,7 @@ a|
 |-
 
 |**Known Issues**
-|
+|If **XeSS** isn't working, requires updating the `dxcompiler.dll` - https://github.com/microsoft/DirectXShaderCompiler/releases[link], dxc_.zip - bin/x64 subfolder
 
 |**Notes**
 |Frame Generations works, HudFix is not working
