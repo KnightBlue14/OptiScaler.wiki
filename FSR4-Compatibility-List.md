@@ -72,7 +72,7 @@
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
 | The Last of Us | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) |
-| Lords of the Fallen (2023) |  ✔️  | DLSS, FSR3  |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |
+| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
