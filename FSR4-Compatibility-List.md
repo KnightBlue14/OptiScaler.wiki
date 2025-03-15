@@ -88,6 +88,8 @@
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
 | No Man's Sky |  ❌  |   | Vulkan |
 | NINJA GAIDEN 2 Black | ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) |
+| Palworld | ✔️ | DLSS | DX11 game, terrible performance without [Fakenvapi](Fakenvapi), noticeable jitter | [1](https://github.com/user-attachments/assets/e124413a-4827-4e8f-ad77-4e9a29b1b0b0) |
+
 | Party Animals |  ❌  |   |   |
 | Pacific Drive |  ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi) |
 | Postal 4 |  ✔️  | DLSS |   |
