@@ -77,9 +77,10 @@
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
 | The Last of Us | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) |
-| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |
+| LEGO Builder's Journey | ❌ | DLSS | Crashes when FSR4 is selected or defaulted to in .ini |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
+| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |
 | Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
 | Microsoft Flight Simulator 2020 |  ❌  |   |  Tested with Windows 10 & FsrAgilitySDKUpgrade, crashes with both DLSS & FSR2, need to test with Windows 11  |
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
