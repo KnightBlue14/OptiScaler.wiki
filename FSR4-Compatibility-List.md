@@ -68,7 +68,7 @@
 | Hitman 3 |  ✔️  | DLSS, XeSS  | Spoofing disables RT options, better use XeSS inputs on Intel/AMD  | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) |
 | Hitman: World of Assassination |  ✔️  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa)  |
 | Hogwarts Legacy |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/93efac59-5a15-4d24-991c-2d45ec02923c)   |
-| Homeworld 3 | ✔️ | DLSS, FSR2, XeSS | [1](https://github.com/user-attachments/assets/98964edd-6134-487d-bf4b-bc7ad5ec211d) |
+| Homeworld 3 | ✔️ | DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/98964edd-6134-487d-bf4b-bc7ad5ec211d) |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Horizon Zero Dawn Complete Edition |  ✔️  | DLSS  | Not the Remastered version  |
 | Immortals of Aveum |  ✔️  | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi) ; Nukem's FG doesn't work |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
