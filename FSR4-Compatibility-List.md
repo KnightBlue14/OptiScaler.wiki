@@ -106,6 +106,7 @@
 | Sifu | ✔️ | DLSS | DX11 game, runs horribly without [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/756f40c3-71df-46c6-8db0-128575f4921c) |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
+| Shadows of Doubt | ❌ | DLSS | DX11 game, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
 | Star Wars: Outlaws |  ❌  |   |   |
