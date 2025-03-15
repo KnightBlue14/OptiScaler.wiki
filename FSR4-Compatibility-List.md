@@ -70,6 +70,7 @@
 | Hogwarts Legacy |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/93efac59-5a15-4d24-991c-2d45ec02923c)   |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Horizon Zero Dawn Complete Edition |  ✔️  | DLSS  | Not the Remastered version  |
+| Immortals of Aveum |  ✔️  | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi) |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jusant |  ✔️  | DLSS  |   |
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
