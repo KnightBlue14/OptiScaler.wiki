@@ -28,7 +28,7 @@
 | ---- | :----: | :------: | ----- | :-----: |
 | Alan Wake 2 |  ✔️ | DLSS | Crashes on Win 10 (needs checking again with Win 10 fixes nightlies), needs Nukem's mod enabled first (DLSS FG 2x)?? | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Amid Evil |  ✔️  | DLSS |   |  
-| Ark Survival Ascended |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
+| Ark Survival Ascended |  ✔️  | DLSS | FG doesn't work  | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Atomic Heart |  ✔️  | DLSS |   |  
 | A Plaque Tale Requiem | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) ; Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | Assassin's Creed Mirage |  ✔️  | DLSS |   |  
