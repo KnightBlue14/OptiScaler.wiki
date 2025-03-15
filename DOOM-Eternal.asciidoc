@@ -22,7 +22,7 @@
 |Sandbox mode is not working with latest patches
 
 |**Notes**
-|Needs Goghor's link:https://www.nexusmods.com/doometernal/mods/1170[DLSS Unlocker]
+|Needs Goghor's link:https://github.com/MOVZX/CyberFSR2/releases/tag/2.0.0.15[DLSS Unlocker] - add winmm.dll beside Opti to expose DLSS menu
 
 
 |**Reported By**
