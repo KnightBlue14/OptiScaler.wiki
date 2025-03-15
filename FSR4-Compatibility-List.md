@@ -80,7 +80,8 @@
 | LEGO Builder's Journey | ❌ | DLSS | Requires [Fakenvapi](Fakenvapi), crashes when FSR4 is selected or defaulted to in .ini |
 | Lies of P |  ✔️  | DLSS  |   |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
-| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |
+| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |  
+| Manor Lords | ✔️  | DLSS, XeSS  |  |  |  
 | Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
 | Microsoft Flight Simulator 2020 |  ❌  |   |  Tested with Windows 10 & FsrAgilitySDKUpgrade, crashes with both DLSS & FSR2, need to test with Windows 11  |
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |
