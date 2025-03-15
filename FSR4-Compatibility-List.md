@@ -71,7 +71,7 @@
 | Homeworld 3 | ✔️ | DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/98964edd-6134-487d-bf4b-bc7ad5ec211d) |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | Horizon Zero Dawn Complete Edition |  ✔️  | DLSS  | Not the Remastered version  |
-| HOT WHEELS UNLEASHED |   | DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
+| HOT WHEELS UNLEASHED | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
 | Immortals of Aveum |  ✔️  | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi) ; Nukem's FG doesn't work |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
 | Indiana Jones and the Great Circle |  ❌  |   | Vulkan |
 | Jagged Alliance 3 | ❌ | DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
