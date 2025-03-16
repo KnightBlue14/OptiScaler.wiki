@@ -107,7 +107,7 @@
 | Starfield |  ❌  |   |   |
 | Star Wars Jedi: Survivor | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | Senua's Saga: Hellblade 2 |  ✔️  | DLSS, FSR3  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
-| Sifu | ✔️ | DLSS | DX11 game, runs horribly without [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/756f40c3-71df-46c6-8db0-128575f4921c) |
+| Sifu | ✔️ | DLSS | Force DX12 with -dx12 launch option | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | Silent Hill 2 Remake |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Shadow of the Tomb Raider |  ✔️  | DLSS  |   |
 | Shadows of Doubt | ❌ | DLSS | DX11 game, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
