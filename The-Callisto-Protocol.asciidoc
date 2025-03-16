@@ -16,7 +16,7 @@
 |FSR2 only game
 
 |**Settings**
-|`Dxgi=false`, `DisableOverlays=false` (if you don't use OptiFG, otherwise leave on auto) 
+|`Dxgi=false` 
 
 |**FG-Settings**
 |Disable/untick `Use FSR Input Values` in overlay to fix FG ghosting/depth issues
@@ -25,7 +25,7 @@
 |Requires an upscaling ratio of atleast 1.01, value of 1.0 disables upscaling. XeSS needs **Auto Exposure ON**
 
 |**Notes**
-|Game itself doesn't have DLSS, but to hook FSR2 inputs still requires following the `non-nvngx` installation steps (if you want to use DLSS, might also require providing the usual DLSS dll too (nvngx_dlss.dll)). For 0.7.7-pre3 and above, requires `Fsr2Pattern=true` in `nvngx.ini`.
+|Game itself doesn't have DLSS, but to hook FSR2 inputs requires following the `Manual` installation steps (if you want to use DLSS, requires providing the usual DLSS dll too - nvngx_dlss.dll). For 0.7.7-pre3 and above, requires `Fsr2Pattern=true` in `Optiscaler.ini`.
 
 |**Reported By**
 |TheRazerMD & Vladzor
