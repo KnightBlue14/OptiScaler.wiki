@@ -19,10 +19,10 @@
 |-
 
 |**FG-Settings**
-|-
+|`FGType=nofg`
 
 |**Known Issues**
-|Upscalers work, but Optiscaler Overlay does not and can't be invoked due to not being able to capture keyboard inputs - change settings in nvngx.ini only.
+|Upscalers work, but Optiscaler Overlay does not and can't be invoked due to not being able to capture keyboard inputs - change settings in `Optiscaler.ini`/`nvngx.ini` only.
 
 OptiFG being HUDfix incompatible
 |**Notes**
