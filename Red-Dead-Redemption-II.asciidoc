@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|-
+|If crashing, then try with `FGType=nofg` in Optiscaler.ini
 
 |**Known Issues**
 |OptiFG HUDfix might not be working properly, depending on the version
