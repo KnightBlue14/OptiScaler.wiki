@@ -95,7 +95,7 @@
 | Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |  
 | Manor Lords | ✔️  | DLSS, XeSS  |  |  |  
 | Martha is Dead | ✔️ | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
-| Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with Performance and Quality presets  |
+| Metro Exodus: Enhanced Edition |  ✔️  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance - March '25 fixes had no effect |
 | Microsoft Flight Simulator 2020 |  ❌  |   |  Tested with Windows 10 & FsrAgilitySDKUpgrade, crashes with both DLSS & FSR2, need to test with Windows 11  |
 | Microsoft Flight Simulator 2024 |  ✔️  |   |  Tested with Windows 11 |  
 | Mortal Shell |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) |   
