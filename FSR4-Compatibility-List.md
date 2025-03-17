@@ -1,8 +1,10 @@
 > [!IMPORTANT]
-> FSR4 **only** supported on **RDNA4** (like 9070 & 9070XT) GPUs 
+> FSR4 supported on **RDNA4 GPUs only** (like 9070 & 9070XT)  
 >
-> According to compatibility reports, FSR4 **doesn't support Vulkan** yet  
-> **Windows 10** might need Agility SDK, check [here](#DirectX-12-Agility-SDK)
+> * According to compatibility reports, FSR4 **doesn't support Vulkan** yet  
+> * **Windows 10** might need Agility SDK, check [here](#DirectX-12-Agility-SDK)  
+> * Please check the [general Compatibility list](https://github.com/cdozdil/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
+> * If the game doesn't expose DLSS inputs, most likely it requires `Fakenvapi`  
 
 > [!NOTE]
 > **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
