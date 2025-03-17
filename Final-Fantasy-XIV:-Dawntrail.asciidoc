@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.6.8-pre4
+|v0.6.8-pre4, 0.7.7-pre7
 
 |**Filename**
 |`winmm.dll`
@@ -10,7 +10,7 @@
 |Windows
 
 |**GPU**
-|Nvidia
+|Nvidia, AMD
 
 |**Settings**
 |-
@@ -22,6 +22,7 @@
 a|
 * OptiScaler needs to be injected as `winmm.dll`, it crashes as anything else
 * Changes to the resolution scale require a game restart to apply.
+* AMD/Intel users need `Fakenvapi` to expose DLSS in-game
 
 |**Notes**
 |-
