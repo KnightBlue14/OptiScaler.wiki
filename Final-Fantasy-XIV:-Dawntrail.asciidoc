@@ -25,7 +25,7 @@ a|
 * AMD/Intel users need `Fakenvapi` to expose DLSS in-game
 
 |**Notes**
-|-
+|Game forces 1.0 scaling with DLSS, use **Ratio Override** and enable **both DRS overrides** (Dynamic Res Scaling) as on the https://github.com/user-attachments/assets/0d4370d3-0481-4938-94e6-26b17e4380f5[screenshot] for custom scaling (requires re-enabling DLSS or restarting the game to apply)
 
 |**Reported By**
 |Maple
