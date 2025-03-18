@@ -13,7 +13,7 @@
 |RX 6950XT
 
 |**Inputs**
-|DLSS, XeSS, FSR
+|DLSS, XeSS, FSR2
 
 |**Settings**
 |`Dxgi=false`
@@ -22,7 +22,9 @@
 |OptiFG seems to work with `HUDfix limit 1` and `FG Async`
 
 |**Known Issues**
-|XeSS inputs not working (but seem to work for RDNA4 + FSR4), FSR2 inputs not supported
+a|
+* XeSS inputs not working (but seem to work for RDNA4 + FSR4)   
+* FSR2 inputs not supported even with Engine.ini tweak command
 
 |**Notes**
 |-
