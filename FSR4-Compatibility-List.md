@@ -112,7 +112,9 @@
 | Red Dead Redemption |  ✔️  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
 | Red Dead Redemption 2 |  ✔️  | DLSS |  Use DX12, [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | REFramework Games |  ✔️  | DLSS  |  See [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-7) on how to set up |
-| Remnant II |  ✔️  | DLSS, FSR3, XESS  |   | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) |  
+| Remnant II |  ✔️  | DLSS, FSR3, XESS  |   | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
+| Resident Evil 2 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler  | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c), [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630), [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2), [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
+| Resident Evil 4 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1), [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | Returnal |  ✔️  | XeSS, DLSS  |  |   |
 | Rise of the Ronin |  ❌  |   |   |
 | Rise of the Tomb Raider | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) |
