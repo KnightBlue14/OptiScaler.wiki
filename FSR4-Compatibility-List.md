@@ -132,8 +132,9 @@
 | Star Wars: Outlaws |  ❌  |   |   |
 | Supraland |  ✔️  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  | DLSS | Launch with -dx12 | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
-| Talos Principle 2 |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
+| The Ascent | ✔️ | DLSS | DX12 | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Orville - Interactive Fan Experience | ✔️ | DLSS | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
+| The Talos Principle 2 |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
 | The Thaumaturge |  ✔️  | DLSS XeSS  | FSR input cause crashing. Requires `FSR Non-Linear sRGB Input` or `FSR Non-Linear PQ Input` to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with Nukems  |
