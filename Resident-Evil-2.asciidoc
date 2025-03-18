@@ -16,7 +16,7 @@
 |XeSS with REFramework
 
 |**Settings**
-|Requires **REFramework** and **PDUpscaler** plugin
+|`Dxgi=false`, requires **REFramework** and **PDUpscaler** plugin
 
 |**FG-Settings**
 |-
