@@ -11,16 +11,16 @@
 
 #### DirectX 12 Agility SDK
 > [!NOTE]  
-> **With latest nightly PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK. Which would help games crashing on Windows 10. To make it work copy `D3D12_Optiscaler` folder in OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
+> **With latest nightly, PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK. Which would help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder in OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
 
 #### RDNA4 Detection
 > [!NOTE]  
-> With latest nightly FSR4 will be enabled when a RDNA4 card detected.  
+> With latest nightly, FSR4 will be enabled when a RDNA4 card detected.  
 > If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.
 
 #### Image Quality
 > [!NOTE]  
-> **If you have image quality issues please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
+> **If you have image quality issues, please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
 
 >  ### This is `not` a complete list of games supported by OptiScaler.
@@ -113,8 +113,9 @@
 | Red Dead Redemption 2 |  ✔️  | DLSS |  Use DX12, [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | REFramework Games |  ✔️  | DLSS  |  See [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-7) on how to set up |
 | Remnant II |  ✔️  | DLSS, FSR3, XESS  |   | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
-| Resident Evil 2 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler  | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c), [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630), [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2), [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
-| Resident Evil 4 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1), [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
+| Resident Evil 2 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-2)  | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c), [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630), [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2), [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
+| Resident Evil 3 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-3)  |  | 
+| Resident Evil 4 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1), [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | Returnal |  ✔️  | XeSS, DLSS  | [Non-Linear sRGB Input](#Image-Quality) seems to work best | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533)  |
 | Rise of the Ronin |  ❌  |   |   |
 | Rise of the Tomb Raider | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) |
