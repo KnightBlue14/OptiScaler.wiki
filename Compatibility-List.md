@@ -2,16 +2,17 @@
 > **This is `not` a complete list of games supported by OptiScaler.**
 >
 > OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
-> The list below includes games and configuration options shared by our community members.
+> The list below includes tested games and configuration options shared by our community members.
 
 > [!NOTE]
-> For compatibility of Nukem's dlssg-to-fsr3 check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
+> For compatibility of Nukem's dlssg-to-fsr3, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
 
 
 [Template](CL-Template) for entries
 
 
 ## A
+[A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 [Alan Wake II](Alan-Wake-II)  
 [Avowed](Avowed)
 
@@ -35,11 +36,11 @@
 
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
-[Guardians of the Galaxy](Guardians-of-the-Galaxy)  
 [Grand Theft Auto III - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-Vice-City-%E2%80%90-Definitive-Edition)  
 [Grand Theft Auto: Vice City - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-Vice-City-%E2%80%90-Definitive-Edition)  
 [Grand Theft Auto: San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition)    
-[Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced)
+[Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced)  
+[Guardians of the Galaxy](Guardians-of-the-Galaxy)  
 
 ## H
 [Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice)  
@@ -67,7 +68,6 @@
 ## P
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
-[A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 
 ## R
 [Red Dead Redemption](Red-Dead-Redemption)  
@@ -78,19 +78,19 @@
 [Resident Evil 4 Remake](Resident-Evil-4-Remake)  
 [Resident Evil 7 Biohazard](Resident-Evil-7)  
 [Returnal](Returnal)   
+[Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)  
 [Robocop Rogue City](Robocop-Rogue-City)   
-[Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)
 
 ## S
 [Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
+[Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)  
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
-[Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)   
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Still Wakes the Deep](Still-Wakes-the-Deep)
 
 ## T
-[The Talos Principle 2](The-Talos-Principle-2)  
 [The Callisto Protocol](The-Callisto-Protocol)  
+[The Talos Principle 2](The-Talos-Principle-2)  
 [Thymesia](Thymesia)
 
 ## W
