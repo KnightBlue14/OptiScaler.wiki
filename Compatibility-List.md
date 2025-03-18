@@ -74,6 +74,7 @@
 [Red Dead Redemption II](Red-Dead-Redemption-II)  
 [Redout 2](Redout-2)  
 [Resident Evil 7](Resident-Evil-7)  
+[Returnal](Returnal)   
 [Robocop Rogue City](Robocop-Rogue-City)   
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)
 
