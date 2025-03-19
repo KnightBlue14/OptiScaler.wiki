@@ -14,7 +14,7 @@
 ## A
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 [Alan Wake II](Alan-Wake-II)  
-[Avowed](Avowed)
+[Avowed](Avowed)\
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](https://github.com/cdozdil/OptiScaler/wiki/Atelier-Yumia:-The-Alchemist-of-Memories-&-the-Envisioned-Land)
 
 ## B
