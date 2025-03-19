@@ -70,6 +70,7 @@
 ## P
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
+[POOLS](https://github.com/cdozdil/OptiScaler/wiki/POOLS)  
 
 ## R
 [Red Dead Redemption](Red-Dead-Redemption)  
