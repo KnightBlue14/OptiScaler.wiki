@@ -63,7 +63,8 @@
 [Monster Hunter Wilds](Monster-Hunter-Wilds)
 
 ## N
-[No Man's Sky](No-Man's-Sky)
+[NINJA GAIDEN 2 Black](NINJA-GAIDEN-2-Black)  
+[No Man's Sky](No-Man's-Sky)  
 
 ## P
 [Palworld](Palworld)  
