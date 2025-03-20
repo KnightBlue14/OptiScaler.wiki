@@ -59,6 +59,7 @@
 | Doom Eternal |  ❌  | DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
+| EA Sports WRC | ❌ | DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Elden Ring |  ✔️  |  FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Farming Simulator 22  |  ❌  | DLSS, FSR3, XESS  | FSR4 crashes  |
