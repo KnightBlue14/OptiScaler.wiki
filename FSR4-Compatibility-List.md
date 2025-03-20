@@ -112,7 +112,7 @@
 | Path of Exile 2 |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Postal 4 |  ✔️  | DLSS |   |
 | Red Dead Redemption |  ✔️  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
-| Red Dead Redemption 2 |  ✔️  | DLSS |  Use DX12, [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
+| Red Dead Redemption 2 |  ✔️  | DLSS |  Use DX12, [Fakenvapi](Fakenvapi); recommended turning off NV Reflex as it causes stutters | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | REFramework Games |  ✔️  | DLSS  |  See [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-7) on how to set up |
 | Remnant II |  ✔️  | DLSS, FSR3, XESS  |   | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
 | Resident Evil 2 |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-2)  | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c), [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630), [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2), [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
