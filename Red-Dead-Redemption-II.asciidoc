@@ -29,6 +29,8 @@
 
 If Optiscaler isn't working (mostly Vulkan?), another possible way should be renaming Optiscaler.dll to `nvngx.dll` and using https://github.com/0x-FADED/RDR2-NVNGX-Loader/releases/tag/1.1c[RDR2-NVNGX-Loader] with Optiscaler.
 
+Turning on NV Reflex in game causes stutters.
+
 |**Reported By**
 |-
 |=== 
