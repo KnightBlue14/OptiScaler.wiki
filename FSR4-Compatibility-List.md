@@ -123,7 +123,8 @@
 | Rise of the Tomb Raider | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) |
 | RoboCop: Rogue City |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | Saints Row | ✔️ | FSR2 | Use DX12 ; Need to Enable [Non-Linear sRGB Input](#Image-Quality); **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
-| Sons of the Forest |  ❌  |  DLSS, FSR3 | Game crashed when using FSR3.X w/Dx12 |  
+| Severed Steel | ✔️ |  DLSS | Run DX12 (With RTX) version |
+| Sons of the Forest |  ❌  |  DLSS, FSR3 | Game crashed when using FSR3.X w/Dx12 | 
 | Soulmask | ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi); Need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |  
 | Starfield |  ❌  |   |   |
 | Star Wars Jedi: Survivor | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
