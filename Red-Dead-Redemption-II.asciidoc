@@ -4,7 +4,7 @@
 |Optiscaler 0.7.7-pre7
 
 |**Filename**
-|`winmm.dll`
+|`winmm.dll`, `version.dll`
 
 |**OS**
 |-
