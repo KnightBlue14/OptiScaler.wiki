@@ -1,3 +1,5 @@
+[cols="1,1"]
+|===
 |**Version**
 |-
 OptiScaler v0.7.7-pre7 (20250320_041715)
@@ -38,3 +40,4 @@ Updating RTX Remix improves performance a little, doesn't affect optiscaler.
 |**Reported By**
 |-
 Mine18
+|=== 
