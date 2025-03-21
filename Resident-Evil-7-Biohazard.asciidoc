@@ -13,7 +13,7 @@
 |RTX 4080, RX 6950XT
 
 |**Inputs**
-|DLSS, FSR2
+|DLSS and XeSS with REFramework
 
 |**Settings**
 |`Dxgi=false`
