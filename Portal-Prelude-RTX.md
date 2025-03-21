@@ -29,6 +29,7 @@ VulkanExtensionSpoofing=true
 |**Known Issues**
 |-
 Can't get FG to show up.
+Menu overlay doesn't show.
 
 |**Notes**
 |-
