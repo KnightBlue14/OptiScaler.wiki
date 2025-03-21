@@ -153,3 +153,4 @@
 | Way of the Hunter |  ✔️  | DLSS, FSR2 | Run in Dx12 |   |
 | Wild Hearts |  ❌  | DLSS | FSR4 crashes |   |
 | Witchfire |  ✔️  | DLSS |   |   |
+| Wreckfest | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
