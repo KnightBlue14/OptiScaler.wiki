@@ -14,6 +14,7 @@
 ## A
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 [Alan Wake II](Alan-Wake-II)  
+[Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
 [Avowed](Avowed)\
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](https://github.com/cdozdil/OptiScaler/wiki/Atelier-Yumia:-The-Alchemist-of-Memories-&-the-Envisioned-Land)
 
