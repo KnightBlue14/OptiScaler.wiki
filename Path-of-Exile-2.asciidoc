@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|OptiFG; Hudfix limit of 7 for AMD, 8 for Nvidia
+|OptiFG; Hudfix limit of 7 for most AMD/Intel, 8 for Nvidia and AMD RX 90xx series
 
 |**Known Issues**
 |in-game HDR causing stability issues
