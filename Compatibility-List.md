@@ -81,6 +81,7 @@
 [Resident Evil 3](Resident-Evil-3)  
 [Resident Evil 4 Remake](Resident-Evil-4-Remake)  
 [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard)  
+[Resident Evil 8 Village](Resident-Evil-8-Village)   
 [Returnal](Returnal)   
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)  
 [Robocop Rogue City](Robocop-Rogue-City)   
