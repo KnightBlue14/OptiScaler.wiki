@@ -13,7 +13,7 @@
 |RX 6950XT
 
 |**Inputs**
-|XeSS with REFramework
+|FSR2 (native not supported), XeSS with REFramework
 
 |**Settings**
 |`Dxgi=false`, requires **REFramework** and **PDUpscaler** plugin
