@@ -71,6 +71,7 @@
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
 [POOLS](https://github.com/cdozdil/OptiScaler/wiki/POOLS)  
+[Portal Prelude RTX](Portal-Prelude-RTX)
 
 ## R
 [Red Dead Redemption](Red-Dead-Redemption)  
@@ -83,6 +84,7 @@
 [Returnal](Returnal)   
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)  
 [Robocop Rogue City](Robocop-Rogue-City)   
+[RTX Remix Games](RTX-Remix-Games)
 
 ## S
 [Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
