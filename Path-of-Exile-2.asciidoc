@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|OptiFG; Hudfix limit of 7 for most AMD/Intel, 8 for Nvidia and AMD RX 90xx series
+|OptiFG; Hudfix limit of 7 for XeSS inputs, 8 for DLSS inputs
 
 |**Known Issues**
 |in-game HDR causing stability issues
