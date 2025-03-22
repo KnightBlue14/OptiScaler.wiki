@@ -51,7 +51,7 @@
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
 ## I
-[Indiana Jones and the Great Circle](https://github.com/cdozdil/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle-%E2%80%90-Game-Pass-UWP)
+[Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle)
 
 ## L
 [Lies of P](Lies-of-P)  
