@@ -19,6 +19,9 @@
 ### Update OptiScaler when using DLSS Enabler  
 [Update DLSS Enabler](Update-OptiScaler-when-using-DLSS-Enabler)
 
+### Compatibility with other mods (Reshade...)
+[Sideloading](Compatibility-with-other-mods-(Reshade...))  
+
 ### Uninstallation
 [Uninstallation](Uninstallation)
 
