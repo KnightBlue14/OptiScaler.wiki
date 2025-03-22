@@ -22,11 +22,46 @@
 |-
 
 |**Known Issues**
-|AMD users need to set `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to not crash on boot.
+|AMD users may need to set `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to not crash on boot.
 
 |**Notes**
-|Requires using as `winmm.dll` to properly work
+|Overlay menu may not invoke properly, but Optiscaler itself works - can edit settings in `Optiscaler.ini` in that case
 
 |**Reported By**
 |TheRazerMD
+|=== 
+
+---
+
+[cols="1,1"]
+|===
+|**Version**
+|`v0.7.0-pre715`
+
+|**Filename**
+|`OptiScaler.asi`
+
+|**OS**
+|`Windows 11 24H2`
+
+|**GPU**
+|`Nvidia`
+
+|**Inputs**
+|`DLSS`
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|Menu will be invisible when opened. DLSS disabled in menu when using OptiScaler, but still works when selecting FSR/XeSS in-game (confirmed with overlay). DLSSG to FSR3 works separately when not using OptiScaler.
+
+|**Notes**
+|Using ASI method because of https://github.com/Lyall/GreatCircleFix, which uses ASI loader. UWP version used.
+
+|**Reported By**
+|Youqi
 |=== 
