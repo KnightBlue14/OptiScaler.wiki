@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|-
+
+|**Filename**
+|`winmm.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 6950XT
+
+|**Inputs**
+|FSR3.1, DLSS, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|AMD users need to set `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to not crash on boot.
+
+|**Notes**
+|Requires using as `winmm.dll` to properly work
+
+|**Reported By**
+|TheRazerMD
+|=== 
