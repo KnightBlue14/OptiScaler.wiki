@@ -16,16 +16,16 @@
 |DLSS, FSR2 (not supported)
 
 |**Settings**
-|`UseFGSwapChain=false` due to OptiFG being HUDfix incompatible
-
-|**FG-Settings**
 |-
 
+|**FG-Settings**
+|OptiFG not supported as HUDfix is incompatible
+
 |**Known Issues**
-|FSR2 inputs not supported, recommended to use DLSS since it unlocks Frame Generation too with Nukem `dlssg-to-fsr3` mod (and Fakenvapi for AL2/LFX injection)
+|FSR2 inputs not supported, requires using DLSS inputs, also unlocks Frame Generation with Nukem `dlssg-to-fsr3` mod (and Fakenvapi for AL2/LFX injection)
 
 |**Notes**
-|To disable ghosting with FG, requires _disabling Lens Distortion_ in game config `renderer.ini` (`"m_bLensDistortion": false` - check **PCGW** for more info), might also require _disabling Vignette_ if still present
+|To stop ghosting with FG, requires _**disabling Lens Distortion** and maybe **Vignette**_ in Game Settings - older game versions don't have settings exposed, requires disabling in game config `renderer.ini` (`"m_bLensDistortion": false` - check **PCGW** for more info)
 
 |**Reported By**
 |TheRazerMD
