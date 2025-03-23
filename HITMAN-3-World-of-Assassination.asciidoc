@@ -16,13 +16,13 @@
 |DLSS, XeSS, FSR2 (not working)
 
 |**Settings**
-|Recommend `UseFGSwapChain=false` since Nukem mod works fine, no need for OptiFG
-
-|**FG-Settings**
 |-
 
+|**FG-Settings**
+|Recommend `FGType=nukems` since Nukem mod works
+
 |**Known Issues**
-|FSR2 inputs not working and cause crashes
+|FSR2 inputs not working and instacrash, Raytracing disabled with spoofing - works with `Dxgi=false`
 
 |**Notes**
 |DLSS, XeSS, FG (with Nukem's `dlssg-to-fsr3`) all work, preset overriding works, `Fakenvapi` AL2 injection hit and miss - LFX might be better
