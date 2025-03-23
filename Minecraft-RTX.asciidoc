@@ -1,13 +1,13 @@
 [cols="1,1"]
 |===
 |**Version**
-|-
+|0.7.7-pre7
 
 |**Filename**
-|-
+|`nvngx.dll`
 
 |**OS**
-|-
+|Win 11 24H2
 
 |**GPU**
 |-
@@ -22,10 +22,15 @@
 |-
 
 |**Known Issues**
-|Upscalers work, but Optiscaler Overlay does not and can’t be invoked due to not being able to capture keyboard inputs - change settings in `nvngx.ini` only
+a| 
+* Upscalers seem to work, but Optiscaler Overlay does not and can’t be invoked due to not being able to capture keyboard inputs - change settings in `Optiscaler.ini` only
+* Opti can't create the log file
+* Game seems to force DLSS Quality preset by default (only a toggle, no presets), but `UpscaleRatioOverrideEnabled=true` and setting the value `UpscaleRatioOverrideValue=` seems to work, albeit hit and miss - on 1080p, 1.5, 1.7., 2.0 and 3.0 worked, even random 2.5, but 1.0, 1.2 and 1.3 resulted in black bars and artifacts.
 
 |**Notes**
-|XeSS 1.1 has the best compatibility with Minecraft RTX. But there've been other reports that with 3rd party launchers, e.g. https://github.com/MCMrARM/mc-w10-version-launcher/releases[MCLauncher], it's possible to use 1.2 and above as well.
+a|
+* XeSS 1.1 has the best compatibility with Minecraft RTX. But there've been other reports that with 3rd party launchers, e.g. https://github.com/MCMrARM/mc-w10-version-launcher/releases[MCLauncher], it's possible to use 1.2 and above as well.
+* Tested with MCLauncher
 
 |**Reported By**
 |-
