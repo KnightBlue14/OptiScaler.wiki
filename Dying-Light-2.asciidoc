@@ -16,10 +16,10 @@
 |DLSS, XeSS
 
 |**Settings**
-|Recommend `UseFGSwapChain=false` since HUDfix doesn't work, also `DisableOverlays=false`
+|-
 
 |**FG-Settings**
-|None
+|`FGType=nofg` if not already
 
 |**Known Issues**
 |DLSS FG HUDless broken (no point using Nukem's mod), HUDfix broken (no point using OptiFG), changing in-game Sharpness may result in crash - recommend using Sharpness Override in Optiscaler overlay, mouse click input not hooked properly - use keyboard to navigate and apply settings, FSR2 inputs not working, Fakenvapi AL2 injection not working (causes microstutters) - try using LFX (and restart the game if live switching)
