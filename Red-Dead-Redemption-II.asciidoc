@@ -20,6 +20,7 @@
 
 |**FG-Settings**
 |If crashing, then try with `FGType=nofg` in Optiscaler.ini
+|Alternatively if you want to use fg without crashing (might not work for all cases) you can use OptiScaler v0.7.0-pre66 version and change nvngx.dll to winmm.dll
 
 |**Known Issues**
 |OptiFG HUDfix might not be working properly, depending on the version
