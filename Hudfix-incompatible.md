@@ -2,6 +2,7 @@
 
 * Alan Wake 2
 * Assassin's Creed: Mirage
+* Avatar Frontiers of Pandora 
 * Cyberpunk 2077
 * Dragon Age: The Veilguard
 * Dying Light 2
