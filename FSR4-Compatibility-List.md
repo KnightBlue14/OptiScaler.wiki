@@ -49,6 +49,7 @@
 | Crysis 2 Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | Crysis 3 Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
 | Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK), FSR4 crashes wth DLSS inputs | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
+| DCS World | ✔️ | DLSS | **Dx11 Game** | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) |
 | [Dead Island 2](https://github.com/cdozdil/OptiScaler/wiki/Dead-Island-2) |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) |  ❌  | FSR2, DLSS  |  Crashes when applying FSR3 Upscaling (Windows 11)  |
 | Deathloop |  ❌  |   | Built-in EAC, Opti doesn't work on paid, up to date versions  |
@@ -63,11 +64,12 @@
 | EA Sports WRC | ❌ | DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Elden Ring |  ✔️  |  FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
+| F1 Manager 2024 | ✔️ | DLSS |   |  |
 | Farming Simulator 22  |  ❌  | DLSS, FSR3, XESS  | FSR4 crashes  |
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires `Fakenvapi` | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy VII Rebirth](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XVI](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
-| F1 Manager 2024 | ✔️ | DLSS |   |  
+| The First Berserker: Khazan |  ✔️  | DLSS | | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | Frostpunk II |  ✔️  | DLSS, Xess  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality; FSR Inputs crashes  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Ghost of Tsushima |  ✔️  | FSR3, DLSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |  
 | Ghostrunner |  ✔️  | DLSS  | Game must run in DX12  | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
