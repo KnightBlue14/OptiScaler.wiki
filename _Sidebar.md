@@ -1,6 +1,6 @@
 * [Home](https://github.com/cdozdil/OptiScaler/wiki)
 * [Installation](Installation)
 * [Compatibility List](Compatibility-List)
-* [Hudfix Incompatible](Hudfix-incompatible)
+* [Hudfix Incompatible Games](Hudfix-incompatible)
 * [Unreal Engine Tweaks](Unreal-Engine-Tweaks)
 * [FSR4 Compatibility List](FSR4-Compatibility-List)
