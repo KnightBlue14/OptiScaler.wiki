@@ -140,7 +140,7 @@
 | Sifu | ✔️ | DLSS | Force DX12 with -dx12 launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [Silent Hill 2 Remake](https://github.com/cdozdil/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS  |   |
-| Shadows of Doubt | ❌ | DLSS | DX11 game, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
+| Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
 | Star Wars: Outlaws |  ❌  |   |   |
