@@ -4,7 +4,7 @@
 > * According to compatibility reports, FSR4 **doesn't support Vulkan** yet  
 > * **Windows 10** might need Agility SDK, check [here](#DirectX-12-Agility-SDK)  
 > * Please check the [general Compatibility list](https://github.com/cdozdil/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
-> * If the game doesn't expose DLSS inputs, most likely it requires `Fakenvapi`  
+> * If the game doesn't expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)
 
 > [!NOTE]
 > **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
@@ -28,15 +28,15 @@
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
-| [Alan Wake 2](https://github.com/cdozdil/OptiScaler/wiki/Alan-Wake-II) |  ✔️ | DLSS | Win 10 crashes should be fixed with `FsrAgilitySDKUpgrade=true`, needs `Fakenvapi` and `Nukem`'s FG mod (set `FGType=nukems` in Optiscaler.ini, in-game **DLSS FG enabled**) | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
+| [Alan Wake 2](https://github.com/cdozdil/OptiScaler/wiki/Alan-Wake-II) |  ✔️ | DLSS | Win 10 crashes should be fixed with `FsrAgilitySDKUpgrade=true`, needs [Fakenvapi](Fakenvapi) and [Nukem's](Nukem's-dlssg‐to‐fsr3) FG mod (set `FGType=nukems` in Optiscaler.ini, in-game **DLSS FG enabled**) | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Amid Evil |  ✔️  | DLSS |   |  
 | Ark Survival Ascended |  ✔️  | DLSS | FG doesn't work  | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Assetto Corsa EVO | ✔️  | DLSS |   |  [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | Atomic Heart |  ✔️  | DLSS |   |  
-| A Plague Tale: Requiem | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) ; Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
+| A Plague Tale: Requiem | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi); Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | ASKA |  ❌  | FSR  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
 | Assassin's Creed Mirage |  ✔️  | DLSS |   |
-| [Assassin’s Creed Shadows](https://github.com/cdozdil/OptiScaler/wiki/Assassin%E2%80%99s-Creed-Shadows) |  ✔️  | DLSS |  Need to disable Ubisoft Overlay. Click on your profile in the Ubisoft App, than settings, interface and uncheck `Enable overlay in the compatible games`. Using DLSS inputs and Nukem's FG works without issue.  |  [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
+| [Assassin’s Creed Shadows](https://github.com/cdozdil/OptiScaler/wiki/Assassin%E2%80%99s-Creed-Shadows) |  ✔️  | DLSS |  Need to disable Ubisoft Overlay. Click on your profile in the Ubisoft App, than settings, interface and uncheck `Enable overlay in the compatible games`. Using DLSS inputs and [Nukem's](Nukem's-dlssg‐to‐fsr3) FG works without issue.  |  [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
 | Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3 | Was not able to test DLSS |
 | [Avowed](https://github.com/cdozdil/OptiScaler/wiki/Avowed) |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
 | Baldur's Gate 3 |  ✔️  | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) |
@@ -57,7 +57,7 @@
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Destroy All Humans! 2 - Reprobed | ✔️ | DLSS | Use DX12 |
 | Diablo II: Resurrected |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
-| Diablo IV: | ✔️ | DLSS | Use DX12 |
+| Diablo IV | ✔️ | DLSS | Use DX12 |
 | [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
@@ -67,7 +67,7 @@
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
 | Farming Simulator 22  |  ❌  | DLSS, FSR3, XESS  | FSR4 crashes  |
-| Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires `Fakenvapi` | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
+| Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy VII Rebirth](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XVI](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | Frostpunk II |  ✔️  | DLSS, Xess  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality; FSR Inputs crashes  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
@@ -77,7 +77,7 @@
 | Ghostwire: Tokyo |  ✔️  | DLSS, FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
 | God of War |  ✔️  | DLSS  | **Dx11 game**, use FSR3 w/Dx12, Non-Linear sRGB seems to look the best  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) |
 | Gotham Knights | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) |
-| [Grand Theft Auto V Enhanced](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto-V-Enhanced) |  ✔️  | FSR, DLSS  | To stop crashes, either set `Dxgi=false` or add `Fakenvapi` (also enables DLSS inputs)  | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb), [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
+| [Grand Theft Auto V Enhanced](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto-V-Enhanced) |  ✔️  | FSR, DLSS  | To stop crashes, either set `Dxgi=false` or add [Fakenvapi](Fakenvapi) (also enables DLSS inputs)  | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb), [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
 | [GTA San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under DX11 as game crashes with -dx12. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | Grid Legends | ✔️ | Xess |  Game forces TAA when Xess is turned on -> even with FSR4 looks very blurry | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) |  
 | [Guardians of the Galaxy](https://github.com/cdozdil/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
@@ -90,7 +90,7 @@
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | [Horizon Zero Dawn Complete Edition](https://github.com/cdozdil/OptiScaler/wiki/Horizon-Zero-Dawn) |  ✔️  | DLSS  | Not the Remastered version  |
 | HOT WHEELS UNLEASHED | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
-| Immortals of Aveum |  ✔️  | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi) ; Nukem's FG doesn't work |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
+| Immortals of Aveum |  ✔️  | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi); Nukem's FG doesn't work |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
 | [Indiana Jones and the Great Circle](https://github.com/cdozdil/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle) |  ❌  |   | Vulkan |
 | Jagged Alliance 3 | ❌ | DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
 | Jusant |  ✔️  | DLSS  |   |
@@ -146,15 +146,15 @@
 | Star Wars: Outlaws |  ❌  |   |   |
 | Supraland |  ✔️  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  | DLSS | Launch with -dx12 | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
-| TEKKEN 8 | ✔️ | DLSS, FSR2, XeSS | Requires Fakenvapi, FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2), [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) |
+| TEKKEN 8 | ✔️ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2), [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) |
 | The Ascent | ✔️ | DLSS | DX12 | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
-| The First Berserker: Khazan |  ✔️  | DLSS |Requires `Fakenvapi` | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
+| The First Berserker: Khazan |  ✔️  | DLSS |Requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Orville - Interactive Fan Experience | ✔️ | DLSS | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
 | The Thaumaturge |  ✔️  | DLSS XeSS  | FSR input cause crashing. Requires `FSR Non-Linear sRGB Input` or `FSR Non-Linear PQ Input` to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
-| Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with Nukems  |
+| Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with [Nukem's](Nukem's-dlssg‐to‐fsr3)  |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
