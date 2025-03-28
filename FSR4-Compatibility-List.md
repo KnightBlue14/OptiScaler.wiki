@@ -69,7 +69,6 @@
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires `Fakenvapi` | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy VII Rebirth](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XVI](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
-| The First Berserker: Khazan |  ✔️  | DLSS | | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | Frostpunk II |  ✔️  | DLSS, Xess  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality; FSR Inputs crashes  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Ghost of Tsushima |  ✔️  | FSR3, DLSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) |  
 | Ghostrunner |  ✔️  | DLSS  | Game must run in DX12  | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
@@ -147,6 +146,7 @@
 | System Shock (2023) |  ✔️  | DLSS | Launch with -dx12 | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
 | TEKKEN 8 | ✔️ | DLSS, FSR2, XeSS | Requires Fakenvapi, FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2), [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) |
 | The Ascent | ✔️ | DLSS | DX12 | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
+| The First Berserker: Khazan |  ✔️  | DLSS | | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Orville - Interactive Fan Experience | ✔️ | DLSS | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
