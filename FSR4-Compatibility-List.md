@@ -118,6 +118,7 @@
 | Pacific Drive |  ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi) |
 | [Path of Exile 2](https://github.com/cdozdil/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Postal 4 |  ✔️  | DLSS |   |
+| Ready or Not |  ✔️  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
 | [Red Dead Redemption](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
 | [Red Dead Redemption 2](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  | DLSS |  Use DX12, [Fakenvapi](Fakenvapi); recommended turning off NV Reflex as it causes stutters | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | REFramework Games |  ✔️  | DLSS  |  See [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-7) on how to set up |
@@ -142,7 +143,7 @@
 | [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS  |   |
 | Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
-| S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |   |   |
+| S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  | FSR, DLSS  |    | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) |
 | Star Wars: Outlaws |  ❌  |   |   |
 | Supraland |  ✔️  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  | DLSS | Launch with -dx12 | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
