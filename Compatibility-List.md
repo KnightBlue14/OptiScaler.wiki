@@ -84,6 +84,7 @@
 [Resident Evil 7 Biohazard](Resident-Evil-7-Biohazard)  
 [Resident Evil 8 Village](Resident-Evil-8-Village)   
 [Returnal](Returnal)   
+[Rise of the Ronin](Rise-of-the-Ronin)  
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)  
 [Robocop Rogue City](Robocop-Rogue-City)   
 [RTX Remix Games](RTX-Remix-Games)
