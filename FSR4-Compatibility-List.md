@@ -33,7 +33,7 @@
 | Ark Survival Ascended |  ✔️  | DLSS | FG doesn't work  | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Assetto Corsa EVO | ✔️  | DLSS |   |  [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | Atomic Heart |  ✔️  | DLSS |   |  
-| A Plague Tale: Requiem | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi); Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
+| [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi); Nukem's FG doesn't work. | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | ASKA |  ❌  | FSR  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
 | Assassin's Creed Mirage |  ✔️  | DLSS |   |
 | [Assassin’s Creed Shadows](https://github.com/cdozdil/OptiScaler/wiki/Assassin%E2%80%99s-Creed-Shadows) |  ✔️  | DLSS |  Need to disable Ubisoft Overlay. Click on your profile in the Ubisoft App, than settings, interface and uncheck `Enable overlay in the compatible games`. Using DLSS inputs and [Nukem's](Nukem's-dlssg‐to‐fsr3) FG works without issue. Don't use HDR. It causes extreme ghosting.  |  [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
