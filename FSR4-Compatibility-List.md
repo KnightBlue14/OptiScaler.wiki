@@ -128,7 +128,7 @@
 | [Resident Evil 3](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-3) |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-3)  |  | 
 | [Resident Evil 4](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake) |  ✔️  | XESS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1), [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | [Returnal](https://github.com/cdozdil/OptiScaler/wiki/Returnal) |  ✔️  | XeSS, DLSS  | [Non-Linear sRGB Input](#Image-Quality) seems to work best | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533)  |
-| Rise of the Ronin |  ❌  |   |   |
+| [Rise of the Ronin](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Ronin) |  ❌  |   |   |
 | [Rise of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Tomb-Raider) | ✔️ | DLSS | Non-linear sRGB input seems to look the best  | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) |
 | [RoboCop: Rogue City](https://github.com/cdozdil/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | Saints Row | ✔️ | FSR2 | Use DX12 ; Need to Enable [Non-Linear sRGB Input](#Image-Quality); **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
