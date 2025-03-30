@@ -144,7 +144,7 @@
 | [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS  |   |
 | Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
-| S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  | FSR, DLSS  |    | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) |
+| S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  | FSR, DLSS  | Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345), [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | Star Wars: Outlaws |  ❌  |   |   |
 | Supraland |  ✔️  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  | DLSS | Launch with -dx12 | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
