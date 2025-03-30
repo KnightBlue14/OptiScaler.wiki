@@ -27,7 +27,7 @@
 |**Notes**
 a|
 * Use Optiscaler as `winmm.dll` to successfully load, **AMD/Intel** users also need `Fakenvapi` if DLSS isn't exposed
-* Renaming Optiscaler.dll to `OptiScaler.asi` and using https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[Ultimate ASI Loader x64] as `winmm.dll` also works
+* Renaming Optiscaler.dll to `OptiScaler.asi` and using https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[Ultimate ASI Loader x64] as `winmm.dll`/`version.dll` also works
 * If Optiscaler isn't working (mostly Vulkan?), another possible way should be renaming Optiscaler.dll to `nvngx.dll` and using https://github.com/0x-FADED/RDR2-NVNGX-Loader[RDR2-NVNGX-Loader] with Optiscaler (overlay may not work).
 * Compatible with Lenny's Mod Loader
 * Turning on NV Reflex with Fakenvapi in game can cause stutters.
