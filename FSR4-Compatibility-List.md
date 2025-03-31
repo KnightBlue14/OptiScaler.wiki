@@ -59,7 +59,7 @@
 | Diablo II: Resurrected |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | Diablo IV | ✔️ | DLSS | Use DX12 |
 | [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | DLSS  | Vulkan  |
-| Dragon Age: The Veilguard |  ❌  | DLSS, FSR2  | DLSS crashes, FSR2 has broken graphics |
+| Dragon Age: The Veilguard |  ❌  | DLSS, FSR2, XESS  | DLSS crashes, FSR2 has broken graphics, XESS crashes when swapped to FSR3/4 |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
 | [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  |  |   |
 | EA Sports WRC | ❌ | DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
