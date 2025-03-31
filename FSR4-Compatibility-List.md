@@ -161,6 +161,7 @@
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  | DLSS, FSR2 | Run in Dx12 |   |
+| Visions of Mana |  ✔️  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in Optiscaler.ini |   |
 | Wild Hearts |  ❌  | DLSS | FSR4 crashes |   |
 | Witchfire |  ✔️  | DLSS |   |   |
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
