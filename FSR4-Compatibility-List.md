@@ -156,6 +156,7 @@
 | The Orville - Interactive Fan Experience | ✔️ | DLSS | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
+| The Talos Principle: Reawakened |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  | [1](https://github.com/user-attachments/assets/40eff831-dd54-4755-ac26-374910447c3d)
 | The Thaumaturge |  ✔️  | DLSS XeSS  | FSR input cause crashing. Requires `FSR Non-Linear sRGB Input` or `FSR Non-Linear PQ Input` to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with [Nukem's](Nukem's-dlssg‐to‐fsr3)  |
