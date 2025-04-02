@@ -82,6 +82,7 @@
 | [GTA San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under DX11 as game crashes with -dx12. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | Grid Legends | ✔️ | Xess |  Game forces TAA when Xess is turned on -> even with FSR4 looks very blurry | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) |  
 | [Guardians of the Galaxy](https://github.com/cdozdil/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
+| Haste | ❌ | DLSS, FSR2 | DX11 game, and upscalers dont render properly in forced dx12 mode |
 | [Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | DLSS  |   |
 | Hi-Fi RUSH | ✔️ | DLSS, XeSS |   |
 | High On Life | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) |
