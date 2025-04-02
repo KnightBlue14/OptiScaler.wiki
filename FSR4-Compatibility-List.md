@@ -96,6 +96,7 @@
 | inZOI |  ✔️  | DLSS, FSR | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
 | Jagged Alliance 3 | ❌ | DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
 | Jusant |  ✔️  | DLSS  |   |
+| Jurassic Park Evolution 2 | ❌ | DLSS |Use fakenvapi, Crashes when FSR4 is selected|
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
 | The Last of Us | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) |
