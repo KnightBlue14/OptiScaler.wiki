@@ -27,7 +27,7 @@
 
 >
 >### Editing the Compatibility list 
->${{\color{orangered}\large{\textsf{Before saving, please add a message stating what was added to the compatibility list. Also update the counter value to reflect the change.\}}}}\$
+>${{\color{orangered}\{\textsf{Before saving, please add a message stating what was added to the compatibility list. Also update the counter value to reflect the change.\}}}}\$
 
 >
 >  ### This is `not` a complete list of games supported by OptiScaler.
