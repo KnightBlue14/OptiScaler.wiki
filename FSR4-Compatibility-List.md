@@ -27,7 +27,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **122**  
+> **Working** :muscle: - **123**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 3 April 2025_
@@ -74,6 +74,7 @@
 | EA Sports WRC | ❌ | DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Elden Ring |  ✔️  |  FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
+| Eternal Strands |  ✔️  |  DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/6570baad-fe5b-482c-a2f4-e8a777537f74) |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
 | Farming Simulator 22  |  ❌  | DLSS, FSR3, XESS  | FSR4 crashes  |
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
