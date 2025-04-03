@@ -9,6 +9,7 @@
 > [!NOTE]
 > **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
 
+>
 #### DirectX 12 Agility SDK
 > [!NOTE]  
 > **With latest nightly, PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK. Which would help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder in OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
@@ -24,6 +25,11 @@
 >
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
 
+>
+>### Editing the Compatibility list 
+>${{\color{orangered}\large{\textsf{Before saving, please add a message stating what was added to the compatibility list. Also update the counter value to reflect the change.\}}}}\$
+
+>
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
