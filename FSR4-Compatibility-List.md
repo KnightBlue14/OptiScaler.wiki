@@ -10,25 +10,26 @@
 > **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
 
 >
-#### DirectX 12 Agility SDK
+### DirectX 12 Agility SDK
 > [!NOTE]  
 > **With latest nightly, PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK. Which would help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder in OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
 
-#### RDNA4 Detection
+### RDNA4 Detection
 > [!NOTE]  
 > With latest nightly, FSR4 will be enabled when a RDNA4 card detected.  
 > If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.
 
-#### Image Quality
+### Image Quality
 > [!NOTE]  
 > **If you have image quality issues, please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
 >
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
 
+> [!IMPORTANT]
 >
 >### Editing the Compatibility list 
->${{\color{orangered}\{\textsf{Before saving, please add a message stating what was added to the compatibility list.\}}}}\$ \
->${{\color{orangered}\{\textsf{Also update the counter value to reflect the change.\}}}}\$
+> When adding a game - please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay  
+> ${{\color{orangered}\{\textsf{Before saving the page, please add a message for the changelog at the bottom if adding a new game or screenshot. \}}}}\$
 
 >
 >  ### This is `not` a complete list of games supported by OptiScaler.
