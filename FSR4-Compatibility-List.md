@@ -7,7 +7,7 @@
 > * If the game doesn't expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)
 
 > [!NOTE]
-> **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler.**  
+> **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler. Or download it from here [FSR 4.0.0 - 1.0.0.39849](https://github.com/user-attachments/files/19610872/amdxcffx64.zip)**  
 
 >
 ### DirectX 12 Agility SDK
