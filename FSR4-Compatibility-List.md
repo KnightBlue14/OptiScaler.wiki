@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **126**  
+> **Working** :muscle: - **127**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 4 April 2025_
@@ -133,6 +133,7 @@
 | [Microsoft Flight Simulator 2020](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |  DLSS  |  Works with Windows 11, crashes with Windows 10 even with FsrAgilitySDKUpgrade  |
 | [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  |   |  Tested with Windows 11 |  
 | [Minecraft RTX](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX) | ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97), [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
+| Monster Hunter Rise |  ✔️  | DLSS | requires Fakenvapi. Also delete config.ini if dlss in disabled when game is launched.| [1](https://github.com/user-attachments/assets/e62e09da-161f-481a-9165-c74827edc894)|
 | Mortal Shell |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) |   
 | Mount & Blade II Bannerlord |  ✔️  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | Need for Speed: Unbound |  ❌  |   |  Freezes or crashes with all inputs  |
