@@ -28,7 +28,7 @@
 > [!IMPORTANT]
 >
 >### Editing the Compatibility list 
-> When adding a game - please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay  
+> When adding a game - please add _**game name**_, working or not working _**checkmark**_, _**inputs used**_, any _**note**_ regarding what you used, and a _**game screenshot**_ with the open Opti overlay (convert to jpeg to save bandwidth)  
 > ${{\color{orangered}\{\textsf{Before saving the page, please add a message for the changelog at the bottom if adding a new game or screenshot. \}}}}\$
 
 >
