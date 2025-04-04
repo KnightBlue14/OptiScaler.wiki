@@ -161,8 +161,7 @@
 | Severed Steel | ✔️ |  DLSS | Run DX12 (With RTX) version |
 | Sons of the Forest |  ❌  |  DLSS, FSR3 | Game crashed when using FSR3.X w/Dx12 | 
 | Soulmask | ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi); Need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
-| South of Midnight |  ✔️ |  DLSS | used FakeNVApi to expose DLSS input | 
-[1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
+| South of Midnight |  ✔️ |  DLSS | used FakeNVApi to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
 | Starfield |  ❌  |   |   |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | Steelrising | ❌ | FSR, DLSS | fsr1 input isnt recognised, [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4 |
