@@ -65,7 +65,7 @@
 | Crysis Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) |
 | Crysis 2 Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | Crysis 3 Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
-| Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK), FSR4 crashes wth DLSS inputs | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
+| Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK), FSR4 crashes with DLSS inputs, if FSR3 inputs are not working, use XeSS inputs | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
 | DCS World | ✔️ | DLSS | **Dx11 Game** | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) |
 | [Dead Island 2](https://github.com/cdozdil/OptiScaler/wiki/Dead-Island-2) |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) |  ❌  | FSR2, DLSS  |  Crashes when applying FSR3 Upscaling (Windows 11)  |
@@ -131,7 +131,7 @@
 | Marvel Avengers | ✔️ | DLSS | use Fakenvapi | [1](https://github.com/user-attachments/assets/38e656c4-3f69-4e9b-b817-b8d8abb8299f)
 | [Metro Exodus: Enhanced Edition](https://github.com/cdozdil/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ✔️  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance - March '25 fixes had no effect |
 | [Microsoft Flight Simulator 2020](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |  DLSS  |  Works with Windows 11, crashes with Windows 10 even with FsrAgilitySDKUpgrade  |
-| [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  |   |  Tested with Windows 11 |  
+| [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | [Minecraft RTX](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX) | ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97), [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
 | Monster Hunter Rise |  ✔️  | DLSS | requires Fakenvapi. Also delete config.ini if dlss in disabled when game is launched.| [1](https://github.com/user-attachments/assets/e62e09da-161f-481a-9165-c74827edc894)|
 | Mortal Shell |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) |   
