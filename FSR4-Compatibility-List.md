@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **128**  
+> **Working** :muscle: - **129**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 4 April 2025_
@@ -89,6 +89,7 @@
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy VII Rebirth](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XVI](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
+| F.I.S.T Forged in Shadow Torch | ✔️ | DLSS | Copy files to .\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64  | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Flintlock: The Siege Of Dawn | ✔️ | DLSS | Please Refer To [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks), XESS has graphical issues | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fort Solis |  ✔️  | FSR3, DLSS | Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/dde859f9-8764-4469-a6c3-90117d6868bc) |  
 | Frostpunk II |  ✔️  | DLSS, Xess  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality; FSR Inputs crashes  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
