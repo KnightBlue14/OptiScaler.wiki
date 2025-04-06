@@ -39,7 +39,7 @@
 
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
-[Grand Theft Auto III - Definitive Edition](Grand-Theft-Auto-Vice-City-%E2%80%90-Definitive-Edition)  
+[Grand Theft Auto III - Definitive Edition](Grand-Theft-Auto-III-‐-Definitive-Edition)  
 [Grand Theft Auto: Vice City - Definitive Edition](Grand-Theft-Auto-Vice-City-‐-Definitive-Edition)  
 [Grand Theft Auto: San Andreas - Definitive Edition](Grand-Theft-Auto-San-Andreas-‐-Definitive-Edition)    
 [Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced)  
