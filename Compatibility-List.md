@@ -19,7 +19,7 @@
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)
 
 ## B
-[Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden)  
+[Banishers: Ghosts of New Eden](Banishers-Ghosts-of-New-Eden)  
 
 ## C
 [Control Ultimate Edition](Control-Ultimate-Edition)  
@@ -33,7 +33,7 @@
 
 ## F
 [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH)  
-[Final Fantasy XIV: Dawntrail](https://github.com/cdozdil/OptiScaler/wiki/Final-Fantasy-XIV:-Dawntrail)  
+[Final Fantasy XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail)  
 [FINAL FANTASY XVI](FINAL-FANTASY-XVI)   
 [Forgive me Father 2](Forgive-me-Father-2)
 
@@ -46,7 +46,7 @@
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)  
 
 ## H
-[Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice)  
+[Hellblade: Senua's Sacrifice](Hellblade-Senua's-Sacrifice)  
 [HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
 [Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
@@ -62,7 +62,7 @@
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
 [Minecraft RTX](Minecraft-RTX)  
-[Minecraft RTX (Minecraft Education)](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX-%28Minecraft-Education%29)  
+[Minecraft RTX (Minecraft Education)](Minecraft-RTX-(Minecraft-Education))  
 [Monster Hunter Wilds](Monster-Hunter-Wilds)
 
 ## N
@@ -72,7 +72,7 @@
 ## P
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
-[POOLS](https://github.com/cdozdil/OptiScaler/wiki/POOLS)  
+[POOLS](POOLS)  
 [Portal Prelude RTX](Portal-Prelude-RTX)
 
 ## R
