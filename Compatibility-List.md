@@ -22,7 +22,8 @@
 [Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden)  
 
 ## C
-[Control Ultimate Edition](Control-Ultimate-Edition)
+[Control Ultimate Edition](Control-Ultimate-Edition)  
+[Crysis 3 Remastered](Crysis-3-Remastered)  
 
 ## D
 [Dead Island 2](Dead-Island-2)  
