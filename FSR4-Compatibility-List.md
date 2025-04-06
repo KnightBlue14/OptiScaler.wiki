@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **129**  
+> **Working** :muscle: - **130**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 4 April 2025_
@@ -192,6 +192,7 @@
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
+| Trail Out |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Warhammer 40,000: Darktide |  ❌  | FSR, DLSS, XeSS | Crashes when switching to FSR4  |  |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  | DLSS, FSR2 | Run in Dx12 |   |
 | Visions of Mana |  ✔️  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in Optiscaler.ini |   |
