@@ -7,15 +7,17 @@
 > [!NOTE]
 > For compatibility of Nukem's dlssg-to-fsr3, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
 
+> [!WARNING]
+> _Avoid using ":" in names for new game pages!_
 
-[Template](CL-Template) for entries
+**[Template](CL-Template) for entries**
 
 
 ## A
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 [Alan Wake II](Alan-Wake-II)  
 [Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
-[Avowed](Avowed)\
+[Avowed](Avowed)  
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)
 
 ## B
