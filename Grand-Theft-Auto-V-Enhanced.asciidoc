@@ -22,7 +22,9 @@
 |Recommend just using `FGType=nofg`
 
 |**Known Issues**
-|For Optiscaler to work, requires **disabling Battleye** anticheat - check the screenshot below
+a|
+* For Optiscaler to work, requires **disabling Battleye** anticheat - check the screenshot below
+* Since the game uses a custom FSR 3.1 DLL, Optiscaler can't properly invoke Fsr4Update function, replacing with the standard AMD FFX DLL that comes with Opti fixes this. However, **Rockstar Launcher RGL version** keeps verifying and replacing the DLL to the original customised one. Check the issue for a **temporary workaround** - https://github.com/cdozdil/OptiScaler/issues/383#issuecomment-2781575404[link]
 
 |**Notes**
 |Both DLSS and FSR3.1 inputs seem to work fine, AL2 injection with Fakenvapi also seems to work well
