@@ -16,7 +16,7 @@
 [Alan Wake II](Alan-Wake-II)  
 [Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
 [Avowed](Avowed)\
-[Atelier Yumia: The Alchemist of Memories & the Envisioned Land](https://github.com/cdozdil/OptiScaler/wiki/Atelier-Yumia:-The-Alchemist-of-Memories-&-the-Envisioned-Land)
+[Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)
 
 ## B
 [Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden)  
