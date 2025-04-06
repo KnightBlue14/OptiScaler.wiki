@@ -12,7 +12,7 @@
 >
 ### DirectX 12 Agility SDK
 > [!NOTE]  
-> **With latest nightly, PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK. Which would help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder in OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
+> **With latest nightly, PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK which should help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
 
 ### RDNA4 Detection
 > [!NOTE]  
@@ -38,7 +38,7 @@
 > **Working** :muscle: - **130**  
 > **Not working** :skull: - **29**  
 > 
-> _Last updated - 4 April 2025_
+> _Last updated - 6 April 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
