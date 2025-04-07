@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **132**  
+> **Working** :muscle: - **133**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 6 April 2025_
@@ -84,7 +84,7 @@
 | Empire of the Ants|  ✔️  |  DLSS |  Copy files into .\Empire of the Ants\Empire\Binaries\Win64\  |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Eternal Strands |  ✔️  |  DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/6570baad-fe5b-482c-a2f4-e8a777537f74) |
-| Evil West |  ✔️  |  DLSS  | run game with -DX12 launch option  |[1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d)
+| Evil West |  ✔️  |  DLSS  | run game with -DX12 launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
 | Farming Simulator 22  |  ❌  | DLSS, FSR3, XESS  | FSR4 crashes  |
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
@@ -174,6 +174,7 @@
 | [Silent Hill 2 Remake](https://github.com/cdozdil/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | DLSS  | `Non-linear sRGB` seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS | Needs `EnableSignatureOverride.reg` For DLSS Option To Work |
 | Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
+| Shadow Warrior 3 | ✔️ | DLSS | run game with -dx12 launch option | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  | FSR, DLSS  | Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345), [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | Star Wars: Outlaws |  ❌  |   |   |
