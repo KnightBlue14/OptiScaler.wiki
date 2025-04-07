@@ -139,7 +139,7 @@
 | Mortal Shell |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) |   
 | Mount & Blade II Bannerlord |  ✔️  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | Need for Speed: Unbound |  ❌  |   |  Freezes or crashes with all inputs  |
-| [NINJA GAIDEN 2 Black](https://github.com/cdozdil/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) |
+| [NINJA GAIDEN 2 Black](https://github.com/cdozdil/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  | DLSS, XESS  | Played Gamepass version with XESS: place optiscaler next to NINJAGAIDEN2BLACK.exe, not the wingdk.exe. Observed flickering in cutscenes, checking FSR Non-Linear sRGB Input fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
 | [No Man's Sky](https://github.com/cdozdil/OptiScaler/wiki/No-Man's-Sky) |  ❌  |   | Vulkan |
 | [Palworld](https://github.com/cdozdil/OptiScaler/wiki/Palworld) | ✔️ | DLSS | Need to force DX12 to not get jitter artifacts | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) |
 | Party Animals |  ❌  |   |   |
