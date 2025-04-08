@@ -35,10 +35,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **134**  
+> **Working** :muscle: - **135**  
 > **Not working** :skull: - **29**  
 > 
-> _Last updated - 6 April 2025_
+> _Last updated - 9 April 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
@@ -131,7 +131,8 @@
 | Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |  
 | Manor Lords | ✔️  | DLSS, XeSS  |  |  |  
 | Martha is Dead | ✔️ | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
-| Marvel Avengers | ✔️ | DLSS | use Fakenvapi | [1](https://github.com/user-attachments/assets/38e656c4-3f69-4e9b-b817-b8d8abb8299f)
+| Marvel Avengers | ✔️ | DLSS | use Fakenvapi | [1](https://github.com/user-attachments/assets/38e656c4-3f69-4e9b-b817-b8d8abb8299f)  
+| MechWarrior 5: Mercenaries |  ✔️  | DLSS |  Run game with `-dx12` commandline, requires `Fakenvapi` for DLSS inputs | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc), [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |  
 | [Metro Exodus: Enhanced Edition](https://github.com/cdozdil/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ✔️  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance - March '25 fixes had no effect |
 | [Microsoft Flight Simulator 2020](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |  DLSS  |  Works with Windows 11, crashes with Windows 10 even with FsrAgilitySDKUpgrade  |
 | [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
