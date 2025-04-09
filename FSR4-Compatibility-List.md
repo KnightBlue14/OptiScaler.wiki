@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **138**  
+> **Working** :muscle: - **139**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 9 April 2025_
@@ -62,6 +62,7 @@
 | Bright Memory: Infinite |  ✔️  | DLSS, FSR | Launch game with **-dx12** | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53), [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
 | Bus Simulator 21 |  ✔️  | DLSS |Run DX12 version, copy Optiscaler files, FakeNVAPI and nvngx_dlss.dll into \Bus Simulator 21\BusSimulator21\Binaries\Win64  |[1](https://github.com/user-attachments/assets/96ebfcc0-0a7f-409b-88ac-670c09693eb7) |
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
+| Chernobylite | ✔️ | DLSS | Run with -dx12 launch option | [1](https://github.com/user-attachments/assets/e1938ce2-3476-4316-8f5b-64ff186fe5bd) |
 | Cities Skylines II |  ❌  | DLSS  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
 | [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS  |   |
 | Crysis Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) |
@@ -209,7 +210,6 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
-
 
 
 
