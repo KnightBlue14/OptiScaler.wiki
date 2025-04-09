@@ -35,13 +35,14 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **136**  
+> **Working** :muscle: - **137**  
 > **Not working** :skull: - **29**  
 > 
 > _Last updated - 9 April 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
+| Akimbot | ✔️ | DLSS | Both TAA and DLSS must be enabled in game settings | [1](https://github.com/user-attachments/assets/a2fb2f34-43b2-4631-8485-be22ff946049)|
 | [Alan Wake 2](https://github.com/cdozdil/OptiScaler/wiki/Alan-Wake-II) |  ✔️ | DLSS | Win 10 crashes should be fixed with `FsrAgilitySDKUpgrade=true`, requires [Fakenvapi](Fakenvapi) and [Nukem's](Nukem's-dlssg‐to‐fsr3) FG mod enabled (set `FGType=nukems` in Optiscaler.ini, in-game **DLSS FG enabled**) | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Alone in the Dark |  ✔️   | DLSS  | launch executable with -dx12 launch option, Opti does not enable FSR4 until DLSS mode is changed and applied in game setting | [1](https://github.com/user-attachments/assets/a9f4d6e1-8035-43a6-a868-4f77c16b1e3c) , [dx12 launch](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b)|
 | Amid Evil |  ✔️  | DLSS |   |  
@@ -207,6 +208,7 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
 
 
 
