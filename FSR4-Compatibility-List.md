@@ -35,10 +35,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **139**  
+> **Working** :muscle: - **140**  
 > **Not working** :skull: - **29**  
 > 
-> _Last updated - 9 April 2025_
+> _Last updated - 11 April 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
