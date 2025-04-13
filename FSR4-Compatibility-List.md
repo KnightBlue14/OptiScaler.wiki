@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **145**  
+> **Working** :muscle: - **146**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 11 April 2025_
@@ -178,6 +178,7 @@
 | [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS | Needs `EnableSignatureOverride.reg` For DLSS Option To Work |
 | Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
 | Shadow Warrior 3 | ✔️ | DLSS | run game with -dx12 launch option | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
+| Sherlock Holmes - The Awakened | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/e4958d62-f2ea-498b-a8a3-66b18cdaa2e3) |
 | Sifu | ✔️ | DLSS | Force DX12 with -dx12 launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [Silent Hill 2 Remake](https://github.com/cdozdil/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | DLSS  | `Non-linear sRGB` seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Smalland: Survive the Wilds | ✔️ |  DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
@@ -217,6 +218,7 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
 
 
 
