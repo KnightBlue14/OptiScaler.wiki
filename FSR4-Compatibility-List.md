@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **142**  
+> **Working** :muscle: - **143**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 11 April 2025_
@@ -88,6 +88,7 @@
 | Elden Ring |  ✔️  |  FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Empire of the Ants|  ✔️  |  DLSS |  Copy files into .\Empire of the Ants\Empire\Binaries\Win64\  |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
+| Enotria - The Last Song | ✔️ | DLSS, FSR3, XeSS | run game with -DX12 launch parameter | [1](https://github.com/user-attachments/assets/7a9cb991-dc78-4a90-bb62-80cb18681672) |
 | Eternal Strands |  ✔️  |  DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/6570baad-fe5b-482c-a2f4-e8a777537f74) |
 | Evil West |  ✔️  |  DLSS  | run game with -DX12 launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
@@ -214,6 +215,7 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
 
 
 
