@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **147**  
+> **Working** :muscle: - **148**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 11 April 2025_
@@ -90,6 +90,7 @@
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Enotria - The Last Song | ✔️ | DLSS, FSR3, XeSS | run game with -DX12 launch parameter | [1](https://github.com/user-attachments/assets/7a9cb991-dc78-4a90-bb62-80cb18681672) |
 | Eternal Strands |  ✔️  |  DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/6570baad-fe5b-482c-a2f4-e8a777537f74) |
+| Everspace 2 | ✔️ | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/a1184173-1de4-45f3-abac-fae2dcb6d93f) |
 | Evil West |  ✔️  |  DLSS  | run game with -DX12 launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
 | Farming Simulator 22  |  ❌  | DLSS, FSR3, XESS  | FSR4 crashes  |
