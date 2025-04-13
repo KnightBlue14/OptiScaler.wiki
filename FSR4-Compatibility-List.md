@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **146**  
+> **Working** :muscle: - **147**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 11 April 2025_
@@ -149,6 +149,7 @@
 | Mount & Blade II Bannerlord |  ✔️  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | Need for Speed: Unbound |  ❌  |   |  Freezes or crashes with all inputs  |
 | [NINJA GAIDEN 2 Black](https://github.com/cdozdil/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  | DLSS, XESS  | Played Gamepass version with XESS: place optiscaler next to NINJAGAIDEN2BLACK.exe, not the wingdk.exe. Observed flickering in cutscenes, checking FSR Non-Linear sRGB Input fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
+| Nobody wants to die | ✔️ | DLSS, FSR3, XeSS |    | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man's Sky](https://github.com/cdozdil/OptiScaler/wiki/No-Man's-Sky) |  ❌  |   | Vulkan |
 |Outcast: A New Beginning |  ✔️ | DLSS | run game with -dx12 launch option,  Copy files into .\Outcast - A New Beginning\O2\Binaries\Win64\ | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | [Palworld](https://github.com/cdozdil/OptiScaler/wiki/Palworld) | ✔️ | DLSS | Need to force DX12 to not get jitter artifacts | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) |
@@ -218,6 +219,7 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
 
 
 
