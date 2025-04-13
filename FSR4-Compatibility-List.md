@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **144**  
+> **Working** :muscle: - **145**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 11 April 2025_
@@ -172,21 +172,22 @@
 | Saints Row | ✔️ | FSR2 | Use DX12 ; Need to Enable [Non-Linear sRGB Input](#Image-Quality); **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Satisfactory | ✔️ | FSR3, DLSS | use DX12, xess input has rendering issues | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) |
 | Sengoku Dynasty | ✔️ |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
+| [Senua's Saga: Hellblade 2](https://github.com/cdozdil/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  | DLSS, FSR3  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
 | Severed Steel | ✔️ |  DLSS | Run DX12 (With RTX) version |  
+| Shadowgunners| ✔️ | DLSS  |  | [1](https://github.com/user-attachments/assets/20dea75b-7869-4328-b2f0-c30b743ed0ba) |
+| [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS | Needs `EnableSignatureOverride.reg` For DLSS Option To Work |
+| Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
+| Shadow Warrior 3 | ✔️ | DLSS | run game with -dx12 launch option | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
+| Sifu | ✔️ | DLSS | Force DX12 with -dx12 launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
+| [Silent Hill 2 Remake](https://github.com/cdozdil/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | DLSS  | `Non-linear sRGB` seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Smalland: Survive the Wilds | ✔️ |  DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
 | Sons of the Forest |  ❌  |  DLSS, FSR3 | Game crashed when using FSR3.X w/Dx12 | 
 | Soulmask | ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi); Need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
 | South of Midnight |  ✔️ |  DLSS | used FakeNVApi to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
+| Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | Starfield |  ❌  |   |   |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | Steelrising | ❌ | FSR, DLSS | fsr1 input isnt recognised, [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4 |
-| [Senua's Saga: Hellblade 2](https://github.com/cdozdil/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  | DLSS, FSR3  | Set `FGType=nukems` for less crashing | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
-| Sifu | ✔️ | DLSS | Force DX12 with -dx12 launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
-| [Silent Hill 2 Remake](https://github.com/cdozdil/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | DLSS  | `Non-linear sRGB` seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
-| [Shadow of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | DLSS | Needs `EnableSignatureOverride.reg` For DLSS Option To Work |
-| Shadows of Doubt | ❌ | DLSS | **DX11 game**, soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override, FSR31_12 works. |
-| Shadow Warrior 3 | ✔️ | DLSS | run game with -dx12 launch option | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
-| Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  | FSR, DLSS  | Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345), [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | Star Wars: Outlaws |  ❌  |   |   |
 | Supraland |  ✔️  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
@@ -216,6 +217,7 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
 
 
 
