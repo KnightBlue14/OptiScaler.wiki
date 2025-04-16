@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **151**  
+> **Working** :muscle: - **152**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 16 April 2025_
@@ -62,10 +62,11 @@
 | BlackTail |  ✔️  | DLSS |Run DX12 version, Use FakeNVAPI, also requires a copy of nvngx_dlss.dll in \BLACKTAIL\BLACKTAIL\Binaries\Win64  |[1](https://github.com/user-attachments/assets/a2ed0f32-5764-4773-899f-6d98834c8cfb) |
 | Bleak Faith: Forsaken |  ✔️  | DLSS  | launch game with -dx12 parameter  | [1](https://github.com/user-attachments/assets/a5997c84-35df-4829-bb8f-716ab7cafd64) |
 | Bright Memory: Infinite |  ✔️  | DLSS, FSR | Launch game with **-dx12** | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53), [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
+| Broken Pieces | ✔️ | DLSS | create a shortcut and add a -dx12 launch parameter | [1](https://github.com/user-attachments/assets/0bfcc128-851b-4657-a6ff-29e1830dcd5f) |
 | Bus Simulator 21 |  ✔️  | DLSS |Run DX12 version, copy Optiscaler files, FakeNVAPI and nvngx_dlss.dll into \Bus Simulator 21\BusSimulator21\Binaries\Win64  |[1](https://github.com/user-attachments/assets/96ebfcc0-0a7f-409b-88ac-670c09693eb7) |
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | Chernobylite | ✔️ | DLSS | Run with -dx12 launch option | [1](https://github.com/user-attachments/assets/e1938ce2-3476-4316-8f5b-64ff186fe5bd) |
-| Chorus | ✔️ | DLSS |  |  [1](https://github.com/user-attachments/assets/5e41c014-12a6-4c51-9b16-8c28fd81720f) |
+| Chorus | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/b88b97b8-3770-4108-9e73-ace0ec5a212f) |
 | Cities Skylines II |  ❌  | DLSS  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
 | [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS  |   |
 | Crysis Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) |
@@ -223,7 +224,6 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
-
 
 
 
