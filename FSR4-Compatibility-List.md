@@ -68,7 +68,7 @@
 | Chernobylite | ✔️ | DLSS | Run with -dx12 launch option | [1](https://github.com/user-attachments/assets/e1938ce2-3476-4316-8f5b-64ff186fe5bd) |
 | Chorus | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/b88b97b8-3770-4108-9e73-ace0ec5a212f) |
 | Cities Skylines II |  ❌  | DLSS  |  **DX11 game**; Crashes when applying FSR4 Upscaling  |  
-| [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS  |   |
+| [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS | Does Work On Linux With WIP FSR4 Support |
 | Crysis Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) |
 | Crysis 2 Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/cdozdil/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
