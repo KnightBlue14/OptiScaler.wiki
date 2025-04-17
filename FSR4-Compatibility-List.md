@@ -76,7 +76,7 @@
 | DCS World | ✔️ | DLSS | **Dx11 Game** | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) |
 | [Dead Island 2](https://github.com/cdozdil/OptiScaler/wiki/Dead-Island-2) |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/f014ca38-73ab-4dae-aa9d-dd078aced2be) |
-| [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) |  ❌  | FSR2, DLSS  |  Crashes when applying FSR3 Upscaling (Windows 11)  |
+| [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), Works On Linux With WIP FSR4 Support Using FSR2, (DLSS [Fakenvapi](Fakenvapi) Needed) | [1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deathloop |  ❌  |   | Built-in EAC, Opti doesn't work on paid, up to date versions  |
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
