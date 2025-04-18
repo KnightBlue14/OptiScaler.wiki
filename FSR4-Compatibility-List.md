@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **155**  
+> **Working** :muscle: - **156**  
 > **Not working** :skull: - **31**  
 > 
 > _Last updated - 18 April 2025_
@@ -194,6 +194,7 @@
 | Soulmask | ✔️  | DLSS  | Use [Fakenvapi](Fakenvapi); Need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
 | South of Midnight |  ✔️ |  DLSS | used FakeNVApi to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
+| SPRAWL | ✔️ | DLSS |  run from shortcut with dx12 launch parameter | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
 | Starfield |  ❌  |   |   |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | Steelrising | ❌ | FSR, DLSS | fsr1 input isnt recognised, [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4 |
@@ -228,6 +229,7 @@
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
 
 
 
