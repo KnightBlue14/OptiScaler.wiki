@@ -36,7 +36,7 @@
 
 > [!TIP]  
 > **Working** :muscle: - **155**  
-> **Not working** :skull: - **30**  
+> **Not working** :skull: - **31**  
 > 
 > _Last updated - 18 April 2025_
 
@@ -224,6 +224,7 @@
 | Visions of Mana |  ✔️  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in Optiscaler.ini |   |
 | Wild Hearts |  ❌  | DLSS | FSR4 crashes |   |
 | Witchfire |  ✔️  | DLSS |   |   |
+| Wo Long - Fallen Dynasty | ❌ | DLSS, FSR, XeSS  | Crashes when switching to FSR4  |   |
 | World War Z |  ❌  | FSR2 | crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
