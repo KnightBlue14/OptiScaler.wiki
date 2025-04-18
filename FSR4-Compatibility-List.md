@@ -217,7 +217,7 @@
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
 | Trail Out |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Warhammer 40,000: Darktide |  ❌  | FSR, DLSS, XeSS | Crashes when switching to FSR4  |  |
-| Watch Dogs : Legion |  ❌  |  DLSS | Crashes when switching to FSR4  |  |
+| Watch Dogs : Legion |  ❌  | DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  | DLSS, FSR2 | Run in Dx12 |   |
 | Visions of Mana |  ✔️  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in Optiscaler.ini |   |
 | Wild Hearts |  ❌  | DLSS | FSR4 crashes |   |
