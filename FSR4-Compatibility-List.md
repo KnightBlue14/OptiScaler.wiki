@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **153**  
+> **Working** :muscle: - **154**  
 > **Not working** :skull: - **30**  
 > 
 > _Last updated - 18 April 2025_
@@ -114,6 +114,7 @@
 | [GTA San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under DX11 as game crashes with -dx12. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | Grid Legends | ✔️ | Xess |  Game forces TAA when Xess is turned on -> even with FSR4 looks very blurry | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) |  
 | [Guardians of the Galaxy](https://github.com/cdozdil/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
+| Gungrave G.O.R.E | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/7975ecfc-f056-4da6-bab0-3854cf3cdcca) |
 | Haste | ❌ | DLSS, FSR2 | DX11 game, and upscalers dont render properly in forced dx12 mode |
 | [Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | DLSS  |   |
 | Hi-Fi RUSH | ✔️ | DLSS, XeSS |   |
@@ -133,7 +134,6 @@
 | Jurassic Park Evolution 2 | ❌ | DLSS |Use fakenvapi, Crashes when FSR4 is selected|
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
-| The Last of Us Part 1 | ✔️ | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | LEGO Builder's Journey | ❌ | DLSS | Requires [Fakenvapi](Fakenvapi), crashes when FSR4 is selected or defaulted to in .ini |
 | [Lies of P](https://github.com/cdozdil/OptiScaler/wiki/Lies-of-P) |  ✔️  | DLSS  | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
@@ -204,6 +204,7 @@
 | The Ascent | ✔️ | DLSS | DX12 | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The First Berserker: Khazan |  ✔️  | DLSS |Requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | FSR2, DLSS | For DLSS Inputs Please Refer To [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
+| The Last of Us Part 1 | ✔️ | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | The Medium | ✔️ | DLSS| run in dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | The Orville - Interactive Fan Experience | ✔️ | DLSS | Launch with DX12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
