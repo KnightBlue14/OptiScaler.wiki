@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **160**  
+> **Working** :muscle: - **161**  
 > **Not working** :skull: - **31**  
 > 
 > _Last updated - 18 April 2025_
@@ -138,6 +138,7 @@
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
 | LEGO Builder's Journey | ❌ | DLSS | Requires [Fakenvapi](Fakenvapi), crashes when FSR4 is selected or defaulted to in .ini |
+| LEGO Horizon Adventures | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/c04e2622-7249-449a-be61-501af60616c6)|
 | [Lies of P](https://github.com/cdozdil/OptiScaler/wiki/Lies-of-P) |  ✔️  | DLSS  | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) |
 | Like A Dragon: Infinite Wealth |  ✔️  | DLSS  |   |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ | DLSS | Overlay does not work so will need to set fsr31 in OptiScaler.ini, you may want to set OptiScaler.log to read only as your log file will get VERY big |
