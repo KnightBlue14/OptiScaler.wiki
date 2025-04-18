@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **156**  
+> **Working** :muscle: - **157**  
 > **Not working** :skull: - **31**  
 > 
 > _Last updated - 18 April 2025_
@@ -63,6 +63,7 @@
 | Bleak Faith: Forsaken |  ✔️  | DLSS  | launch game with -dx12 parameter  | [1](https://github.com/user-attachments/assets/a5997c84-35df-4829-bb8f-716ab7cafd64) |
 | Bright Memory: Infinite |  ✔️  | DLSS, FSR | Launch game with **-dx12** | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53), [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
 | Broken Pieces | ✔️ | DLSS | create a shortcut and add a -dx12 launch parameter | [1](https://github.com/user-attachments/assets/0bfcc128-851b-4657-a6ff-29e1830dcd5f) |
+| Brothers: A Tale of Two Sons | ✔️ | DLSS | use FSR non-linear sRGB Input to fix screen flicker | [1](https://github.com/user-attachments/assets/c3dc82bd-7986-4e39-a2ef-235cdac567f5) |
 | Bus Simulator 21 |  ✔️  | DLSS |Run DX12 version, copy Optiscaler files, FakeNVAPI and nvngx_dlss.dll into \Bus Simulator 21\BusSimulator21\Binaries\Win64  |[1](https://github.com/user-attachments/assets/96ebfcc0-0a7f-409b-88ac-670c09693eb7) |
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | Chernobylite | ✔️ | DLSS | Run with -dx12 launch option | [1](https://github.com/user-attachments/assets/e1938ce2-3476-4316-8f5b-64ff186fe5bd) |
