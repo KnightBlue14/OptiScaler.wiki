@@ -5,22 +5,36 @@
 * Since FSR3-FG doesn't support HUD interpolation, it requires a HUDless resource to avoid HUD ghosting/garbling. In games without native FG, Optiscaler tries finding the HUDless resource when the user **enables HUDfix**.  
 * Depending on how the game draws its UI/HUD, Optiscaler may or may not be successful in finding the HUDless resource.  
 
+> [!WARNING]
+> _Since OptiFG is not a "native" solution and is _hacking-in/forcing_ FSR FG, you can expect issues such as games hanging when exiting, game crashing on boot, game crashing after toggling FG Active, crashing after a while of using OptiFG, not all things getting interpolated properly... OptiFG has gone through many modifications, but due to its **experimental nature**, it will always be possibly crash-prone. But when it works, it works._
+
 ---
 
-**0.** Before starting with OptiFG, please check the [OptiFG HUDfix incompatible games list](https://github.com/cdozdil/OptiScaler/wiki/Hudfix-incompatible) where OptiFG won't work properly without HUD ghosting.
+> [!TIP]
+> **0.** Before starting with OptiFG, please check the [OptiFG HUDfix incompatible games list](https://github.com/cdozdil/OptiScaler/wiki/Hudfix-incompatible) where OptiFG won't work properly without HUD ghosting.
 
 **1.** To enable **OptiFG**, set `FGType=optifg` in `Optiscaler.ini`  
-**2.** After selecting the desired upscaler in Opti Overlay, enable `FG Activate` and `FG Debug View` - should look like `this`
+  
+**2.** After selecting the desired upscaler in Opti Overlay, enable `FG Activate` and `FG Debug View` - should look like [this](https://github.com/user-attachments/assets/634e2abd-61bf-4ef7-a80b-ae54c3cfa564)  
+_**Notice how all of the fields are active, except the bottom right (HUDless resource).**_  
+_FG Debug View fields legend if interested - [link](https://github.com/user-attachments/assets/5df8bf33-0f66-4515-978a-72acf75ca888)_
 
+**3.** Now enable `FG HUD Fix` - All of the debug view fields need to be active now, but the main focus are the bottom 2 images. The goal - find the appropriate **limit** where the **bottom middle and bottom right images look completely same, BUT the bottom middle one must not have UI/HUD**. 
+Examples are [screenshot 1](https://github.com/user-attachments/assets/f23d895f-806b-45b2-8e0c-2d452f0876f4) or [screenshot 2](https://github.com/user-attachments/assets/e2d503f7-50a2-482a-8c73-402f49a96c9d).  
+Limit is usually in single digits (1-9). Unreal Engine games generally work the best with OptiFG.  
 
-**3.** Now enable `FG HUD Fix` - All of the debug view fields need to be active now, but the main focus are the bottom 2 images. The goal is to find the appropriate **limit** where the bottom middle and bottom right images look completely same, BUT the bottom middle one must not have UI/HUD. Should be similar to `this`. Limit is usually in single digits (1-9). Unreal Engine games generally work the best with OptiFG.  
-If there are missing fields, or the bottom 2 images are not the same, or the bottom middle has UI, OptiFG will not work properly - FSR-FG will either not work, or will duplicate frames.
+> [!IMPORTANT]
+> If there are missing fields, or the bottom 2 images are not the same, or the bottom middle has UI, OptiFG will not work properly - FSR-FG will either not work, or will duplicate frames.  
+> _**More examples of working and not working limits are listed at the end.**_
+
+> [!NOTE]
+> While FG Debug View is active, it will always show the base/real FPS (meaning half of FG). Only after disabling FG Debug View, the overlay will report post-FG fake frames. Optiscaler's performance overlay can always be invoked with **Page Up**.
 
 **4.** If you've managed to correctly set up HUDfix, you can also try enabling `FG Async` for extra performance. Note - toggling `FG Async` while FG is active might cause crashes, in those cases try enabling it before enabling FG Active.
 
-**5.** If HUD fix limit isn't able to find the correct images, you can try using `FG Immediate Capture` and `FG Extended` with Limit. Previous rule of Debug View Fields still stands.
+**5.** If HUD fix limit isn't able to find the correct images, you can try using `FG Immediate Capture` and `FG Extended` with Limit. Previous rule of FG Debug View Fields still stands.
 
-**6.** FG Scale Depth to fix DLSS RR - specific setting for DLSS (4) games when using DLSS Ray Reconstruction along with OptiFG. New DLSS dlls (310+) have introduced some issues where OptiFG can't properly detect depth and interpolation doesn't work properly. Enable this option if the top middle field (green depth) is missing outlines and solid green.
+**6.** FG Scale Depth to fix DLSS RR - specific setting for DLSS (4) games when using DLSS Ray Reconstruction along with OptiFG. New DLSS dlls (310+) have introduced some issues where OptiFG can't properly detect depth and interpolation doesn't work properly. Enable this option if the top middle field (green depth) is missing outlines and is solid green.
 
 ---
 
@@ -43,4 +57,4 @@ If there are missing fields, or the bottom 2 images are not the same, or the bot
 * [FF16](https://github.com/user-attachments/assets/c359059a-c1a6-4374-bd7f-62b52a3c40da)  
 * [Misconfigured PoE2](https://github.com/user-attachments/assets/923f7190-f8d7-43c4-a15b-0c27b3ca7f9a)  
 
-
+In these examples, you can see how the bottom middle has different issues - wrong colours, different tonemapping, incorrect textures. All of which renders FSR-FG unuseable. Sometimes these issues can be worked around by using default brightness/gama, disabling HDR, but for a sizeable number of games nothing worked so far, and are listed on the HUDfix incompatible games list.
