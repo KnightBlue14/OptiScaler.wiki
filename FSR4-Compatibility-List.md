@@ -74,7 +74,7 @@
 | Crysis 2 Remastered | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/cdozdil/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ | DLSS | **DX11 game** | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
 | Cyberpunk 2077|  ✔️ | FSR3, XeSS  |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK); FSR4 crashes with DLSS inputs; if FSR3 inputs are not working, use XeSS inputs; when using Nukem FG, after enabling DLSS-FG in-game, please restart game to apply | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
-| DCS World | ✔️ | DLSS | **Dx11 Game** | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) |
+| DCS World | ✔️ | DLSS | **Dx11 Game**, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
 | [Dead Island 2](https://github.com/cdozdil/OptiScaler/wiki/Dead-Island-2) |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
 | [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), Works On Linux With WIP FSR4 Support Using FSR2, (DLSS [Fakenvapi](Fakenvapi) Needed) | [1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
@@ -145,7 +145,7 @@
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ | DLSS | Overlay does not work so will need to set fsr31 in OptiScaler.ini, you may want to set OptiScaler.log to read only as your log file will get VERY big |
 | Lost Judgment |  ✔️  | DLSS  |   |
 | Lost Records: Bloom and Rage | ✔️ | DLSS | Requires disabling FSR3 inputs, otherwise it crashes - set `Fsr3=false` in `Optiscaler.ini` | [1](https://github.com/user-attachments/assets/0afb7b92-c432-49f6-a58c-3c0295395197)|
-| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) |  
+| Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) |  
 | Manor Lords | ✔️  | DLSS, XeSS  |  |  |  
 | Martha is Dead | ✔️ | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
 | Marvel Avengers | ✔️ | DLSS | use Fakenvapi | [1](https://github.com/user-attachments/assets/92f91b44-6f80-4f38-8530-81bbdaeaefeb) | 
