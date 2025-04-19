@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **162**  
+> **Working** :muscle: - **163**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 18 April 2025_
@@ -126,7 +126,7 @@
 | Homeworld 3 | ✔️ | DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/98964edd-6134-487d-bf4b-bc7ad5ec211d) |
 | Horizon Zero Dawn Remastered |  ✔️  |   |   |
 | [Horizon Zero Dawn Complete Edition](https://github.com/cdozdil/OptiScaler/wiki/Horizon-Zero-Dawn) |  ✔️  | DLSS  | Not the Remastered version  |
-| Horizon Forbidden West | ❌ | DLSS, FSR3, XESS | DLSS and XESS crash game when switching to FSR4 (bc 3.1 doesnt even work), FSR3 input isnt detected |
+| Horizon Forbidden West | ❌ | DLSS, FSR3, XESS | DLSS and XESS crash game when switching to FSR4 (bc 3.1 doesnt even work), FSR3 input isnt detected.|
 | HOT WHEELS UNLEASHED | ✔️ | DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
 | Hydroneer | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/c52c30a1-c641-4cc0-88be-b7e793d7c1a3) |
 | Immortals of Aveum |  ✔️  | DLSS, FSR3 | Use [Fakenvapi](Fakenvapi); Nukem's FG doesn't work. Causes crashes on chapter 12 in a certain unskippable cutscene regardless of settings. Remove Opti to progress. FSR input using anything but native looks bad. |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
@@ -226,6 +226,7 @@
 | Uncharted: Legacy of Thieves Collection |  ✔️  | DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | The Witcher 3 Next Gen |  ✔️  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
 | Trail Out |  ✔️  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
+| Wanted - Dead | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide |  ❌  | FSR, DLSS, XeSS | Crashes when switching to FSR4  |  |
 | Watch Dogs : Legion |  ❌  | DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  | DLSS, FSR2 | Run in Dx12 |   |
