@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **168**  
+> **Working** :muscle: - **169**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 21 April 2025_
@@ -149,6 +149,7 @@
 | Lost Judgment |  ✔️  | DLSS  |   |
 | Lost Records: Bloom and Rage | ✔️ | DLSS | Requires disabling FSR3 inputs, otherwise it crashes - set `Fsr3=false` in `Optiscaler.ini` | [1](https://github.com/user-attachments/assets/0afb7b92-c432-49f6-a58c-3c0295395197)|
 | Lords of the Fallen (2023) |  ✔️  | FSR3 |  | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) |  
+| Mandragora - Whispers of the Witch Tree | ✔️ | DLSS | use DLSS input, XeSS causes graphical corruption | [1](https://github.com/user-attachments/assets/a917fb83-f8c4-47cd-8ca3-3eea792cbdfd) |
 | Manor Lords | ✔️  | DLSS, XeSS  |  |  |  
 | Martha is Dead | ✔️ | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
 | Marvel Avengers | ✔️ | DLSS | use Fakenvapi | [1](https://github.com/user-attachments/assets/92f91b44-6f80-4f38-8530-81bbdaeaefeb) | 
