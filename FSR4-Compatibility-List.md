@@ -7,12 +7,12 @@
 > * If the game doesn't expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)
 
 > [!NOTE]
-> **With latest Nightly, OptiScaler will try to locate `amdxcffx64.dll`, but if it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder and copy it next to OptiScaler. Or download it from here [FSR 4.0.1 - 1.0.0.40394](https://github.com/user-attachments/files/19821625/FSR.4.0.1.-.1.0.0.40394.zip)**  
+> **With latest nightly, OptiScaler will try to locate `amdxcffx64.dll`. If it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from here [FSR 4.0.1 - 1.0.0.40394](https://github.com/user-attachments/files/19821625/FSR.4.0.1.-.1.0.0.40394.zip)** and copy it next to OptiScaler  
 
 >
 ### DirectX 12 Agility SDK
 > [!NOTE]  
-> **With latest nightly, PotatoOfDoom added experimental support for updating the DirectX 12 Agility SDK which should help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
+> **With latest nightly, [PotatoOfDoom](https://github.com/PotatoOfDoom) added experimental support for updating the DirectX 12 Agility SDK which should help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
 
 ### RDNA4 Detection
 > [!NOTE]  
@@ -71,7 +71,7 @@
 | Chernobylite | ✔️ | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chorus | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
 | Cities Skylines II |  ❌  | DLSS  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
-| [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS | Crashing most likely due to unsupported texture formats, does Work On Linux With WIP FSR4 Support |
+| [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS | Crashing most likely due to unsupported texture formats, does work on Linux with WIP FSR4 support |
 | Crysis Remastered | ✔️ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) |
 | Crysis 2 Remastered | ✔️ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/cdozdil/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
@@ -79,7 +79,7 @@
 | DCS World | ✔️ | DLSS | **Dx11 game**, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
 | [Dead Island 2](https://github.com/cdozdil/OptiScaler/wiki/Dead-Island-2) |  ✔️  | FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
-| [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), Works On Linux With WIP FSR4 Support Using FSR2, (DLSS [Fakenvapi](Fakenvapi) Needed) | [1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
+| [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), works on Linux with WIP FSR4 support using FSR2. For DLSS [Fakenvapi](Fakenvapi) is needed. | [1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deathloop |  ❌  |   | Built-in EAC, Opti doesn't work on paid, up to date versions  |
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
@@ -99,7 +99,7 @@
 | Everspace 2 | ✔️ | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
 | Evil West |  ✔️  |  DLSS  | Run game with `-dx12` launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
-| Farming Simulator 22  | ❌ | DLSS, FSR3, XeSS | FSR4 crashes, Does Work On Linux With WIP FSR4 Support Using DLSS Input | [1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
+| Farming Simulator 22  | ❌ | DLSS, FSR3, XeSS | FSR4 crashes, does work on Linux with WIP FSR4 support using DLSS input | [1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy VII Rebirth](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XVI](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
@@ -225,7 +225,7 @@
 | The Outer Worlds Spacer Choice Edition |  ✔️  |  FSR2 |   |
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  |
 | The Talos Principle: Reawakened |  ✔️  | FSR3  | XeSS & DLSS cause graphics problems  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
-| The Thaumaturge |  ✔️  | DLSS XeSS  | FSR input cause crashing. Requires [Non-Linear sRGB Input](#Image-Quality) or [Non-Linear PQ Input](#Image-Quality) to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
+| The Thaumaturge |  ✔️  | DLSS, XeSS | FSR input cause crashing. Requires [Non-Linear sRGB Input](#Image-Quality) or [Non-Linear PQ Input](#Image-Quality) to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | Tiny Tina's Wonderlands |  ✔️  | FSR2  |   |
 | Titan Quest II Playtest |  ✔️  |  DLSS  |  FSR FG can be activated with [Nukem's](Nukem's-dlssg‐to‐fsr3)  |
 | Tokyo Xtreme Racer |  ✔️  | DLSS  |   |
