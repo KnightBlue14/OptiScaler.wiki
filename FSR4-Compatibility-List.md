@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **171**  
+> **Working** :muscle: - **172**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 21 April 2025_
@@ -92,6 +92,7 @@
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
 | [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  |  |   |
 | EA Sports WRC | ❌ | DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
+| Echoes of Yi - Samsara | ✔️ | DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Elden Ring |  ✔️  |  FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Empire of the Ants|  ✔️  |  DLSS |  Copy files into `.\Empire of the Ants\Empire\Binaries\Win64\`  |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
