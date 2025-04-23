@@ -36,7 +36,7 @@
 
 > [!TIP]  
 > **Working** :muscle: - **174**  
-> **Not working** :skull: - **32**  
+> **Not working** :skull: - **33**  
 > 
 > _Last updated - 23 April 2025_
 
@@ -100,6 +100,7 @@
 | Eternal Strands |  ✔️  |  DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
 | Evil West |  ✔️  |  DLSS  | Run game with `-dx12` launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
+| F1 2024 | ❌ |  | Built-in EAC, Opti doesn't work on paid, up to date versions  |  |
 | F1 Manager 2024 | ✔️ | DLSS |   |  |
 | Farming Simulator 22  | ❌ | DLSS, FSR3, XeSS | FSR4 crashes, does work on Linux with WIP FSR4 support using DLSS input | [1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Final Fantasy XIV | ✔️ | DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
