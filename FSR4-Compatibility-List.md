@@ -72,7 +72,7 @@
 | Capes | ✔️ | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9)|
 | Chernobylite | ✔️ | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chorus | ✔️ | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
-| Cities Skylines II |  ❌  | DLSS  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
+| Cities Skylines II |  ✔️  | DLSS  |  Crashes with default DX11. Launch with `-force-d3d12` parameter  |  
 | [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | DLSS | Crashing most likely due to unsupported texture formats, does work on Linux with WIP FSR4 support |
 | Crysis Remastered | ✔️ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) |
 | Crysis 2 Remastered | ✔️ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
