@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **176**  
+> **Working** :muscle: - **177**  
 > **Not working** :skull: - **33**  
 > 
 > _Last updated - 24 April 2025_
@@ -245,6 +245,7 @@
 | Warhammer 40,000: Darktide |  ❌  | FSR, DLSS, XeSS | Crashes when switching to FSR4  |  |
 | Watch Dogs : Legion |  ❌  | DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  | DLSS, FSR2 | Run in Dx12 |   |
+| Welcome to ParadiZE| ✔️ | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
 | Wild Hearts |  ❌  | DLSS | FSR4 crashes |   |
 | Witchfire |  ✔️  | DLSS |   |   |
 | Wo Long - Fallen Dynasty | ❌ | DLSS, FSR, XeSS  | Crashes when switching to FSR4  |   |
