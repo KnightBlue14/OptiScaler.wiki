@@ -35,7 +35,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **175**  
+> **Working** :muscle: - **176**  
 > **Not working** :skull: - **33**  
 > 
 > _Last updated - 24 April 2025_
@@ -53,7 +53,7 @@
 | Atomic Heart |  ✔️  | DLSS |   |  
 | [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem's](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | ASKA |  ❌  | FSR  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
-| Assassin's Creed Mirage |  ✔️  | DLSS |   |
+| Assassin's Creed Mirage |  ✔️  | DLSS, XESS |   | 
 | [Assassin’s Creed Shadows](https://github.com/cdozdil/OptiScaler/wiki/Assassin%E2%80%99s-Creed-Shadows) |  ✔️  | DLSS |  Need to disable Ubisoft Overlay. Click on your profile in the Ubisoft App, than settings, interface and uncheck `Enable overlay in the compatible games`. Using DLSS inputs and [Nukem's](Nukem's-dlssg‐to‐fsr3) FG works without issue. Don't use HDR. It causes extreme ghosting.  |  [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
 | Avatar: Frontiers of Pandora | ❌ | XeSS, FSR3 | Was not able to test DLSS |
 | [Avowed](https://github.com/cdozdil/OptiScaler/wiki/Avowed) |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
@@ -67,6 +67,7 @@
 | Broken Pieces | ✔️ | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34)|
 | Brothers: A Tale of Two Sons | ✔️ | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/cc6978e6-57e9-4c6e-b792-363b7dc6ee4f)|
 | Bus Simulator 21 |  ✔️  | DLSS | Run Dx12 version, copy Optiscaler files, [Fakenvapi](Fakenvapi) and `nvngx_dlss.dll` into `\Bus Simulator 21\BusSimulator21\Binaries\Win64` | [1](https://github.com/user-attachments/assets/95f1e56d-6fe8-446d-ae1f-f030517c826c) |
+| Clair Obscur: Expedition 33 |  ✔️  | DLSS | Not fully tested, but launches and can accept either dlss or xess inputs. Seems to crash from alt-tabbing. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) |
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | Capes | ✔️ | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9)|
 | Chernobylite | ✔️ | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
