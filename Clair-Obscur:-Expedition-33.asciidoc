@@ -13,7 +13,7 @@
 |Intel Arc 140V (MSI Claw 8)
 
 |**Inputs**
-|DLSS to XESS
+|DLSS to XeSS
 
 |**Settings**
 |
