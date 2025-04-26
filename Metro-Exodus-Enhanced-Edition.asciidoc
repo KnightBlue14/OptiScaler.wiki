@@ -29,5 +29,5 @@ OptiFG being HUDfix incompatible
 |Enhanced edition is the only version with DLSS 2, Standard edition is not supported due to DLSS1
 
 |**Reported By**
-|Leonidas / Vladzor
+|Vladzor
 |=== 
