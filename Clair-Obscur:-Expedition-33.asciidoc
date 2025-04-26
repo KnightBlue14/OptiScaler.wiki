@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler_v0.7.7-pre8_20250418.7z
+|Daria build
 
 |**Filename**
 |dxgi.dll
@@ -19,13 +19,17 @@
 |
 
 |**FG-Settings**
-|OptiFG / Hudfix 3 / Async on
+|OptiFG / Hudfix 1 / Async on
+|Reflex force DISABLED
+|
 
 |**Known Issues**
-|Reflex force DISABLED (otherwise crash)
+|
+|
 
 |**Notes**
-|-
+|Lyall Cutscene MOD needed
+|
 
 |**Reported By**
 |onehoon
