@@ -19,17 +19,15 @@
 |
 
 |**FG-Settings**
-|OptiFG / Hudfix 1 / Async on
-|Reflex force DISABLED
-|
+|OptiFG / Hudfix 1~3 / Async on
 
 |**Known Issues**
-|
-|
+|Increasing the Hudfix limit value increases smoothness, but decreases image stability. If set to 1, it doesn't look smooth enough at 60-70 fps.
+
 
 |**Notes**
 |Lyall Cutscene MOD needed
-|
+
 
 |**Reported By**
 |onehoon
