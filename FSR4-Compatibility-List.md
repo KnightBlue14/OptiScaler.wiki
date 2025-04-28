@@ -35,10 +35,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **183**  
+> **Working** :muscle: - **184**  
 > **Not working** :skull: - **33**  
 > 
-> _Last updated - 27 April 2025_
+> _Last updated - 28 April 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
@@ -86,10 +86,11 @@
 | Deathloop |  ❌  |   | Built-in EAC, Opti doesn't work on paid, up to date versions  |
 | Death Stranding Director's Cut |  ✔️  | XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
 | Deep Rock Galactic |  ✔️  | DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
-| Desordre | ✔️ | DLSS | XeSS has graphical issues, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
+| Desordre | ✔️ | DLSS | XeSS may have graphical issues with some Opti versions, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 - Reprobed | ✔️ | DLSS | Use Dx12 |
 | Diablo II: Resurrected |  ✔️  | DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | Diablo IV | ✔️ | DLSS | Use Dx12 |
+| Dolmen | ✔️ | DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
 | [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  |   | Set `FGType=nofg`  |
