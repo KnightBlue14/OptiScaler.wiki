@@ -24,6 +24,7 @@
 [Banishers: Ghosts of New Eden](Banishers-Ghosts-of-New-Eden)  
 
 ## C
+[Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
 [Control Ultimate Edition](Control-Ultimate-Edition)  
 [Crysis 3 Remastered](Crysis-3-Remastered)  
 
@@ -37,7 +38,8 @@
 [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH)  
 [Final Fantasy XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail)  
 [FINAL FANTASY XVI](FINAL-FANTASY-XVI)   
-[Forgive me Father 2](Forgive-me-Father-2)
+[Forgive me Father 2](Forgive-me-Father-2)  
+[Forza Horizon 5](Forza-Horizon-5)  
 
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
@@ -97,6 +99,7 @@
 [Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)  
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
+[Star Wars Outlaws](Star-Wars-Outlaws)  
 [Still Wakes the Deep](Still-Wakes-the-Deep)
 
 ## T
