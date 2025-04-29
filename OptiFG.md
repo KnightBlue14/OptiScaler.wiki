@@ -8,6 +8,10 @@
 > [!WARNING]
 > _Since OptiFG is not a "native" solution and is _hacking-in/forcing_ FSR FG, you can expect issues such as games hanging when exiting, game crashing on boot, game crashing after toggling FG Active, crashing after a while of using OptiFG, not all things getting interpolated properly... OptiFG has gone through many modifications, but due to its **experimental nature**, it will always be possibly crash-prone. But when it works, it works._
 
+> [!NOTE]
+> _Due to compatibility issues, Optiscaler automatically disables overlays when OptiFG is enabled (Steam, Ubisoft, EA App, Overwolf). It seems **Steam Input** may get blocked too which can mess with controller layouts. If you're having **issues with your controller**, try setting `DisableOverlays=false` in `Optiscaler.ini`._  
+> _While **RTSS** doesn't get blocked, it's **not recommended** to have it enabled as it can increase the number of crashes._
+
 ---
 
 > [!TIP]
@@ -34,7 +38,7 @@ Limit is usually in single digits (1-9). Unreal Engine games generally work the 
 
 **5.** If HUD fix limit isn't able to find the correct images, you can try using `FG Immediate Capture` and `FG Extended` with Limit. Previous rule of FG Debug View Fields still stands.
 
-**6.** FG Scale Depth to fix DLSS RR - specific setting for DLSS (4) games when using DLSS Ray Reconstruction along with OptiFG. New DLSS dlls (310+) have introduced some issues where OptiFG can't properly detect depth and interpolation doesn't work properly. Enable this option if the top middle field (green depth) is missing outlines and is solid green.
+**6.** `FG Scale Depth to fix DLSS RR` - specific setting for DLSS (4) games when using DLSS Ray Reconstruction along with OptiFG. New DLSS dlls (310+) have introduced some issues where OptiFG can't properly detect depth and interpolation doesn't work properly. Enable this option if the top middle field (green depth) is missing outlines and is solid green.
 
 ---
 
