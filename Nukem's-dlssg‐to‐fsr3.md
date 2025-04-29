@@ -1,8 +1,16 @@
-### Adding support for Nukem's dlssg‐to‐fsr3
+> [!IMPORTANT]
+> _ONLY FOR GAMES WITH **NATIVE DLSS-FG**!_
 
-**1.** Download the mod's regular version - [**dlssg-to-fsr3 NexusMods**](https://www.nexusmods.com/site/mods/738) or [**dlssg-to-fsr3 Github**](https://github.com/Nukem9/dlssg-to-fsr3)     
-**2.** Put the `dlssg_to_fsr3_amd_is_better.dll` in the same folder as Optiscaler (by the main game exe) and set `FGType=nukems` in `Optiscaler.ini` and select **DLSS FG in-game**  
-**3.** For **AMD/Intel GPUs**, [Fakenvapi](Fakenvapi) is also **required** when using **Nukem mod** in order to successfully expose DLSS FG in-game and apply Nukems mod.  
+***
+
+## Adding support for Nukem's dlssg‐to‐fsr3
+
+**0.** For **AMD/Intel GPUs**, [Fakenvapi](Fakenvapi) is also **required** when using **Nukem mod** in order to successfully expose DLSS FG in-game and apply Nukems mod.  
+
+**1.** Download the mod's regular (no extra name) version - [**dlssg-to-fsr3 NexusMods**](https://www.nexusmods.com/site/mods/738) or [**dlssg-to-fsr3 Github**](https://github.com/Nukem9/dlssg-to-fsr3)     
+**2.** Put the `dlssg_to_fsr3_amd_is_better.dll` in the same folder as Optiscaler (by the main game exe)   
+**3.** Set `FGType=nukems` in `Optiscaler.ini`    
+**4.** Select **DLSS FG in-game** to activate  
 
 * [In-game working example](#in-game-working-example)  
 
