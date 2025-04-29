@@ -25,7 +25,9 @@
 |AMD users may need to set `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to not crash on boot.
 
 |**Notes**
-|Overlay menu may not invoke properly, but Optiscaler itself works - can edit settings in `Optiscaler.ini` in that case
+a|
+* Opening Optiscaler Overlay while FG is active results in crashing - disable FG first before invoking Opti overlay
+* Overlay menu sometimes may not invoke properly, but Optiscaler itself works - can edit settings in `Optiscaler.ini` in that case
 
 |**Reported By**
 |TheRazerMD
