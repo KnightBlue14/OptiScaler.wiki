@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **185**  
+> **Working** :muscle: - **186**  
 > **Not working** :skull: - **32**  
 > 
-> _Last updated - 29 April 2025_
+> _Last updated - 30 April 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
@@ -51,6 +51,7 @@
 | Alone in the Dark |  ✔️   | DLSS  | Launch executable with [-dx12 launch](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b) option, Opti does not enable FSR4 until DLSS mode is changed and applied in game setting | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
 | Amid Evil |  ✔️  | DLSS |   |  
 | Ark Survival Ascended |  ✔️  | DLSS | FG doesn't work  | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
+| Arons Adventure | ✔️ | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
 | Assetto Corsa EVO | ✔️  | DLSS |   |  [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | Atomic Heart |  ✔️  | DLSS |   |  
 | [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem's](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
