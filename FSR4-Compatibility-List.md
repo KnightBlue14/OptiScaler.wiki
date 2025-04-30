@@ -6,17 +6,19 @@
 > * Please check the [general compatibility list](https://github.com/cdozdil/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
 > * If the game doesn't expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)
 
+### FSR4 DLL Autolocating
 > [!NOTE]
-> **With latest nightly, OptiScaler will try to locate `amdxcffx64.dll`. If it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from here [FSR 4.0.1 - 1.0.0.40394](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip) and copy it next to OptiScaler**  
+> OptiScaler will try to automatically locate `amdxcffx64.dll` from Windows folder. If it fails, you'll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from here [**FSR 4.0.1 - 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip) and copy it next to OptiScaler  
 
 >
 ### DirectX 12 Agility SDK
 > [!NOTE]  
-> **With latest nightly, [PotatoOfDoom](https://github.com/PotatoOfDoom) added experimental support for updating the DirectX 12 Agility SDK which should help games crashing on Windows 10. To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`**
+> [**PotatoOfDoom**](https://github.com/PotatoOfDoom) added experimental support for **updating the DirectX 12 Agility SDK** which should help games crashing on **Windows 10**.  
+> To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in `OptiScaler.ini`
 
 ### RDNA4 Detection
 > [!NOTE]  
-> With latest nightly, FSR4 will be enabled when a RDNA4 card detected.  
+> FSR4 will be automatically enabled when Optiscaler detects an RDNA4 card.  
 > If detection fails, FSR4 can be manually enabled by setting `Fsr4Update=true` in `OptiScaler.ini` file.
 
 ### Image Quality
