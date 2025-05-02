@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ***Please use the [Latest builds](https://github.com/cdozdil/OptiScaler/releases/latest) for providing feedback.***  
+> _Since 0.7.7-Pre8, forced debugging is disabled. If you want to send a log file, set `LogLevel=0` and `LogToFile=true` and zip the log if it's too big._
+
 ### Automated
 
 **1.** Extract **all** of the Optiscaler files **by the main game exe**  
