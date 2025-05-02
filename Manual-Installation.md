@@ -2,7 +2,7 @@
 > ***Please use the [Latest builds](https://github.com/cdozdil/OptiScaler/releases/latest) for providing feedback.***  
 > _Since 0.7.7-Pre8, forced debugging is disabled. If you want to send a log file, set `LogLevel=0` and `LogToFile=true` and zip the log if it's too big._
 
-### For Nvidia
+## For Nvidia
 
 **`Step-by-step installation:`**  
 
@@ -18,7 +18,7 @@
 > [!NOTE]
 > _For FSR2/3-only games that don't have DLSS (e.g. The Callisto Protocol or The Outer Worlds: Spacer's Choice Edition), you have to provide the `nvngx_dlss.dll` in order to use DLSS in Optiscaler - download link e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64)_
 
-### For AMD/Intel
+## For AMD/Intel
 
 **`Step-by-step installation:`**  
 
