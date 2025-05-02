@@ -1,7 +1,13 @@
 ### Automated
 
-**1.** Extract **all** of the Optiscaler files **by the main game exe** _(for Unreal Engine games, that's usually the _win_shipping.exe_ in one of the subfolders, generally `<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`, **ignore** the `Engine` folder)_  
+**1.** Extract **all** of the Optiscaler files **by the main game exe**  
+> [!IMPORTANT]
+> _(for _**Unreal Engine**_ games, look for the _**win_shipping.exe**_ in one of the subfolders, generally **`<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`**, **ignore** the `Engine` folder)_  
+> 
+> **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`
+
 **2.** Try the `OptiScaler Setup.bat` script for automating the renaming process.  
+
 **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.
 
 ---
