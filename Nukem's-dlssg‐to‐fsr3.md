@@ -12,12 +12,15 @@
 **3.** Set `FGType=nukems` in `Optiscaler.ini`    
 **4.** Select **DLSS FG in-game** to activate  
 
+
 * [In-game working example](#in-game-working-example)  
 
 ---
 > [!NOTE]
-> ### _Example of correct installation (with additional Fakenvapi and Nukem mod)_
-> ![Installation](https://github.com/user-attachments/assets/977a2a68-d117-42ea-a928-78ec43eedd28)
+> ### _Example of correct installation (with additional Fakenvapi for AMD/Intel)_
+> ![Installation](https://github.com/user-attachments/assets/2ea9b2da-04fe-4a5e-ad69-9bd666768c65)  
+> ![INI](https://github.com/user-attachments/assets/8a40bdfd-6d45-4505-99a0-4906186d4bb4)
+
 
 > [!TIP]
 > ### In-game working example 
