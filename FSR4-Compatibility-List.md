@@ -63,7 +63,7 @@
 | Baldur's Gate 3 |  ✔️  | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) |
 | [Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden) |  ✔️  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Batora : Lost Haven |  ✔️  |  DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/e694e6a2-49ab-490b-aadc-e334010d0aab) |
-| Black Myth: Wukong |  ✔️  |   |   |
+| Black Myth: Wukong |  ✔️  | FSR3  | XeSS inputs don't work. DLSS inputs have occasional visual artifacts.  | [1](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9)
 | BlackTail |  ✔️  | DLSS | Run Dx12 version, Use [Fakenvapi](Fakenvapi), also requires a copy of `nvngx_dlss.dll` in `\BLACKTAIL\BLACKTAIL\Binaries\Win64` | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
 | Bleak Faith: Forsaken |  ✔️  | DLSS  | Launch game with `-dx12` parameter  | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
 | Bright Memory: Infinite |  ✔️  | DLSS, FSR | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53) [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
