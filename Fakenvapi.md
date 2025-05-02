@@ -7,17 +7,17 @@
 
 ***
 
+* To enable Fakenvapi's conversion of Reflex-to-AL2/LFX, **Reflex** must be **enabled** in game settings. Since DLSS-FG incorporates Reflex, enabling DLSS-FG automatically enables Reflex. In the case you don't need FG, and the game doesn't expose Reflex on its own, it's possible to force Reflex with `force_reflex=2` in `fakenvapi.ini`.
+
 _**Anti-Lag 2** only supports RDNA cards and is Windows only atm (shortcut for cycling the overlay - `Alt+Shift+L`). For information on how to verify if Anti-Lag 2 is working, please check [Anti-Lag 2 SDK](https://github.com/GPUOpen-LibrariesAndSDKs/AntiLag2-SDK?tab=readme-ov-file#testing)._   
 _**Latency Flex** is cross-vendor and cross-platform, can be used as an alternative if AL2 isn't working (if you suffer from low fps stutters, **LFX** might be at fault - set `force_reflex=1` in `fakenvapi.ini` to disable)_ 
-
-* To enable Fakenvapi's conversion of Reflex-to-AL2/LFX, **Reflex** must be **enabled** in game settings. Since DLSS-FG incorporates Reflex, enabling DLSS-FG automatically enables Reflex. In the case you don't need FG, if the game doesn't expose Reflex on its own, it's possible to force Reflex with `force_reflex=2` in `fakenvapi.ini`.
 
 * [In-game example of AL2 overlay](#in-game-working-example-of-al2)
 
 ---
 > [!NOTE]
-> ### _Example of correct installation (with additional Fakenvapi and Nukem mod)_
-> ![Installation](https://github.com/user-attachments/assets/977a2a68-d117-42ea-a928-78ec43eedd28)
+> ### _Example of correct installation (with additional Nukem mod)_
+> ![Installation](https://github.com/user-attachments/assets/2ea9b2da-04fe-4a5e-ad69-9bd666768c65)
 
 > [!TIP]
 > ### In-game working example of AL2
