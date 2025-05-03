@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **187**  
+> **Working** :muscle: - **188**  
 > **Not working** :skull: - **32**  
 > 
-> _Last updated - 1st May 2025_
+> _Last updated - 3rd May 2025_
 
 | Game | FSR4 | Inputs | Notes | Images | 
 | ---- | :----: | :------: | ----- | :-----: |
@@ -231,6 +231,7 @@
 | System Shock (2023) |  ✔️  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
 | Tchia | ✔️ | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
 | TEKKEN 8 | ✔️ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) |
+| Tempest Rising | ✔️ | FSR3, DLSS | May need to enable FSR Non-Linear sRGB Input if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
 | The Ascent | ✔️ | DLSS | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Chant | ✔️ | DLSS | Use DLSS input, FSR2 has some shimmer | [1](https://github.com/user-attachments/assets/b3b9a19b-47c6-4fe5-b8ee-4b6dc7e6bd99)|
 | The Elder Scrolls IV: Oblivion Remastered|  ✔️  | FSR | FSR Input works like a charm | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) |
