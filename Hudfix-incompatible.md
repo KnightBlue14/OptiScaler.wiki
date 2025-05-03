@@ -3,7 +3,6 @@
 * Alan Wake 2
 * Assassin's Creed: Mirage
 * Avatar Frontiers of Pandora 
-* Clair Obscur: Expedition 33
 * Cyberpunk 2077
 * Dragon Age: The Veilguard
 * Dying Light 2
@@ -23,7 +22,7 @@
 * Watch Dogs: Legion
 
 ***
-_**In some of those games you can use Nukem's dlssg-to-fsr3 mod.**_
+_**In some of those games with DLSS FG, you can use Nukem's dlssg-to-fsr3 mod.**_
 
 Place `dlssg_to_fsr3_amd_is_better.dll` next to OptiScaler and set `FGType=nukems` in `OptiScaler.ini`.  
 AMD/Intel also need to download [fakenvapi](https://github.com/FakeMichau/fakenvapi/releases) and place it next to OptiScaler
