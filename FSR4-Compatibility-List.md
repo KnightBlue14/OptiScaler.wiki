@@ -37,7 +37,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **189**  
+> **Working** :muscle: - **190**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 4 May 2025_
@@ -150,6 +150,7 @@
 | Jusant |  ✔️  | DLSS  |   |
 | Jurassic Park Evolution 2 | ❌ | DLSS | Use [Fakenvapi](Fakenvapi), crashes when FSR4 is selected |
 | Kena: Bridge of Spirits |  ✔️  | DLSS |   |
+| Kiborg | ✔️ | DLSS | enable Non-linear sRGB to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
 | Kingdom Come: Deliverance II |  ✔️  | DLSS, FSR3 | On Windows 10 needs [FsrAgilitySDKUpgrade](#DirectX-12-Agility-SDK)  |
 | Last Train Home | ✔️ | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d4cf79b0-6c58-435e-9ad2-2642c0838b66)|
 | Layers of Fear (2023) | ✔️ | DLSS, FSR2 | Xess has graphical corruption |[1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb)|
@@ -179,8 +180,8 @@
 | [NINJA GAIDEN 2 Black](https://github.com/cdozdil/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  | DLSS, XeSS  | Played Gamepass version with XeSS: place OptiScaler next to `NINJAGAIDEN2BLACK.exe`, not the `wingdk.exe`. Observed flickering in cutscenes, checking [Non-Linear sRGB Input](#Image-Quality) fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
 | Nobody wants to die | ✔️ | DLSS, FSR3, XeSS |    | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man's Sky](https://github.com/cdozdil/OptiScaler/wiki/No-Man's-Sky) |  ❌  |   | Vulkan |
-|Outcast: A New Beginning |  ✔️ | DLSS | Run game with `-dx12` launch option,  Copy files into `.\Outcast - A New Beginning\O2\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | Observer - System Redux | ✔️ | DLSS  | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
+|Outcast: A New Beginning |  ✔️ | DLSS | Run game with `-dx12` launch option,  Copy files into `.\Outcast - A New Beginning\O2\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | Outpost - Infinity Siege |  ✔️  | FSR3 | DLSS and XeSS cause artifacting | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
 | [Palworld](https://github.com/cdozdil/OptiScaler/wiki/Palworld) | ✔️ | DLSS | Need to force Dx12 to not get jitter artifacts | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) |
 | Party Animals |  ❌  |   |   |
