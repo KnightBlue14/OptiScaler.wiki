@@ -223,7 +223,7 @@
 | South of Midnight |  ✔️ |  DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
 | Split Fiction |  ✔️  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | SPRAWL | ✔️ | DLSS |  Run from shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
-| Starfield |  ❌  | Works On Linux Using DLSS Inputs  |   |
+| Starfield |  ❌  |   | Works On Linux Using DLSS Inputs |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  | FSR, DLSS  | Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | [Star Wars: Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ❌  |   | Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [1](https://github.com/user-attachments/assets/9c444fe4-a9bd-4933-ba2e-4272617b465d) |
