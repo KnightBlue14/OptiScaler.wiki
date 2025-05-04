@@ -37,7 +37,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **190**  
+> **Working** :muscle: - **191**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 4 May 2025_
@@ -104,6 +104,7 @@
 | Empire of the Ants|  ✔️  |  DLSS |  Copy files into `.\Empire of the Ants\Empire\Binaries\Win64\`  |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
 | Enshrouded  |  ❌  | DLSS  | Vulkan, shimmering grass and fog  |
 | Enotria - The Last Song | ✔️ | DLSS, FSR3, XeSS | Run game with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
+| Escape from Naraka | ✔️ | DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
 | Eternal Strands |  ✔️  |  DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
 | Evil West |  ✔️  |  DLSS  | Run game with `-dx12` launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
