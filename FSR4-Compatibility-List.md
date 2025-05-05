@@ -63,7 +63,7 @@ TEMPLATE FOR NEW ENTRIES
 | ASKA |  ❌  |  | FSR  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
 | Assassin's Creed Mirage |  ✔️  |  | DLSS, XESS |   | 
 | [Assassin’s Creed Shadows](https://github.com/cdozdil/OptiScaler/wiki/Assassin%E2%80%99s-Creed-Shadows) |  ✔️  |  | DLSS |  Need to disable Ubisoft Overlay. Click on your profile in the Ubisoft App, than settings, interface and uncheck `Enable overlay in the compatible games`. Using DLSS inputs and [Nukem's](Nukem's-dlssg‐to‐fsr3) FG works without issue. Don't use HDR. It causes extreme ghosting.  |  [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
-| Avatar: Frontiers of Pandora | ❌ | |  XeSS, FSR3 | Was not able to test DLSS |
+| [Avatar: Frontiers of Pandora](https://github.com/cdozdil/OptiScaler/wiki/Avatar-Frontiers-of-Pandora) | ❌ | |  XeSS, FSR3 | Was not able to test DLSS |
 | [Avowed](https://github.com/cdozdil/OptiScaler/wiki/Avowed) |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
 | Baldur's Gate 3 |  ✔️  | |  DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) |
 | [Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden) |  ✔️  |  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
@@ -116,7 +116,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 2024 | ❌ | |   | Built-in EAC, Opti doesn't work on paid, up to date versions  |  |
 | F1 Manager 2024 | ✔️ | |  DLSS |   |  |
 | Farming Simulator 22  | ❌ | ✅ |  DLSS, FSR3, XeSS | FSR4 crashes, does work on Linux with WIP FSR4 support using DLSS input | [1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
-| Final Fantasy XIV | ✔️ | |  DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
+| [Final Fantasy XIV](https://github.com/cdozdil/OptiScaler/wiki/Final-Fantasy-XIV-Dawntrail) | ✔️ | |  DLSS | **Dx11 game**, requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy VII Rebirth](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | |  DLSS  |  | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XVI](https://github.com/cdozdil/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | |  DLSS  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | F.I.S.T Forged in Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
