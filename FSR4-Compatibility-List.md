@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working ** :muscle: - **192**  
+> **Working** :muscle: - **191**  
 > **Not working** :skull: - **32**  
 > 
-> _Last updated - 5 May 2025_
+> _Last updated - 4 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -102,7 +102,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  |
 | Dragon Age: The Veilguard |  ❌  | |  DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics |
 | Dragon's Dogma II |  ✔️  | |    | Set `FGType=nofg`  |
-| [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
+| [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) [2](https://github.com/user-attachments/assets/287fd250-13d0-4396-8991-5bb8da4aae38) |
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Echoes of Yi - Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Elden Ring |  ✔️  | |   FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
@@ -179,7 +179,6 @@ TEMPLATE FOR NEW ENTRIES
 | [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | [Minecraft RTX](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX) | ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97) [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
 | Monster Hunter Rise |  ✔️  |  | DLSS | Requires [Fakenvapi](Fakenvapi). Also delete `config.ini` if dlss in disabled when game is launched.| [1](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
-| Moroi | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/73ec4125-41be-4b7d-9bb1-246c9c499b9d)|
 | Mortal Shell |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) |   
 | Mount & Blade II Bannerlord |  ✔️  | ❌ |  DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | MYST | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522)|
@@ -229,7 +228,7 @@ TEMPLATE FOR NEW ENTRIES
 | South of Midnight |  ✔️ | |   DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
-| Starfield |  ❌  | ✅ | DLSS  | Works On Linux Using DLSS Inputs |
+| Starfield |  ❌  | ✅ | DLSS  | Works On Linux Using DLSS Inputs | [1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  |  | DLSS  | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |  | FSR, DLSS  | Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | [Star Wars: Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ❌  | ✅ |   | Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [1](https://github.com/user-attachments/assets/9c444fe4-a9bd-4933-ba2e-4272617b465d) |
@@ -273,13 +272,4 @@ TEMPLATE FOR NEW ENTRIES
 | World War Z |  ❌  |  | FSR2 | Crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ |  | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when `OptiScaler.dll` is renamed as `winmm.dll`, and launch game from `Client-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
-
-
-
-
-
-
-
-
-
 
