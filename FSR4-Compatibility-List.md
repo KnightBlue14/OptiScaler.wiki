@@ -58,6 +58,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ark Survival Ascended |  ✔️  |  | DLSS | FG doesn't work  | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
 | Assetto Corsa EVO | ✔️  |  | DLSS |   |  [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
+| A Quiet Place: The Road Ahead |  | ✅ |  DLSS |  Use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Atomic Heart |  ✔️  | |  DLSS |   |  
 | [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem's](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | ASKA |  ❌  | 🚫 | FSR  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
@@ -100,9 +101,9 @@ TEMPLATE FOR NEW ENTRIES
 | Diablo IV | ✔️ | |  DLSS | Use Dx12 |
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
 | [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  |
-| Dragon Age: The Veilguard |  ❌  | |  DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics |
+| Dragon Age: The Veilguard | ❌ | ✅ |  DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/8eef6964-003c-4e14-92a9-036a11e9d138) |
 | Dragon's Dogma II |  ✔️  | |    | Set `FGType=nofg`  |
-| [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) [2](https://github.com/user-attachments/assets/287fd250-13d0-4396-8991-5bb8da4aae38) |
+| [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Echoes of Yi - Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Elden Ring |  ✔️  | |   FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
@@ -245,6 +246,7 @@ TEMPLATE FOR NEW ENTRIES
 | Tempest Rising | ✔️ |  | FSR3, DLSS | May need to enable FSR Non-Linear sRGB Input if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
 | The Ascent | ✔️ |  | DLSS | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Chant | ✔️ |  | DLSS | Use DLSS input, FSR2 has some shimmer | [1](https://github.com/user-attachments/assets/b3b9a19b-47c6-4fe5-b8ee-4b6dc7e6bd99)|
+| The Casting of Frank Stone |  | ✅ | DLSS | Use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/da26d737-d500-4334-a822-c25df39996b6) |
 | The Elder Scrolls IV: Oblivion Remastered|  ✔️  |  | FSR | FSR Input works like a charm | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) |
 | The First Berserker: Khazan |  ✔️  |  | DLSS |Requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ |  | FSR2, DLSS | For DLSS Inputs Please Refer To [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
