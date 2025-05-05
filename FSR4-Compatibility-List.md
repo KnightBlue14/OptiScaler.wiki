@@ -37,7 +37,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **192**  
+> **Working** :muscle: - **193**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 5 May 2025_
@@ -134,6 +134,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Grand Theft Auto V Enhanced](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto-V-Enhanced) |  ✔️  | |  FSR, DLSS  | To stop crashes, either set `Dxgi=false` or add [Fakenvapi](Fakenvapi) (also enables DLSS inputs)  | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb) [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
 | [GTA San Andreas - Definitive Edition](https://github.com/cdozdil/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | Grid Legends | ✔️ |  | XeSS |  Game forces TAA when XeSS is turned on -> even with FSR4 looks very blurry | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) |  
+| Gripper | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069)|
 | [Guardians of the Galaxy](https://github.com/cdozdil/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | |  DLSS | Set `Dxgi=false` under `[Spoofing]` | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Haste | ❌ | 🚫 |  DLSS, FSR2 | **Dx11 game**, upscalers dont render properly in forced dx12 mode |
