@@ -42,8 +42,13 @@
 > 
 > _Last updated - 4 May 2025_
 
+<!--
+TEMPLATE FOR NEW ENTRIES
+| GAME NAME           | ✔️/❌ | ✔️/❌ | DLSS/FSR2/XeSS | Notes go here                | [#](url) |
+-->
+
 | Game | Win | Linux | Inputs | Notes | Images | 
-| ---- | :----: | :----: | :------: | ----- | :-----: |
+| ---- | :-: | :---: | :----: | ----- | :----: |
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
 | Achilles - Legends Untold | ✔️ | | DLSS | |[1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Akimbot | ✔️ |  | DLSS | Both TAA and DLSS must be enabled in game settings | [1](https://github.com/user-attachments/assets/66920e67-7064-49f1-9254-0c7d2c67e1d1)|
