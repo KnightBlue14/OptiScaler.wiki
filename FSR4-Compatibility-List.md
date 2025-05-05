@@ -37,7 +37,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **193**  
+> **Working** :muscle: - **195**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 5 May 2025_
@@ -140,6 +140,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Haste | ❌ | 🚫 |  DLSS, FSR2 | **Dx11 game**, upscalers dont render properly in forced dx12 mode |
 | [Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | |  DLSS  |   |
+| Hellpie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
 | Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   |
 | High On Life | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) |
 | [Hitman: World of Assassination](https://github.com/cdozdil/OptiScaler/wiki/HITMAN-3-World-of-Assassination) |  ✔️  | |  DLSS, XeSS  | Spoofing disables RT options, better use XeSS inputs on Intel/AMD | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) [2](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa)  |
@@ -201,6 +202,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Red Dead Redemption](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  |  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
 | [Red Dead Redemption 2](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  |  | DLSS |  Use Dx12 & [Fakenvapi](Fakenvapi).Recommended turning off NV Reflex as it causes stutters | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
 | Redfall |  | ✅ | DLSS | Use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/3e8ae45f-b817-4189-b5a6-c558b4f86de8) |
+| Redout 2 | ✔️ | | XeSS | Game has XeSS only. Black block artifacts on right side of screen in cutscenes and some levels | [1](https://github.com/user-attachments/assets/3c16a864-577c-4cfa-b485-8d7e8edfcb6c)|
 | Redout - Space Assault | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c390fe6-f8e3-416c-9e45-12b654c70ca8) |
 | REFramework Games |  ✔️  |  | DLSS  |  See [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-7) on how to set up |
 | Remnant II |  ✔️  |  | DLSS, FSR3, XeSS  |   | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
