@@ -11,6 +11,7 @@
 > **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`
 
 **2.** Try the `OptiScaler Setup.bat` script for automating the renaming process.  
+**2a.** For **AMD/Intel**, about using **DLSS Inputs** - it is necessary to select **Yes** if you intend to use Nukem mod, if you want Reflex->AL2 conversion (both require _**Fakenvapi**_), and especially if the game has only DLSS - _(this step is equivalent to Step 3 from Manual install for AMD/Intel)_
 
 **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.
 
