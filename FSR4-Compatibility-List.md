@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **195**  
+> **Working** :muscle: - **197**  
 > **Not working** :skull: - **32**  
 > 
-> _Last updated - 5 May 2025_
+> _Last updated - 6 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -76,12 +76,13 @@ TEMPLATE FOR NEW ENTRIES
 | Broken Pieces | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34)|
 | Brothers: A Tale of Two Sons | ✔️ | |  DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/cc6978e6-57e9-4c6e-b792-363b7dc6ee4f)|
 | Bus Simulator 21 |  ✔️  |  | DLSS | Run Dx12 version, copy Optiscaler files, [Fakenvapi](Fakenvapi) and `nvngx_dlss.dll` into `\Bus Simulator 21\BusSimulator21\Binaries\Win64` | [1](https://github.com/user-attachments/assets/95f1e56d-6fe8-446d-ae1f-f030517c826c) |
-| [Clair Obscur: Expedition 33](https://github.com/cdozdil/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  |  | DLSS | XESS has rendering issues, on DLSS inputs balanced/ultra quality may have flickering other presets don't seem to, using Non-Linear sRGB will fix it but can cause ghosting in dark areas. If you are using OptiFG and experiencing crashes, you may need to disable Reflex (can be done with [Fakenvapi](Fakenvapi)). Running fullscreen instead of bordeless windowed may help with crashing as well. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) |
+| [Clair Obscur: Expedition 33](https://github.com/cdozdil/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  |  | DLSS , XESS | DLSS inputs balanced/ultra quality may have flickering other presets don't seem to, using Non-Linear sRGB will fix it but can cause ghosting in dark areas. If you are using OptiFG and experiencing crashes, you may need to disable Reflex (can be done with [Fakenvapi](Fakenvapi)). Running fullscreen instead of borderless windowed may help with crashing as well. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) |
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  |  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | Capes | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9)|
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chorus | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
 | Cities Skylines II |  ✔️  |  | DLSS  |  Crashes with default DX11. Launch with `-force-d3d12` parameter, requires checking if everything is properly rendering due to Unity engine  |  
+| Commandos - Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661)|
 | [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | ✅ | DLSS | Crashing on Windows, does work on Linux with WIP FSR4 support |
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) [2](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
@@ -231,6 +232,7 @@ TEMPLATE FOR NEW ENTRIES
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
 | Sons of the Forest |  ❌  |   | DLSS, FSR3 | Game crashed when using FSR3.X w/Dx12 | 
 | Soulmask | ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi), need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
+| Soulslinger - Envoy of Death | ✔️ | | DLSS | enable FSR Non-Linear sRGB Input to fix screen flicker issues| [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6)|
 | Soulstice | ✔️ | |  DLSS | Run from shortcut with dx12 launch parameter, reduce antialiasing to get better quality, Graphics turn white with XeSS. | [1](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea)|
 | South of Midnight |  ✔️ | |   DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
