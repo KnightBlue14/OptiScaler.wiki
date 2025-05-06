@@ -1,31 +1,33 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre86
+|Optiscaler 0.7.0-pre86, 0.7.7-pre9
 
 |**Filename**
-|-
+|`dxgi.dll`
 
 |**OS**
 |Windows 11 24H2
 
 |**GPU**
-|AMD Radeon 6950XT
+|AMD Radeon 6950XT, Intel Arc B580
 
 |**Inputs**
-|DLSS, FSR2
+|DLSS, FSR3, XeSS
 
 |**Settings**
-|`UseFGSwapChain=false`, `DisableOverlays=false`, `Dxgi=false`
+|-
 
 |**FG-Settings**
 |-
 
 |**Known Issues**
-|Native coupled FSR 3.0 FG doesn't play well with Optiscaler inputs (not smooth, drunken feeling)
+a|
+* Native coupled FSR 3.0 FG doesn't play well when replacing FSR upscaler with Optiscaler (not smooth, drunken feeling)
+* Spoofing on Intel Arc GPUs seems to cause rainbow artifacts - use `Dxgi=false` in Optiscaler.ini and stick to FSR3 or XeSS inputs
 
 |**Notes**
-|FSR2 hooking works
+|FSR3 hooking works
 
 |**Reported By**
 |TheRazerMD
