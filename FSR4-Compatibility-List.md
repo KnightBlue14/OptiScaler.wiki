@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **197**  
+> **Working** :muscle: - **198**  
 > **Not working** :skull: - **32**  
 > 
-> _Last updated - 6 May 2025_
+> _Last updated - 7 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -126,6 +126,7 @@ TEMPLATE FOR NEW ENTRIES
 | Fort Solis |  ✔️  | |  FSR3, DLSS | Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54) |  
 | Frostpunk II |  ✔️  | |  DLSS, XeSS  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs crashes  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
+| Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | Use FSR input for best result. Enable FSR Non-Linear sRGB Input if screen flickers with DLSS Balanced | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
 | Ghost of Tsushima |  ✔️  | |  FSR3, DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) |  
 | Ghostrunner |  ✔️  | |  DLSS  | Game must run in Dx12  | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
 | Ghostrunner II |  ✔️  | |  DLSS  | Game must run in Dx12  |  |  
