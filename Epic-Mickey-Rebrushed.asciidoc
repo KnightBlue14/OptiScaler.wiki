@@ -13,7 +13,7 @@
 |AMD Radeon 780M (ROG Ally)
 
 |**Settings**
-|For Optiscaler.ini - `FGType=nofg` or `FGType=optifg` for OptiFG (For OptiFG to work and not crash the game, you need v0.7.7-pre11. It's on the Discord Server)
+|For Optiscaler.ini - `FGType=nofg` or `FGType=optifg` for OptiFG (For OptiFG to work and not crash the game, you need v0.7.7-pre11. It's on the Discord Server). Don't forget to Force Enable fakenvapi (for NVIDIA GPUs, I don't know how to force enable NVIDIA Reflex. I only have AMD, I only tried Anti-Lag 2)
 
 |**FG-Settings**
 |For OptiFG, enable HUD Fix (Limit 1 worked fine for me), and use FG Immediate Capture for HUDFix to work. You can also use FG Async for a small boost in FPS
