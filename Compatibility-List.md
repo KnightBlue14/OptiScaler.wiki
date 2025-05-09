@@ -35,6 +35,9 @@
 [DOOM Eternal](DOOM-Eternal)  
 [Dying Light 2](Dying-Light-2)
 
+## E
+[Epic Mickey: Rebrushed](Epic-Mickey:-Rebrushed)
+
 ## F
 [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH)  
 [Final Fantasy XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail)  
