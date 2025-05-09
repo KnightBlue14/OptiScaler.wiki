@@ -4,16 +4,17 @@
 
 ## Automated
 
-**1.** Extract **all** of the Optiscaler files **by the main game exe**  
+**1.** Extract **all** of the Optiscaler files **by the main game exe**.  
 > [!IMPORTANT]
 > _(for _**Unreal Engine**_ games, look for the _**win_shipping.exe**_ in one of the subfolders, generally **`<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`**, **ignore** the `Engine` folder)_  
 > 
 > **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`
 
-**2.** Try the `OptiScaler Setup.bat` script for automating the renaming process.  
+**2.** Try the `OptiScaler Setup.bat` script for automating the renaming process. BAT install should work for the vast majority of cases.  
 **2a.** For **AMD/Intel**, about using **DLSS Inputs** - it is necessary to select **Yes** if you intend to use Nukem mod, if you want Reflex->AL2 conversion (both require _**Fakenvapi**_), and especially if the game has only DLSS - _(this step is equivalent to Step 3 from Manual install for AMD/Intel)_
 
-**3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.
+**3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.  
+_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._
 
 ---
 > [!TIP]
