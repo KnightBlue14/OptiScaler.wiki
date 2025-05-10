@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **198**  
+> **Working** :muscle: - **199**  
 > **Not working** :skull: - **32**  
 > 
-> _Last updated - 7 May 2025_
+> _Last updated - 10 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -109,6 +109,7 @@ TEMPLATE FOR NEW ENTRIES
 | Echoes of Yi - Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Elden Ring |  ✔️  | |   FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Empire of the Ants|  ✔️  | |   DLSS |  Copy files into `.\Empire of the Ants\Empire\Binaries\Win64\`  |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
+| Empyreal | ✔️ | | FSR3, XESS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog  |
 | Enotria - The Last Song | ✔️ | |  DLSS, FSR3, XeSS | Run game with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
