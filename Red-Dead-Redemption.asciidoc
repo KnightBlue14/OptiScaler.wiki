@@ -16,7 +16,7 @@
 |DLSS, FSR3
 
 |**Settings**
-|Recommend `UseFGSwapChain=false` since Nukem mod works
+|-
 
 |**FG-Settings**
 |-
@@ -25,7 +25,7 @@
 |Nukem's `dlssg-to-fsr3` FSR FG mod works, but requires having enabled `Fix broken visuals` in Opti overlay (or `MakeDepthCopy=true` in `nvngx.ini`)
 
 |**Notes**
-|To expose DLSS FG, requires having Vsync OFF and Reflex ON - for non-Nvidia users, recommended to use Michau's Fakenvapi (AL2 injection works, so should LFX), `0.7.7-pre6` fixed FSR3 inputs hooking - requires `Fsr3Pattern=true` in nvngx.ini
+|To expose DLSS FG, requires having Vsync OFF and Reflex ON - for non-Nvidia users, requires Fakenvapi with Nukem (AL2 injection works, so should LFX), `0.7.7-pre6` fixed FSR3 inputs hooking - requires `Fsr3Pattern=true` in nvngx.ini
 
 |**Reported By**
 |TheRazerMD
