@@ -276,7 +276,7 @@ TEMPLATE FOR NEW ENTRIES
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in `Optiscaler.ini` |   |
 | Wanted - Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
-| Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | Crashes when switching to FSR4  |  |
+| Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | Officially supported game now; Optiscaler - crashes when switching to FSR4  |  |
 | Watch Dogs : Legion |  ❌  | ✅ |  DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in Dx12 |   |
 | Welcome to ParadiZE| ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
