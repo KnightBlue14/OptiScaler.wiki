@@ -37,8 +37,8 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **201**  
-> **Not working** :skull: - **32**  
+> **Working** :muscle: - **202**  
+> **Not working** :skull: - **31**  
 > 
 > _Last updated - 10 May 2025_
 
@@ -151,7 +151,7 @@ TEMPLATE FOR NEW ENTRIES
 | Homeworld 3 | ✔️ | |  DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/98964edd-6134-487d-bf4b-bc7ad5ec211d) |
 | Horizon Zero Dawn Remastered |  ✔️  | |    |   |
 | [Horizon Zero Dawn Complete Edition](https://github.com/cdozdil/OptiScaler/wiki/Horizon-Zero-Dawn) |  ✔️  | |  DLSS  | Not the Remastered version  |
-| Horizon Forbidden West | ❌ | ✅ |  DLSS, FSR3, XeSS | Officially supported game, Optiscaler testing - DLSS and XeSS crash game when switching to FSR4 (bc 3.1 doesnt even work), FSR3 input isn't detected. Works on Linux with WIP FSR4 support and FSR3 inputs | [🐧1](https://github.com/user-attachments/assets/fac9a6de-e910-4b15-8098-f430ba5edb8e) |
+| Horizon Forbidden West | ✔️ | ✅ |  DLSS, FSR3, XeSS | Officially supported game, but Opti FSR4 works now. Works on Linux with WIP FSR4 support and FSR3 inputs | [🐧1](https://github.com/user-attachments/assets/fac9a6de-e910-4b15-8098-f430ba5edb8e) |
 | HOT WHEELS UNLEASHED | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
 | Hydroneer | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/c52c30a1-c641-4cc0-88be-b7e793d7c1a3) |
 | Immortals of Aveum |  ✔️  | |  DLSS, FSR3 | Use [Fakenvapi](Fakenvapi), [Nukem's](Nukem's-dlssg‐to‐fsr3) FG doesn't work. Causes crashes on chapter 12 in a certain unskippable cutscene regardless of settings. Remove Opti to progress. FSR input using anything but native looks bad. |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
