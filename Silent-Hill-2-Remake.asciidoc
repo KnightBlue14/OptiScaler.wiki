@@ -16,7 +16,7 @@
 |DLSS, FSR3.1
 
 |**Settings**
-|`UseFGSwapChain=false`, `DisableOverlays=false`, `Dxgi=false`
+|`Dxgi=false` (if you only want FSR inputs and no spoofing)
 
 |**FG-Settings**
 |-
