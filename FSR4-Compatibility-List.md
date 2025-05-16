@@ -37,10 +37,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **203**  
+> **Working** :muscle: - **204**  
 > **Not working** :skull: - **31**  
 > 
-> _Last updated - 14 May 2025_
+> _Last updated - 16 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -57,6 +57,7 @@ TEMPLATE FOR NEW ENTRIES
 | Amid Evil |  ✔️  |  | DLSS |   |  
 | Ark Survival Ascended |  ✔️  |  | DLSS | FG doesn't work  | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
+| Assetto Corsa Competizione |   | ✅ | DLSS | use `-dx12` to force DX12 mode  |  [🐧1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
 | Assetto Corsa EVO | ✔️  |  | DLSS |   |  [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | A Quiet Place: The Road Ahead |  | ✅ |  DLSS |  Use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Atomic Heart |  ✔️  | |  DLSS |   |  
@@ -82,6 +83,7 @@ TEMPLATE FOR NEW ENTRIES
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chorus | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
 | Cities Skylines II |  ✔️  |  | DLSS  |  Crashes with default DX11. Launch with `-force-d3d12` parameter, requires checking if everything is properly rendering due to Unity engine  |  
+| Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos - Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661)|
 | [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | ✅ | DLSS | Crashing on Windows, does work on Linux with WIP FSR4 support | [🐧1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) [🐧2](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
