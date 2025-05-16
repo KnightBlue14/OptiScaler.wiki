@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|-
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|FSR3.1; DLSS and XeSS are not viable for AMD
+
+|**Settings**
+|`Dxgi=false`
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* Spoofing causes blue/dark texture corruptions on AMD/Intel - hence `Dxgi=false`
+
+|**Notes**
+|-
+
+|**Reported By**
+|-
+|=== 
