@@ -23,6 +23,7 @@
 
 ## B
 [Banishers: Ghosts of New Eden](Banishers-Ghosts-of-New-Eden)  
+[Black Myth Wukong](Black-Myth-Wukong)  
 
 ## C
 [Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
@@ -44,6 +45,7 @@
 [FINAL FANTASY XVI](FINAL-FANTASY-XVI)   
 [Forgive me Father 2](Forgive-me-Father-2)  
 [Forza Horizon 5](Forza-Horizon-5)  
+[Frostpunk 2](Frostpunk-2)  
 
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
