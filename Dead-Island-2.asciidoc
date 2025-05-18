@@ -4,8 +4,7 @@
 |OptiScaler_v0.7.7-pre7_20250313
 
 |**Filename**
-|[Screenshot](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03)
-
+|`dxgi.dll`
 
 |**OS**
 |Windows 11 24H2
