@@ -1,29 +1,31 @@
 [cols="1,1"]
 |===
 |**Version**
-|-
+|0.7.7-pre12
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|-
+|Win 11 24H2
 
 |**GPU**
-|-
+|RX 6950XT
 
 |**Inputs**
-|FSR3.1; DLSS and XeSS are not viable for AMD
+|FSR3.1, DLSS, XeSS
 
 |**Settings**
-|`Dxgi=false`
+|-
 
 |**FG-Settings**
 |-
 
 |**Known Issues**
 a|
-* Spoofing causes blue/dark texture corruptions on AMD/Intel - hence `Dxgi=false`
+* +++<s>Spoofing causes blue/dark texture corruptions on AMD/Intel - hence `Dxgi=false`</s>+++
+* Game patch 1.3 which updated the engine to UE 5.4 seems to have fixed the spoofing issue mentioned above
+* FSR inputs require https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing[this fix], otherwise crash on switch
 
 |**Notes**
 |-
