@@ -40,7 +40,7 @@
 > **Working** :muscle: - **204**  
 > **Not working** :skull: - **31**  
 > 
-> _Last updated - 16 May 2025_
+> _Last updated - 18 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -127,7 +127,7 @@ TEMPLATE FOR NEW ENTRIES
 | F.I.S.T Forged in Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fort Solis |  ✔️  | |  FSR3, DLSS | Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54) |  
-| Frostpunk II |  ✔️  | |  DLSS, XeSS  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs crashes  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
+| Frostpunk II |  ✔️  | |  DLSS, XeSS, FSR  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in Optiscaler.ini  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | Use FSR input for best result. Enable FSR Non-Linear sRGB Input if screen flickers with DLSS Balanced | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
 | Ghost of Tsushima |  ✔️  | |  FSR3, DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) |  
@@ -216,7 +216,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 3](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-3) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-3)  |  | 
 | [Resident Evil 4](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + Optiscaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | [Returnal](https://github.com/cdozdil/OptiScaler/wiki/Returnal) |  ✔️  | |  XeSS, DLSS  | [Non-Linear sRGB Input](#Image-Quality) seems to work best | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
-| Revenge of the Savage Planet | ✔️ | | DLSS, XESS | Selecting FSR crashes to desktop and subsequently causes game to keep crashing when loading. To fix this issue, edit the GameUserSettings.ini file located in `%localappdata%\RevengeOfTheSavagePlanet\ Saved\Config\Windows\` directory to set "AntiAliasingMethod=DLSS" | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) |
+| Revenge of the Savage Planet | ✔️ | | DLSS, XeSS, FSR | FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in Optiscaler.ini | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) |
 | [Rise of the Ronin](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Ronin) |  ❌  | ✅ | DLSS | Had to use Fakenvapi to show DLSS and had to enable Nukems to enable OptiScaler menu | [🐧1](https://github.com/user-attachments/assets/c17c1478-4b5d-4f91-bdea-8e0b34dc9433) |
 | [Rise of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Tomb-Raider) | ✔️ |  | DLSS | [Non-Linear sRGB Input](#Image-Quality) seems to look the best  | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) |
 | Riven | ✔️ |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) |
