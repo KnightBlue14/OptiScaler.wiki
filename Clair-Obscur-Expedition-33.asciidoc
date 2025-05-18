@@ -4,13 +4,13 @@
 |0.7.7-pre9_Daria build
 
 |**Filename**
-|`dxgi.dll`
+|`dxgi.dll` `Optiscaler.asi`
 
 |**OS**
 |Windows 11 24H2
 
 |**GPU**
-|Intel Arc 140V (MSI Claw 8)
+|`Intel Arc 140V (MSI Claw 8)` `NVIDIA Geforce GTX 1660 Ti Mobile`
 
 |**Inputs**
 |DLSS, XeSS
@@ -19,21 +19,20 @@
 |
 
 |**FG-Settings**
-|OptiFG / Hudfix 1~3 / Async on
+|OptiFG / Hudfix 1 / Async on
 
 |**Known Issues**
 a|
-* Increasing the Hudfix limit value increases smoothness, but decreases image stability. If set to 1, it doesn't look smooth enough at 60-70 fps.
 * **Balanced** and **Ultra Quality** presets seem to have the most issues - flickering and increased crashing
 * Flickering with FSR4 can be "fixed" with `FSR4 non-linear sRGB option` enabled - seems to cause more ghosting in dark areas on the other hand - recommended to just use another preset or set a custom preset ratio
 * Game has custom post-processing shaders and does something weird with monitor resolutions - most likely the reason for flickering on certain presets 
 
 |**Notes**
 a|
-* https://github.com/Lyall/ClairObscurFix[Lyall ClairObscurFix MOD] recommended for removing 30fps cutscene cap, forced sharpening etc. 
+* Having https://github.com/Lyall/ClairObscurFix[Lyall ClairObscurFix MOD] is essential for HudFix to disable forced post-process sharpening
 * Recommended to force disable Reflex - can be done with `Fakenvapi` and `force_reflex=1` in `fakenvapi.ini`
 
 
 |**Reported By**
-|onehoon, Astolfo
+|onehoon, Astolfo, merlinch
 |=== 
