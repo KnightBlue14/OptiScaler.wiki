@@ -10,11 +10,19 @@
 > 
 > **Example paths** - _`Expedition 33\Sandfall\Binaries\Win64`_, `Jedi Survivor\SwGame\Binaries\Win64`, `Cyberpunk 2077\bin\x64`, `HITMAN 3\Retail`, `Warhammer 40,000 DARKTIDE\binaries`, `The Witcher 3\bin\x64_dx12`
 
-**2.** Try the `OptiScaler Setup.bat` script for automating the renaming process. BAT install should work for the vast majority of cases.  
-**2a.** For **AMD/Intel**, about using **DLSS Inputs** - it is necessary to select **Yes** if you intend to use Nukem mod, if you want Reflex->AL2 conversion (both require _**Fakenvapi**_), and especially if the game has only DLSS - _(this step is equivalent to Step 3 from Manual install for AMD/Intel)_
+**2.** Run the `OptiScaler Setup.bat` script for automating the renaming process. BAT install should work for the vast majority of cases.  
+> [!TIP]
+> **2a.** For **AMD/Intel**, about using **DLSS Inputs** - it is necessary to select **Yes** if you intend to use Nukem mod, if you want Reflex->AL2 conversion (both require _**Fakenvapi**_), and especially if the game has only DLSS - _(this step is equivalent to Step 3 from Manual install for AMD/Intel)_
 
 **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.  
-_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._
+_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._  
+
+---
+
+> [!NOTE]
+> Pressing **`Insert`** should open the Optiscaler **Overlay** in-game with all of the options (`ShortcutKey=` can be changed in the config file). Pressing **`Page Up`** shows the performance stats overlay in the top left, and can be cycled between different modes with **`Page Down`**.
+
+For more info, please check [Readme - How it works?](https://github.com/cdozdil/OptiScaler?tab=readme-ov-file#how-it-works)  
 
 ---
 > [!TIP]
