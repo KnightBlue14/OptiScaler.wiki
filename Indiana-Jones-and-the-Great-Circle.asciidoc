@@ -13,7 +13,7 @@
 |RX 6950XT
 
 |**Inputs**
-|FSR3.1, DLSS, XeSS
+|FSR3.1, XeSS, DLSS (not working for AMD/Intel)
 
 |**Settings**
 |-
@@ -22,12 +22,18 @@
 |-
 
 |**Known Issues**
-|AMD users may need to set `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to not crash on boot.
+a|
+* AMD users may need to set `VulkanExtensionSpoofing=true` in `Optiscaler.ini` to not crash on boot.
+* DLSS inputs are not unlockable on AMD/Intel, spoofing doesn't work due to extra checks
+* RTSS overlay might conflict with Optiscaler - when RTSS active, Opti overlay is invisible, when you hide RTSS, Opti overlay works fine
+* While FSR FG is turned ON, RTSS overlay causes crashes - https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround]
+* While FSR FG is turned ON, invoking Opti Overlay causes crashes - workaround is to disable FG first
 
 |**Notes**
 a|
-* Opening Optiscaler Overlay while FG is active results in crashing - disable FG first before invoking Opti overlay
+* Using Optiscaler as `winmm.dll` works
 * Overlay menu sometimes may not invoke properly, but Optiscaler itself works - can edit settings in `Optiscaler.ini` in that case
+* FSR 3.1 FG sadly isn't decoupled, but you can replace FSR with XeSS and still use FSR FG (should work with DLSS also)
 
 |**Reported By**
 |TheRazerMD
