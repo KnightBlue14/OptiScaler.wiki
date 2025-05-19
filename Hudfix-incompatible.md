@@ -24,5 +24,5 @@
 ***
 _**In some of those games with DLSS FG, you can use Nukem's dlssg-to-fsr3 mod.**_
 
-Place `dlssg_to_fsr3_amd_is_better.dll` next to OptiScaler and set `FGType=nukems` in `OptiScaler.ini`.  
+Place `dlssg_to_fsr3_amd_is_better.dll` next to OptiScaler and set `FGType=optifg` in `OptiScaler.ini`.  
 AMD/Intel also need to download [fakenvapi](https://github.com/FakeMichau/fakenvapi/releases) and place it next to OptiScaler
