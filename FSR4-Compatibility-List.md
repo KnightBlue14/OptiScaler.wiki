@@ -39,9 +39,9 @@
 
 > [!TIP]  
 > **Working** :muscle: - **206**  
-> **Not working** :skull: - **31**  
+> **Not working** :skull: - **32**  
 > 
-> _Last updated - 19 May 2025_
+> _Last updated - 20 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -104,7 +104,8 @@ TEMPLATE FOR NEW ENTRIES
 | Diablo II: Resurrected |  ✔️  | |  DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | Diablo IV | ✔️ | |  DLSS | Use Dx12 |
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
-| [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  |
+| [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  | |
+| [Doom The Dark Ages](https://github.com/cdozdil/OptiScaler/wiki/Doom-The-Dark-Ages) |  ❌  | |  DLSS, FSR, XeSS  | Vulkan  | |
 | Dragon Age: The Veilguard | ❌ | ✅ |  DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
 | Dragon's Dogma II |  ✔️  | |    | Set `FGType=nofg`  |
 | [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
