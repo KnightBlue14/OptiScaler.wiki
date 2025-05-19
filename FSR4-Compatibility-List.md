@@ -38,7 +38,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **205**  
+> **Working** :muscle: - **206**  
 > **Not working** :skull: - **31**  
 > 
 > _Last updated - 19 May 2025_
@@ -160,6 +160,7 @@ TEMPLATE FOR NEW ENTRIES
 | Hydroneer | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/c52c30a1-c641-4cc0-88be-b7e793d7c1a3) |
 | Immortals of Aveum |  ✔️  | |  DLSS, FSR3 | Use [Fakenvapi](Fakenvapi), [Nukem's](Nukem's-dlssg‐to‐fsr3) FG doesn't work. Causes crashes on chapter 12 in a certain unskippable cutscene regardless of settings. Remove Opti to progress. FSR input using anything but native looks bad. |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
 | [Indiana Jones and the Great Circle](https://github.com/cdozdil/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle) |  ❌  | |    | Vulkan |
+| Industria | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
 | Into the Dead: Our Darkest Days |  ✔️  | |  DLSS | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | inZOI |  ✔️  | |  DLSS, FSR | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
 | Jagged Alliance 3 | ❌ | |  DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
