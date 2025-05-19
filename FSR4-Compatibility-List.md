@@ -38,10 +38,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **204**  
+> **Working** :muscle: - **205**  
 > **Not working** :skull: - **31**  
 > 
-> _Last updated - 18 May 2025_
+> _Last updated - 19 May 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -146,7 +146,8 @@ TEMPLATE FOR NEW ENTRIES
 | Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Haste | ❌ |  |  DLSS, FSR2 | **Dx11 game**, upscalers dont render properly in forced dx12 mode |
 | [Hellblade: Senua's Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | |  DLSS  |   |
-| Hellpie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
+| Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
+| Hell pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
 | Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   |
 | High On Life | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) |
 | [Hitman: World of Assassination](https://github.com/cdozdil/OptiScaler/wiki/HITMAN-3-World-of-Assassination) |  ✔️  | |  DLSS, XeSS  | Spoofing disables RT options, better use XeSS inputs on Intel/AMD | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) [2](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa)  |
