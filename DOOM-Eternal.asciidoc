@@ -12,6 +12,9 @@
 |**GPU**
 |AMD
 
+|**Inputs**
+|DLSS
+
 |**Settings**
 |-
 
@@ -27,7 +30,7 @@ a|
 
 
 |**Notes**
-|Needs Goghor's link:https://github.com/MOVZX/CyberFSR2/releases/tag/2.0.0.15[DLSS Unlocker] - add `winmm.dll` from Goghor zip along with Opti (named as `winhttp.dll`) to expose DLSS menu
+|Needs Goghor's link:https://github.com/MOVZX/CyberFSR2/releases/tag/2.0.0.15[DLSS Unlocker] - add `winmm.dll` from Goghor zip along with Optiscaler (named as `winhttp.dll`) to expose DLSS menu
 
 
 |**Reported By**
