@@ -34,6 +34,7 @@
 [Dead Island 2](Dead-Island-2)  
 [Dead Space Remastered](Dead-Space-Remastered)  
 [DOOM Eternal](DOOM-Eternal)  
+[Doom The Dark Ages](Doom-The-Dark-Ages)  
 [Dying Light 2](Dying-Light-2)
 
 ## E
