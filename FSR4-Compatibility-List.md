@@ -38,7 +38,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: - **206**  
+> **Working** :muscle: - **207**  
 > **Not working** :skull: - **32**  
 > 
 > _Last updated - 20 May 2025_
@@ -129,6 +129,7 @@ TEMPLATE FOR NEW ENTRIES
 | F.I.S.T Forged in Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fort Solis |  ✔️  | |  FSR3, DLSS | Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54) |  
+| Friday Night at Freddys - Security Beach  | ✔️| | DLSS | DLSS is enabled by default - no option to disable it in game settings | [1](https://github.com/user-attachments/assets/c91a187d-0f45-4901-9c6a-d32ef888e606)|
 | Frostpunk II |  ✔️  | |  DLSS, XeSS, FSR  | Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in Optiscaler.ini  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | Use FSR input for best result. Enable FSR Non-Linear sRGB Input if screen flickers with DLSS Balanced | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
