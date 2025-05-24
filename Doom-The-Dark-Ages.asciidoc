@@ -33,6 +33,7 @@ a|
 a|
 * Using Optiscaler as `winmm.dll` works
 * FSR 3.1 FG sadly isn't decoupled, but you can replace FSR with XeSS and still use FSR FG (should work with DLSS also)
+* To update the FSR DLL, replace the one in `amd-ffx` folder
 
 |**Reported By**
 |TheRazerMD
