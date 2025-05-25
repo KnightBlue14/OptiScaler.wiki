@@ -21,6 +21,8 @@
 **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.  
 _For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._  
 
+---
+
 > [!NOTE]
 > If you need **Nukem** or **Fakenvapi**, now check their respective pages:
 > * [**NukemFG mod**](https://github.com/cdozdil/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
