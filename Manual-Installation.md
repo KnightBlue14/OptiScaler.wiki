@@ -46,6 +46,13 @@ For more info, please check [Readme - How it works?](https://github.com/cdozdil/
 **3b.** **OR** download `nvngx_dlss.dll` from e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64) if you don't want to search, rename it to `nvngx.dll` and put it beside Optiscaler   
 
 ---
+
+> [!NOTE]
+> If you need **Nukem** or **Fakenvapi**, now check their respective pages:
+> * [**NukemFG mod**](https://github.com/cdozdil/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
+> * [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+
+---
 > [!TIP]
 > *[1] Linux users should add renamed dll to overrides:*
 > ```
