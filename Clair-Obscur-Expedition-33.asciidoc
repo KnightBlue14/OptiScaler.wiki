@@ -29,7 +29,7 @@ a|
 
 |**Notes**
 a|
-* Having https://github.com/Lyall/ClairObscurFix[Lyall ClairObscurFix MOD] is essential for HudFix to disable forced post-process sharpening
+* Having https://www.nexusmods.com/clairobscurexpedition33/mods/24[Lyall ClairObscurFix MOD] is essential for HudFix to disable forced post-process sharpening
 * Recommended to force disable Reflex - can be done with `Fakenvapi` and `force_reflex=1` in `fakenvapi.ini`
 
 
