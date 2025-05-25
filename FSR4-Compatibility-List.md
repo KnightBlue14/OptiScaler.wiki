@@ -166,7 +166,7 @@ TEMPLATE FOR NEW ENTRIES
 | Into the Dead: Our Darkest Days |  ✔️  | |  DLSS | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | inZOI |  ✔️  | |  DLSS, FSR | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
 | Jagged Alliance 3 | ❌ | |  DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
-| JDM - Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
+| JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Jusant |  ✔️  | |  DLSS  | enable Non-linear sRGB to fix flicker |
 | Jurassic Park Evolution 2 | ❌ | |  DLSS | Use [Fakenvapi](Fakenvapi), crashes when FSR4 is selected |
 | Kena: Bridge of Spirits |  ✔️  | |  DLSS |   |
