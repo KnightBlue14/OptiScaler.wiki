@@ -60,6 +60,7 @@ TEMPLATE FOR NEW ENTRIES
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
 | Assetto Corsa Competizione |   | ✅ | DLSS | use `-dx12` to force DX12 mode  |  [🐧1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
 | Assetto Corsa EVO | ✔️  |  | DLSS |   |  [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
+| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 only | Looks suprisingly good for FSR2 input | [🐧1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
 | A Quiet Place: The Road Ahead |  | ✅ |  DLSS |  Use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Atomic Heart |  ✔️  | |  DLSS |   |  
 | [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
