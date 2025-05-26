@@ -23,7 +23,7 @@
 
 |**Known Issues**
 a|
-* DLSS inputs are not unlockable on AMD/Intel, spoofing doesn't work due to extra checks
+* DLSS inputs are not unlockable on AMD/Intel, spoofing doesn't work due to extra checks, Nukem also won't work on AMD consequently
 * RTSS overlay conflicts with Optiscaler - when RTSS active, Opti overlay is invisible, when you hide RTSS, Opti overlay works fine
 * While FSR FG is turned ON, RTSS overlay causes crashes - https://forums.guru3d.com/threads/doom-the-dark-ages-and-overlay-compatibility.456384/[workaround]
 * While FSR FG is turned ON, invoking Opti Overlay causes crashes - workaround is to disable FG first
