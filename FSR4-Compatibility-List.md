@@ -295,5 +295,5 @@ TEMPLATE FOR NEW ENTRIES
 | Witchfire |  ✔️  |  | DLSS |   |   |
 | Wo Long – Fallen Dynasty | ❌ | ✅ | DLSS, FSR, XeSS  | Crashes when switching to FSR4. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) |
 | World War Z |  ❌  |  | FSR2 | Crashes when enable FSR2 in game under Vulkan |   |
-| Wreckfest 2 | ✔️ |  | FSR3 | Game only uses FSR3 for anti-aliasing, ignores ratio override | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
+| Wreckfest 2 | ✔️ |  | DLSS, FSR3 | Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when `OptiScaler.dll` is renamed as `winmm.dll`, and launch game from `Client-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
