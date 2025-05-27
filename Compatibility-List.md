@@ -74,7 +74,8 @@
 [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024)  
 [Minecraft RTX](Minecraft-RTX)  
 [Minecraft RTX (Minecraft Education)](Minecraft-RTX-(Minecraft-Education))  
-[Monster Hunter Wilds](Monster-Hunter-Wilds)
+[Monster Hunter Rise](Monster-Hunter-Rise)  
+[Monster Hunter Wilds](Monster-Hunter-Wilds)  
 
 ## N
 [NINJA GAIDEN 2 Black](NINJA-GAIDEN-2-Black)  
