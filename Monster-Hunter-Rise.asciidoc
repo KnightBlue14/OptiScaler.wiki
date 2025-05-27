@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.7.7-pre9
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|Nvidia
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|`RestoreComputeSignature=true` in **Optiscaler.ini** seems to fix crashes when using Optiscaler with DLSS
+
+|**Notes**
+|Requires REFramework to work
+
+|**Reported By**
+|vlbastos
+|=== 
