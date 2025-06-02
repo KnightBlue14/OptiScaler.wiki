@@ -38,7 +38,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **211**  
+> **Working** :muscle: – **212**  
 > **Not working** :skull: – **32**  
 > 
 > _Last updated – 2 June 2025_
@@ -80,6 +80,7 @@ TEMPLATE FOR NEW ENTRIES
 | Broken Pieces | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34)|
 | Brothers: A Tale of Two Sons | ✔️ | |  DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/cc6978e6-57e9-4c6e-b792-363b7dc6ee4f)|
 | Bus Simulator 21 |  ✔️  |  | DLSS | Run Dx12 version, copy Optiscaler files, [Fakenvapi](Fakenvapi) and `nvngx_dlss.dll` into `\Bus Simulator 21\BusSimulator21\Binaries\Win64` | [1](https://github.com/user-attachments/assets/95f1e56d-6fe8-446d-ae1f-f030517c826c) |
+| Car Dealer Simulator | ✔️ | | FSR, DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/5daaf8b5-a20e-4395-b8a3-91051984971d)|
 | [Clair Obscur: Expedition 33](https://github.com/cdozdil/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS , XESS | DLSS inputs balanced/ultra quality may have flickering other presets don’t seem to, using Non-Linear sRGB will fix it but can cause ghosting in dark areas. If you are using OptiFG and experiencing crashes, you may need to disable Reflex (can be done with [Fakenvapi](Fakenvapi)). Running fullscreen instead of borderless windowed may help with crashing as well. Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) [🐧2](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  |  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | Capes | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9)|
