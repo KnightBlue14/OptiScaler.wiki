@@ -65,6 +65,8 @@
 ## I
 [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle)
 
+## J
+
 ## K
 [Kena: Bridge of Spirits](Kena-Bridge-of-Spirits)
 
@@ -84,11 +86,15 @@
 [NINJA GAIDEN 2 Black](NINJA-GAIDEN-2-Black)  
 [No Man's Sky](No-Man's-Sky)  
 
+## O
+
 ## P
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
 [POOLS](POOLS)  
 [Portal Prelude RTX](Portal-Prelude-RTX)
+
+## Q
 
 ## R
 [Red Dead Redemption](Red-Dead-Redemption)  
@@ -115,9 +121,20 @@
 
 ## T
 [The Callisto Protocol](The-Callisto-Protocol)  
+[The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition)  
 [The Talos Principle 2](The-Talos-Principle-2)  
 [Thymesia](Thymesia)  
 [Tiny Tina's Wonderlands](Tiny-Tinas-Wonderlands)  
 
+## U
+
+## V
+
 ## W
 [Way of the Hunter](Way-of-the-Hunter)
+
+## X
+
+## Y
+
+## Z
