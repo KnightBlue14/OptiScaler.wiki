@@ -116,7 +116,8 @@
 ## T
 [The Callisto Protocol](The-Callisto-Protocol)  
 [The Talos Principle 2](The-Talos-Principle-2)  
-[Thymesia](Thymesia)
+[Thymesia](Thymesia)  
+[Tiny Tina's Wonderlands](Tiny-Tinas-Wonderlands)  
 
 ## W
 [Way of the Hunter](Way-of-the-Hunter)
