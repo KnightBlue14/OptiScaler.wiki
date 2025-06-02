@@ -38,10 +38,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **210**  
+> **Working** :muscle: – **211**  
 > **Not working** :skull: – **32**  
 > 
-> _Last updated – 31 May 2025_
+> _Last updated – 2 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -74,6 +74,7 @@ TEMPLATE FOR NEW ENTRIES
 | Batora : Lost Haven |  ✔️  |  |  DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/e694e6a2-49ab-490b-aadc-e334010d0aab) |
 | Black Myth: Wukong |  ✔️  |  | FSR3, XeSS  | DLSS inputs have occasional visual artifacts. | [1](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9)
 | BlackTail |  ✔️  |  | DLSS | Run Dx12 version, Use [Fakenvapi](Fakenvapi), also requires a copy of `nvngx_dlss.dll` in `\BLACKTAIL\BLACKTAIL\Binaries\Win64` | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
+| Blades of Fire |  ✔️  |  | DLSS  | Use keyboard to navigate Opti overlay, mouse stuck  | [1](https://github.com/user-attachments/assets/b34f676a-b32b-40eb-8fb3-de8d148f258c) |
 | Bleak Faith: Forsaken |  ✔️  |  | DLSS  | Launch game with `-dx12` parameter  | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
 | Bright Memory: Infinite |  ✔️  |  | DLSS, FSR | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53) [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
 | Broken Pieces | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34)|
@@ -98,7 +99,7 @@ TEMPLATE FOR NEW ENTRIES
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
 | [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | ✅ |  FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), works on Linux with WIP FSR4 support using FSR2. For DLSS [Fakenvapi](Fakenvapi) is needed. | [🐧1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up to date versions  |
-| Death Stranding: Director’s Cut |  ✔️  | |  XeSS |  DLSS not available without Geforce, XeSS works once ingame  |
+| Death Stranding: Director’s Cut |  ✔️  | ✅ | XeSS, DLSS |  Use `Fakenvapi` for DLSS inputs, XeSS works once ingame  | [🐧1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
 | Deep Rock Galactic |  ✔️  | |  DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Desordre | ✔️ | |  DLSS | XeSS may have graphical issues with some Opti versions, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
@@ -170,6 +171,7 @@ TEMPLATE FOR NEW ENTRIES
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Jusant |  ✔️  | |  DLSS  | enable Non-linear sRGB to fix flicker |
 | Jurassic Park Evolution 2 | ❌ | |  DLSS | Use [Fakenvapi](Fakenvapi), crashes when FSR4 is selected |
+| KARMA: The Dark World |  | ✅ |  DLSS |  | [🐧1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
 | Kena: Bridge of Spirits |  ✔️  | |  DLSS |   |
 | Kiborg | ✔️ | |  DLSS | enable Non-linear sRGB to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
 | Kingdom Come: Deliverance II |  ✔️  | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  |
