@@ -100,7 +100,7 @@ TEMPLATE FOR NEW ENTRIES
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
 | [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | ✅ |  FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), works on Linux with WIP FSR4 support using FSR2. For DLSS [Fakenvapi](Fakenvapi) is needed. | [🐧1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up to date versions  |
-| Death Stranding: Director’s Cut |  ✔️  | ✅ | XeSS, DLSS |  Use `Fakenvapi` for DLSS inputs, XeSS works once ingame  | [🐧1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
+| Death Stranding: Director’s Cut |  ✔️  | ✅ | XeSS, DLSS |  XeSS works once ingame, use `Fakenvapi` for DLSS inputs   | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715), [🐧2](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
 | Deep Rock Galactic |  ✔️  | |  DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
 | Desordre | ✔️ | |  DLSS | XeSS may have graphical issues with some Opti versions, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
@@ -137,8 +137,8 @@ TEMPLATE FOR NEW ENTRIES
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | **Officially supported game**. Use FSR input for best result. Enable FSR Non-Linear sRGB Input if screen flickers with DLSS Balanced | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
 | Ghost of Tsushima |  ✔️  | |  FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) |  
-| Ghostrunner |  ✔️  | |  DLSS  | Game must run in Dx12  | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
-| Ghostrunner II |  ✔️  | |  DLSS  | Game must run in Dx12  |  |  
+| Ghostrunner |  ✔️  |  |  DLSS  | Game must run in Dx12 (`-dx12`) | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
+| Ghostrunner II |  ✔️  |  |  FSR, XeSS, DLSS  | Game must run in Dx12 (`-dx12`), spoofing seems to cause a big performance overhead, so recommended to use FSR or XeSS inputs  | [1](https://github.com/user-attachments/assets/c23d2906-3504-4277-b59c-e588b7bc1a4e) |  
 | Ghostwire: Tokyo |  ✔️  | |  DLSS, FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
 | God of War |  ✔️  | ✅ |  DLSS  | **Dx11 game**, use FSR3 w/Dx12, [Non-Linear sRGB Input](#Image-Quality) seems to look the best; use [Fakenvapi](Fakenvapi) to fix performance  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) [🐧2](https://github.com/user-attachments/assets/5b4eb08b-cdae-404f-b21f-4d5c2feb0e0a) |
 | Gotham Knights | ✔️ |  | DLSS |   | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) |
