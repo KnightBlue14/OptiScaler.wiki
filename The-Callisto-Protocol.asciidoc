@@ -22,10 +22,13 @@
 |Disable/untick `Use FSR Input Values` in overlay to fix FG ghosting/depth issues
 
 |**Known Issues**
-|Requires an upscaling ratio of atleast 1.01, value of 1.0 disables upscaling. XeSS needs **Auto Exposure ON**
+a|
+* Requires an upscaling ratio of atleast 1.01, value of 1.0 disables upscaling. 
+* XeSS needs **Auto Exposure ON**
+* FSR2 inputs require `Fsr2Pattern=true` in `Optiscaler.ini`
 
 |**Notes**
-|Game itself doesn't have DLSS, but to hook FSR2 inputs requires following the `Manual` installation steps (**Nvidia users** need to also provide the usual `nvngx_dlss.dll` to use DLSS). For 0.7.7-pre3 and above, requires `Fsr2Pattern=true` in `Optiscaler.ini`.
+|Game itself doesn’t have DLSS, but to hook FSR2 inputs requires following the `Manual` installation steps, or select **No** to DLSS inputs on **AMD/Intel** (**Nvidia users** need to also provide the usual `nvngx_dlss.dll` to use DLSS).  
 
 |**Reported By**
 |TheRazerMD & Vladzor
