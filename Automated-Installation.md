@@ -42,6 +42,21 @@ For more info, please check [Readme - How it works?](https://github.com/cdozdil/
 > WINEDLLOVERRIDES=dxgi=n,b %COMMAND% 
 > ```
 
+> [!IMPORTANT]
+> **Please don't rename the ini file, it should stay as `OptiScaler.ini`**.
+
+> [!NOTE]
+> ### OptiScaler supports these filenames:
+> * dxgi.dll 
+> * winmm.dll
+> * d3d12.dll _(from 0.7.7 nightlies)_  
+> * dbghelp.dll _(from 0.7.7 nightlies)_  
+> * version.dll
+> * wininet.dll
+> * winhttp.dll
+> * OptiScaler.asi _(needs [Ultimate ASI Loader x64](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) or similar)_
+
+
 ---
 > [!NOTE]
 > ### _Example of correct AMD/Intel installation (with additional Fakenvapi and Nukem mod)_
