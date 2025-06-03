@@ -71,7 +71,8 @@ For more info, please check [Readme - How it works?](https://github.com/cdozdil/
 > * version.dll
 > * wininet.dll
 > * winhttp.dll
-> * OptiScaler.asi _(needs ASI loader)_
+> * OptiScaler.asi _(needs [Ultimate ASI Loader x64](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) or similar)_
+
 
 ---
 > [!NOTE]
