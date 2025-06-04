@@ -152,6 +152,7 @@ TEMPLATE FOR NEW ENTRIES
 | Haste | ❌ |  |  DLSS, FSR2 | **Dx11 game**, upscalers dont render properly in forced dx12 mode |
 | [Hellblade: Senua’s Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | |  DLSS  |   |
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
+| Hell is Us |  | ✅ | DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
 | Hell pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
 | Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   |
 | High On Life | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) |
