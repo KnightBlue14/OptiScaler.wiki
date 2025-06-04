@@ -38,7 +38,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **212**  
+> **Working** :muscle: – **213**  
 > **Not working** :skull: – **32**  
 > 
 > _Last updated – 2 June 2025_
