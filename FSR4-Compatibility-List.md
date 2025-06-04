@@ -152,8 +152,8 @@ TEMPLATE FOR NEW ENTRIES
 | Haste | ❌ |  |  DLSS, FSR2 | **Dx11 game**, upscalers dont render properly in forced dx12 mode |
 | [Hellblade: Senua’s Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | |  DLSS  |   |
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
-| Hell is Us |  | ✅ | DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
-| Hell pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
+| Hell is Us Demo| ✔️ | ✅ | FSR3, DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed), [🐧2](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
+| Hell Pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
 | Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   |
 | High On Life | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) |
 | [Hitman: World of Assassination](https://github.com/cdozdil/OptiScaler/wiki/HITMAN-3-World-of-Assassination) |  ✔️  | |  DLSS, XeSS  | Spoofing disables RT options, better use XeSS inputs on Intel/AMD | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) [2](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa)  |
@@ -262,7 +262,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Star Wars: Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ❌  | ✅ |   | Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
 | Steelrising | ❌ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | use DLSS input for best results | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
-| Stellar Blade | ✔️ | ✅ | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) [🐧2](https://github.com/user-attachments/assets/03cdaf5b-a857-4954-9285-8d397a85271d) | 
+| Stellar Blade Demo | ✔️ | ✅ | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) [🐧2](https://github.com/user-attachments/assets/03cdaf5b-a857-4954-9285-8d397a85271d) | 
 | Sumerian Six | ✔️ |  | DLSS | enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  |  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
