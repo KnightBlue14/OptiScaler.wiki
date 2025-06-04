@@ -19,13 +19,28 @@
 
 **1.** To enable **OptiFG**, set `FGType=optifg` in `Optiscaler.ini`  
   
-**2.** After selecting the desired upscaler in Opti Overlay, enable `FG Activate` and `FG Debug View` - should look like [this](https://github.com/user-attachments/assets/634e2abd-61bf-4ef7-a80b-ae54c3cfa564)  
+![optifg ini](https://github.com/user-attachments/assets/e61c1298-f4bf-4aa5-9f60-5ff7c6d5f36b)
+
+
+**2.** After selecting the desired upscaler in Opti Overlay, enable `FG Activate` and `FG Debug View` - should look like below picture  
 _**Notice how all of the fields are active, except the bottom right (HUDless resource).**_  
+
 _FG Debug View fields legend if interested - [link](https://github.com/user-attachments/assets/5df8bf33-0f66-4515-978a-72acf75ca888)_
 
-**3.** Now enable `FG HUD Fix` - All of the debug view fields need to be active now, but the main focus are the bottom 2 images. The goal - find the appropriate **limit** where the **bottom middle and bottom right images look completely same, BUT the bottom middle one must not have UI/HUD**. 
-Examples are [screenshot 1](https://github.com/user-attachments/assets/f23d895f-806b-45b2-8e0c-2d452f0876f4) or [screenshot 2](https://github.com/user-attachments/assets/e2d503f7-50a2-482a-8c73-402f49a96c9d).  
-Limit is usually in single digits (1-9). Unreal Engine games generally work the best with OptiFG.  
+![this](https://github.com/user-attachments/assets/634e2abd-61bf-4ef7-a80b-ae54c3cfa564)  
+
+
+**3.** Now enable `FG HUD Fix` - All of the debug view fields need to be active now, but the main focus are the bottom 2 images. The goal - find the appropriate **limit** where the **bottom middle and bottom right images look completely same, BUT the bottom middle one must not have UI/HUD**.  
+Limit is usually in single digits (1-9). Unreal Engine games generally work the best with OptiFG.
+
+Examples are  
+![screenshot 1](https://github.com/user-attachments/assets/f23d895f-806b-45b2-8e0c-2d452f0876f4)  
+or  
+![screenshot 2](https://github.com/user-attachments/assets/e2d503f7-50a2-482a-8c73-402f49a96c9d)  
+or  
+![hud](https://github.com/user-attachments/assets/01e885cd-0642-4413-8761-34dd10ba98f0)
+
+  
 
 > [!IMPORTANT]
 > If there are missing fields, or the bottom 2 images are not the same, or the bottom middle has UI, OptiFG will not work properly - FSR-FG will either not work, or will duplicate frames.  
