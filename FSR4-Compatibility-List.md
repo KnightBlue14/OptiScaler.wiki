@@ -38,10 +38,10 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **213**  
+> **Working** :muscle: – **214**  
 > **Not working** :skull: – **32**  
 > 
-> _Last updated – 2 June 2025_
+> _Last updated – 4 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -171,6 +171,7 @@ TEMPLATE FOR NEW ENTRIES
 | inZOI |  ✔️  | |  DLSS, FSR | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
 | Jagged Alliance 3 | ❌ | |  DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
+| Judgement | ✔️ | | DLSS | use DLSS input. FSR2.1 and XESS do not work | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
 | Jusant |  ✔️  | |  DLSS  | enable Non-linear sRGB to fix flicker |
 | Jurassic Park Evolution 2 | ❌ | |  DLSS | Use [Fakenvapi](Fakenvapi), crashes when FSR4 is selected |
 | KARMA: The Dark World |  | ✅ |  DLSS |  | [🐧1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
@@ -303,3 +304,4 @@ TEMPLATE FOR NEW ENTRIES
 | World War Z |  ❌  |  | FSR2 | Crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when `OptiScaler.dll` is renamed as `winmm.dll`, and launch game from `Client-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
