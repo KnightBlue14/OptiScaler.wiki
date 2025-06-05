@@ -161,7 +161,7 @@ TEMPLATE FOR NEW ENTRIES
 | Homeworld 3 | ✔️ | |  DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/98964edd-6134-487d-bf4b-bc7ad5ec211d) |
 | Horizon Zero Dawn Remastered |  ✔️  | |    | **Officially supported game** |
 | [Horizon Zero Dawn Complete Edition](https://github.com/cdozdil/OptiScaler/wiki/Horizon-Zero-Dawn) |  ✔️  | |  DLSS  | Not the Remastered version |
-| Horizon Forbidden West | ✔️ | ✅ |  DLSS, FSR3, XeSS | **Officially supported game**; but Opti FSR4 works now. Works on Linux with WIP FSR4 support and FSR3 inputs | [🐧1](https://github.com/user-attachments/assets/fac9a6de-e910-4b15-8098-f430ba5edb8e) [🐧2](https://github.com/user-attachments/assets/1f38d4c4-d964-403f-89af-ee1987f0b2b8) [🐧3](https://github.com/user-attachments/assets/10ae6e28-dcf4-447b-b56c-cee30ddcaee9) |
+| Horizon Forbidden West | ✔️ | ✅ |  DLSS, FSR3, XeSS | **Officially supported game**. Opti FSR4 works now. Works on Linux with WIP FSR4 support and FSR3 inputs | [🐧1](https://github.com/user-attachments/assets/fac9a6de-e910-4b15-8098-f430ba5edb8e) [🐧2](https://github.com/user-attachments/assets/1f38d4c4-d964-403f-89af-ee1987f0b2b8) [🐧3](https://github.com/user-attachments/assets/10ae6e28-dcf4-447b-b56c-cee30ddcaee9) |
 | HOT WHEELS UNLEASHED | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/e0159d5a-24ed-4e0a-9bf7-0323a34b615b) |
 | Hydroneer | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/c52c30a1-c641-4cc0-88be-b7e793d7c1a3) |
 | Immortals of Aveum |  ✔️  | |  DLSS, FSR3 | Use [Fakenvapi](Fakenvapi), [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG doesn’t work. Causes crashes on chapter 12 in a certain unskippable cutscene regardless of settings. Remove Opti to progress. FSR input using anything but native looks bad. |  [1](https://github.com/user-attachments/assets/09450374-df78-4f00-a0d2-2675a58f3463) |  
@@ -261,7 +261,7 @@ TEMPLATE FOR NEW ENTRIES
 | Starfield |  ❌  | ✅ | DLSS  | Works On Linux Using DLSS Inputs | [🐧1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  |  | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |  | FSR, DLSS  | **Officially supported game**. Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
-| [Star Wars Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ❌  | ✅ | **Officially supported game** | Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
+| [Star Wars Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ❌  | ✅ |  | **Officially supported game**. Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
 | Steelrising | ❌ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | **Officially supported game**. Use DLSS input for best results | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
 | Stellar Blade (Demo) | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game** | [1](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) [🐧2](https://github.com/user-attachments/assets/03cdaf5b-a857-4954-9285-8d397a85271d) | 
@@ -295,7 +295,7 @@ TEMPLATE FOR NEW ENTRIES
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in `Optiscaler.ini` |   |
 | Wanted – Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
-| Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | **Officially supported game**; Optiscaler crashes when switching to FSR4 |  |
+| Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | **Officially supported game**. Optiscaler crashes when switching to FSR4 |  |
 | Watch Dogs: Legion |  ❌  | ✅ |  DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [🐧1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in Dx12 |   |
 | Welcome to ParadiZE| ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
