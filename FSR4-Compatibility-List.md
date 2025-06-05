@@ -101,7 +101,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Dead Space (2023)](https://github.com/cdozdil/OptiScaler/wiki/Dead-Space-Remastered) | ❌ | ✅ |  FSR2, DLSS | Crashes when applying FSR3 Upscaling (Windows 11), works on Linux with WIP FSR4 support using FSR2. For DLSS [Fakenvapi](Fakenvapi) is needed. | [🐧1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up to date versions  |
 | Death Stranding: Director’s Cut |  ✔️  | ✅ | XeSS, DLSS |  XeSS works once ingame, use `Fakenvapi` for DLSS inputs   | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715), [🐧2](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
-| Deep Rock Galactic |  ✔️  | |  DLSS |  On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) |
+| Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) [🐧1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [🐧2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
 | Desordre | ✔️ | |  DLSS | XeSS may have graphical issues with some Opti versions, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
 | Diablo II: Resurrected |  ✔️  | |  DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
