@@ -204,7 +204,7 @@ TEMPLATE FOR NEW ENTRIES
 | Mortal Shell |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) |   
 | Mount & Blade II Bannerlord |  ✔️  |   |  DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | MYST | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522)|
-| Need for Speed: Unbound |  ❌  |  |   |  Freezes or crashes with all inputs  |
+| Need for Speed: Unbound |  ❌  | ✅ | DLSS, FSR2, XeSS  |  Freezes or crashes with all inputs (Windows), Linux set dll name to `d3d12.dll` all inputs work | [🐧1](https://github.com/user-attachments/assets/f99969b9-f98f-42b4-8c65-f1e29bfdfffa) [🐧2](https://github.com/user-attachments/assets/f63d6e8b-c401-4c6c-b435-f704d4161c33) [🐧3](https://github.com/user-attachments/assets/4324b070-d0d6-495c-8f8c-7c777132445e) | 
 | [NINJA GAIDEN 2 Black](https://github.com/cdozdil/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  |  | DLSS, XeSS  | Played Gamepass version with XeSS: place OptiScaler next to `NINJAGAIDEN2BLACK.exe`, not the `wingdk.exe`. Observed flickering in cutscenes, checking [Non-Linear sRGB Input](#Image-Quality) fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
 | Nobody Wants To Die | ✔️ |  | DLSS, FSR3, XeSS |    | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man’s Sky](https://github.com/cdozdil/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
