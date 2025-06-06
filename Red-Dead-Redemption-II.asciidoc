@@ -37,3 +37,39 @@ a|
 |**Reported By**
 |nitec, TheRazerMD
 |=== 
+
+[cols="1,1"]
+|===
+|**Version**
+|v0.7.7-pre9
+
+|**Filename**
+|`OptiScaler.asi`
+
+|**OS**
+|W10 Pro 22H2
+
+|**GPU**
+|GTX 1060 6 GB
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|Windowed Borderless
+
+|**FG-Settings**
+|`VulkanUpscaler = fsr21`, `FGType = nofg`, `AutoExposure = true`, `HDR = true`, `DisableReactiveMask = true` in `OptiScaler.ini`
+
+|**Known Issues**
+|Changing to Fullscreen in the menu or through Alt + Enter causes the overlay to disappear until restarting
+
+|**Notes**
+a|
+* Vulkan instructions only
+* Use https://www.nexusmods.com/reddeadredemption2/mods/1472[ScriptHookRDR2 V2] to load the ASI
+* Enable Microsoft Detours API Hooking in RTSS to avoid crashing on startup
+
+|**Reported By**
+|Markie98
+|=== 
