@@ -58,7 +58,7 @@ a|
 |**Settings**
 |Windowed Borderless
 
-|**INI-Settings**
+|**INI Settings**
 |`VulkanUpscaler = fsr21`, `FGType = nofg`, `AutoExposure = true`, `HDR = true`, `DisableReactiveMask = true`
 
 |**Known Issues**
