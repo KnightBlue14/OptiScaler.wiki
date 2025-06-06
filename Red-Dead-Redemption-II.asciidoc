@@ -58,8 +58,8 @@ a|
 |**Settings**
 |Windowed Borderless
 
-|**FG-Settings**
-|`VulkanUpscaler = fsr21`, `FGType = nofg`, `AutoExposure = true`, `HDR = true`, `DisableReactiveMask = true` in `OptiScaler.ini`
+|**INI-Settings**
+|`VulkanUpscaler = fsr21`, `FGType = nofg`, `AutoExposure = true`, `HDR = true`, `DisableReactiveMask = true`
 
 |**Known Issues**
 |Changing to Fullscreen in the menu or through Alt + Enter causes the overlay to disappear until restarting
