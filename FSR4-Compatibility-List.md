@@ -281,7 +281,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Last of Us Part I | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | The Medium | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
-| The Outer Worlds Spacer Choice Edition |  ✔️  |  |  FSR2 |   |
+| The Outer Worlds Spacer Choice Edition | ✔️ | ✅  | FSR2 |   | [🐧1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Sinking City Remastered | ✔️ | ✅ | DLSS, FSR |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b), [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784), [🐧3](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  |  | FSR3  | XeSS & DLSS cause graphics problems  |
 | The Talos Principle: Reawakened |  ✔️  |  | FSR3, DLSS, XeSS  |  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
