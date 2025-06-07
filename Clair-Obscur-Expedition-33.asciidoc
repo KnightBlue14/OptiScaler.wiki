@@ -4,7 +4,7 @@
 |0.7.7-pre9_Daria build
 
 |**Filename**
-|`dxgi.dll` `Optiscaler.asi`
+|`dxgi.dll`, `Optiscaler.asi`
 
 |**OS**
 |Windows 11 24H2
@@ -30,7 +30,7 @@ a|
 |**Notes**
 a|
 * Having https://www.nexusmods.com/clairobscurexpedition33/mods/24[Lyall ClairObscurFix MOD] is essential for HudFix to disable forced post-process sharpening
-* Recommended to force disable Reflex - can be done with `Fakenvapi` and `force_reflex=1` in `fakenvapi.ini`
+* XeSS inputs are not useable with OptiFG (no depth)
 
 
 |**Reported By**
