@@ -62,7 +62,7 @@ TEMPLATE FOR NEW ENTRIES
 | Assetto Corsa EVO | ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 only | Looks suprisingly good for FSR2 input | [🐧1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
 | A Quiet Place: The Road Ahead |  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
-| Atomic Heart |  ✔️  | |  DLSS, FSR2 | use `Fsr2Pattern = true` in the .ini for FSR2 inputs  | [1](https://github.com/user-attachments/assets/124b31af-8079-4397-abb0-b966772f729e)  |
+| Atomic Heart |  ✔️  | ✅ | DLSS, FSR2 | use `Fsr2Pattern = true` in the .ini for FSR2 inputs, if you cant turn FSR2 inputs on make sure ray tracing is off | [1](https://github.com/user-attachments/assets/124b31af-8079-4397-abb0-b966772f729e) [🐧1](https://github.com/user-attachments/assets/e59e1bf9-6c01-4160-89cb-f68142ae89d3) [🐧2](https://github.com/user-attachments/assets/47974f31-b2fb-4aba-b171-1aece02c08f5) |
 | [A Plague Tale: Requiem](https://github.com/cdozdil/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | ASKA |  ❌  |  | FSR  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
 | Assassin’s Creed Mirage |  ✔️  |  | DLSS, XESS |   | 
