@@ -10,7 +10,7 @@
 |Windows 11 Home 23H2, Win 11 24H2
 
 |**GPU**
-|AMD Radeon RX 6600M, RX 6950XT
+|AMD Radeon RX 580 2048sp 8GB, RX 6600M, RX 6950XT
 
 |**Inputs**
 |DLSS
