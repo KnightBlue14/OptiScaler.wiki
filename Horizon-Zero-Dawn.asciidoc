@@ -30,6 +30,7 @@ Turn on Opti Frame Generation through Optiscaler menu after pausing game. (Press
 a|
 * To fix the flickering foliage and trees on **AMD/Intel**, download https://github.com/MOVZX/CyberFSR2/releases/tag/2.0.0.15[Goghor's DLSS Unlocker], transfer only the `winmm.dll` to game folder with Opti, and set `Dxgi=false` in `Optiscaler.ini` - https://github.com/cdozdil/OptiScaler/issues/435#issuecomment-2836369684[full steps if needed]
 * Better to avoid RTSS with Opti FG
+* RX 570 8GB, RX 580 2048sp 8GB: Game may work on a 4GB card, but VRAM usage may could be an issue with higher settings or OptiFG 
 
 |**Reported By**
 |ViamoIam, TheRazerMD
