@@ -40,6 +40,7 @@
 > [!TIP]  
 > **Working** :muscle: – **217**  
 > **Not working** :skull: – **32**  
+> **"Fixed" by Linux** :penguin: - **15**
 > 
 > _Last updated – 7 June 2025_
 
