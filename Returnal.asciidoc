@@ -13,7 +13,7 @@
 |RX 6950XT
 
 |**Inputs**
-|DLSS, XeSS, FSR2
+|DLSS, XeSS, FSR2 (not supported)
 
 |**Settings**
 |`Dxgi=false`
@@ -23,7 +23,7 @@
 
 |**Known Issues**
 a|
-* XeSS inputs not working (but seem to work for RDNA4 + FSR4)   
+* XeSS inputs not working (but seem to work for RDNA4 + FSR4 with 0.7.7-pre11 and above)   
 * FSR2 inputs not supported even with Engine.ini tweak command
 
 |**Notes**
