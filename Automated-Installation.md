@@ -23,8 +23,8 @@ _For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put 
 
 ---
 
-> [!NOTE]
-> If you need **Nukem** or **Fakenvapi**, now check their respective pages:
+> [!CAUTION]
+> ### If you need **Nukem** or **Fakenvapi**, now check their respective pages:
 > * [**NukemFG mod**](https://github.com/cdozdil/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
 > * [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
 
