@@ -38,11 +38,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **218**  
+> **Working** :muscle: – **219**  
 > **Not working** :skull: – **32**  
 > **"Fixed" by Linux** :penguin: - **15**
 > 
-> _Last updated – 7 June 2025_
+> _Last updated – 10 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -200,6 +200,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Metro Exodus: Enhanced Edition](https://github.com/cdozdil/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance |
 | [Microsoft Flight Simulator 2020](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |   | DLSS  |  Works with Windows 11, crashes with Windows 10 even with [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) |
 | [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
+| Mindseye |  ✔️  |  | FSR |  **Officially supported game**. ATM ships an unsigned FFX DLL which breaks FSR4 driver toggle - replace with Prebuilt Signed one. Tested on FSR inputs, but DLSS and XeSS also might work. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) |
 | [Minecraft RTX](https://github.com/cdozdil/OptiScaler/wiki/Minecraft-RTX) | ✔️  | ⛔ | DLSS  | Wont work on Linux since its a UWP game, and Wine does not have support for UWP | [1](https://github.com/user-attachments/assets/72ebc1d0-cea1-400f-ab17-b9d6afdc6a97) [2](https://github.com/user-attachments/assets/d77f53c9-65c3-49de-aea5-0d754bb75e46) |
 | Monster Hunter Rise |  ✔️  |  | DLSS | Requires [Fakenvapi](Fakenvapi). Also delete `config.ini` if dlss in disabled when game is launched.| [1](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
 | [Monster Hunter Wilds](https://github.com/cdozdil/OptiScaler/wiki/Monster-Hunter-Wilds) |  | ✅ | FSR, XeSS | Requires REFramework, set `Dxgi=false` in the OptiScaler.ini to avoid crashes | |
