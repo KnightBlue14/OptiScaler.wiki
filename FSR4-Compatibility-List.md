@@ -38,7 +38,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **220**  
+> **Working** :muscle: – **221**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **15**
 > 
@@ -299,7 +299,7 @@ TEMPLATE FOR NEW ENTRIES
 | Uncharted: Legacy of Thieves Collection |  ✔️  | |  DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in `Optiscaler.ini` |   |
-| VOID/BREAKER Demo |  | ✅ | DLSS | turn "frame gen" on to see dlss options they will show even without spoofing but you still need spoofing for inputs to work (frame gen doesnt seem to actually turn on, maybe it does on nvidia cards) | [🐧1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
+| VOID/BREAKER Demo | ✔️ | ✅ | DLSS | turn "frame gen" on to see dlss options they will show even without spoofing but you still need spoofing for inputs to work (frame gen doesnt seem to actually turn on, maybe it does on nvidia cards) | [1](https://github.com/user-attachments/assets/3a13d75f-444a-4c34-8cd9-26ccf27eed67) [🐧1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
 | Wanted – Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | **Officially supported game**. Optiscaler crashes when switching to FSR4 |  |
 | Watch Dogs: Legion |  ❌  | ✅ |  DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [🐧1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
