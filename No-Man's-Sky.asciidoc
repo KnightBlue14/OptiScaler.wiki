@@ -1,3 +1,41 @@
+== Report 1: AMD FSR 3.1 Override (by VeryInky)
+
+[cols="1,1"]
+|===
+|**Version**
+|v0.7.7-pre9
+
+|**Filename**
+|dxgi.dll
+
+|**OS**
+|Windows 11 24H2
+
+|**GPU**
+|AMD RX 9070 XT (driver: 25.6.1)
+
+|**Inputs**
+|FSR 3.1 (overriding native XeSS)
+
+|**Settings**
+|Default settings from automatic `.bat` install. Ensure the in-game upscaler is set to XeSS, as OptiScaler will override this to FSR 3.1.
+
+|**FG-Settings**
+|None
+
+|**Known Issues**
+|None encountered.
+
+|**Notes**
+|Achieved significant performance gains by overriding the game's native XeSS implementation with FSR 3.1.
+Playing on a 4K 240Hz monitor, FPS increased from approximately 100-120 FPS (using native FSR 2.x) to 140-160 FPS (using OptiScaler with FSR 3.1) in demanding areas like the space anomaly. This represents a performance gain of roughly 33-40%.
+
+|**Reported By**
+|VeryInky
+|===
+
+== Report 2: NVIDIA DLSS/DLSSG (by FakeMichau)
+
 [cols="1,1"]
 |===
 |**Version**
@@ -16,7 +54,7 @@
 |DLSS
 
 |**Settings**
-|Either use the default settings for spoofing OR set both ``Dxgi`` and ``Vulkan`` to true. 
+|Either use the default settings for spoofing OR set both ``Dxgi`` and ``Vulkan`` to true.
 
 |**FG-Settings**
 |Nukem's dlssg-to-fsr3
@@ -29,4 +67,4 @@
 
 |**Reported By**
 |FakeMichau
-|=== 
+|===
