@@ -1,15 +1,15 @@
 > [!IMPORTANT]
-> FSR4 supported on **RDNA4 GPUs only** (like 9070 & 9070XT)  
+> FSR4 supported on **RDNA4 GPUs only** (like 9060 XT, 9070 and 9070 XT)
 >
-> * According to compatibility reports, FSR4 **doesn’t support Vulkan** yet  
+> * According to compatibility reports, FSR4 **doesn’t support Vulkan** yet
 > * FSR4 should work on **DX11** when using **FSR3.X w/Dx12**
-> * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10)  
+> * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10)
 > * Please check the [general compatibility list](https://github.com/cdozdil/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)
 
 ### FSR4 DLL Autolocating
 > [!NOTE]
-> OptiScaler will try to automatically locate `amdxcffx64.dll` from Windows folder. If it fails, you’ll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from here [**FSR 4.0.1 – 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip) and copy it next to OptiScaler  
+> OptiScaler will try to automatically locate `amdxcffx64.dll` from Windows folder. If it fails, you’ll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from here [**FSR 4.0.1 – 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip) and copy it next to OptiScaler
 
 >
 ### DirectX 12 Agility SDK for Windows 10
