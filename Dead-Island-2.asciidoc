@@ -1,13 +1,13 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler_v0.7.7-pre7_20250313
+|OptiScaler v0.7.7-pre9 (Daria)
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 11 24H2
+|Windows 11 24H2, Windows 10 22H2
 
 |**GPU**
 |AMD Radeon 9070XT
@@ -22,11 +22,11 @@
 |not tested
 
 |**Known Issues**
-|Fsr Quality looks worse than Fsr balanced. Just use Balanced mode.
+|no nvngx_dlss.dll in the game -> simply download the file ( for example with DLSS Swapper / or copy it from the folder of any game that has DLSS ) and paste it next to optiscaler
 
 |**Notes**
-|no nvngx_dlss.dll in the game -> simply download the file (for example with DLSS Swapper) and paste it next to optiscaler. After that, it will work! - During installation, selecting DLSS instead of FSR as inputs will break Screen Space Reflections from the middle of the screen.
+|During installation, selecting DLSS instead of FSR as inputs will break Screen Space Reflections from the middle of the screen. No issues playing online on Epic Games Store.
 
 |**Reported By**
-|Matze4100
+|Matze4100, Harbi117
 |=== 
