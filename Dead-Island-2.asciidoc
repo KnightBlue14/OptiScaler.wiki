@@ -25,7 +25,7 @@
 |Fsr Quality looks worse than Fsr balanced. Just use Balanced mode.
 
 |**Notes**
-|no nvngx_dlss.dll in the game -> simply download the file (for example with DLSS Swapper) and paste it next to optiscaler. After that, it will work!
+|no nvngx_dlss.dll in the game -> simply download the file (for example with DLSS Swapper) and paste it next to optiscaler. After that, it will work! - During installation, selecting DLSS instead of FSR as inputs will break Screen Space Reflections from the middle of the screen.
 
 |**Reported By**
 |Matze4100
