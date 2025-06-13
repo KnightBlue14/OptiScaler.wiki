@@ -38,11 +38,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **222**  
+> **Working** :muscle: – **221**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **15**
 > 
-> _Last updated – 11 June 2025_
+> _Last updated – 13 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -111,7 +111,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Doom Eternal](https://github.com/cdozdil/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  | |
 | [Doom: The Dark Ages](https://github.com/cdozdil/OptiScaler/wiki/Doom-The-Dark-Ages) |  ❌  | |  DLSS, FSR, XeSS  | Vulkan  | |
 | Dragon Age: The Veilguard | ❌ | ✅ |  DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
-| Dragon’s Dogma II |  ✔️  | |  FSR3  | Set `FGType=nofg`; DLSS input also "works", but breaks GUI  |
+| Dragon’s Dogma II |  ✔️  | |  FSR3, DLSS  | Set `FGType=nofg`; DLSS input also "works", but breaks GUI, to fix GUI try enabling options under Root Signatures tab  |
 | [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Echoes of Yi – Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
@@ -267,8 +267,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Star Wars Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game**. Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
 | Steelrising | ❌ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | **Officially supported game**. Use DLSS input for best results | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
-| Stellar Blade (Demo) | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game** | [1](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) [🐧2](https://github.com/user-attachments/assets/03cdaf5b-a857-4954-9285-8d397a85271d) | 
-| Stellar Blade | ✔️ |  | DLSS, FSR3 | **Officially supported game** | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8) [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3) |
+| Stellar Blade | ✔️ |  | DLSS, FSR3 | **Officially supported game**, demo also worked fine with Opti FSR4 | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8), [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3), [3](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) |
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  |  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
@@ -300,7 +299,7 @@ TEMPLATE FOR NEW ENTRIES
 | Uncharted: Legacy of Thieves Collection |  ✔️  | |  DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set Fsr2Pattern to true in `Optiscaler.ini` |   |
-| VOID/BREAKER Demo | ✔️ | ✅ | DLSS | turn "frame gen" on to see dlss options they will show even without spoofing but you still need spoofing for inputs to work (frame gen doesnt seem to actually turn on, maybe it does on nvidia cards) | [1](https://github.com/user-attachments/assets/3a13d75f-444a-4c34-8cd9-26ccf27eed67) [🐧1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
+| VOID/BREAKER Demo | ✔️ | ✅ | DLSS | Turn "frame gen" on to see DLSS options, needs spoofing for inputs to work (frame gen doesnt seem to actually turn on, maybe it does on nvidia cards) | [1](https://github.com/user-attachments/assets/3a13d75f-444a-4c34-8cd9-26ccf27eed67) [🐧1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
 | Wanted – Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | **Officially supported game**. Optiscaler crashes when switching to FSR4 |  |
 | Watch Dogs: Legion |  ❌  | ✅ |  DLSS | Crashes when switching to FSR4, Works On Linux With WIP FSR4 Support | [🐧1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
