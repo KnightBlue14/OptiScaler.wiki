@@ -23,7 +23,7 @@
 
 ## B
 [Banishers: Ghosts of New Eden](Banishers-Ghosts-of-New-Eden)  
-[Black Myth: Wukong](Black-Myth:-Wukong)  
+[Black Myth: Wukong](Black-Myth-Wukong)  
 
 ## C
 [Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
