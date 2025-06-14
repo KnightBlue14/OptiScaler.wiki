@@ -1,17 +1,19 @@
 > [!IMPORTANT]
-> FSR4 supported on **RDNA4 GPUs only** (like 9060 XT, 9070 and 9070 XT)
+> FSR4 supported on **RDNA4 GPUs only** (9060 XT, 9070 and 9070 XT)
 >
-> * According to compatibility reports, FSR4 **doesn’t support Vulkan** yet
+> * FSR4 **doesn’t support Vulkan** yet!
 > * FSR4 should work on **DX11** when using **FSR3.X w/Dx12**
 > * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10)
 > * Please check the [general compatibility list](https://github.com/cdozdil/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
-> * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)
+> * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
+> * **Linux** devs managed to get FSR4 working on RDNA3 - performance overhead explains why no official support (yet?) 
 
 ### FSR4 DLL Autolocating
 > [!NOTE]
-> OptiScaler will try to automatically locate `amdxcffx64.dll` from Windows folder. If it fails, you’ll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from here [**FSR 4.0.1 – 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip) and copy it next to OptiScaler
+> OptiScaler will try to automatically locate `amdxcffx64.dll` from Windows folder. If it fails, you’ll need to search for `amdxcffx64.dll` in your `Windows` folder or download it from below and copy it next to OptiScaler.  
+> * [**FSR 4.0.1 – 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip)  
+> * [FSR 4.0.0 - 1.0.0.39849](https://github.com/user-attachments/files/20740129/FSR.4.0.0.-.1.0.0.39849.zip)  
 
->
 ### DirectX 12 Agility SDK for Windows 10
 > [!NOTE]  
 > [**PotatoOfDoom**](https://github.com/PotatoOfDoom) added experimental support for **updating the DirectX 12 Agility SDK** which should help games crashing on **Windows 10**.  
@@ -38,11 +40,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **221**  
+> **Working** :muscle: – **222**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **15**
 > 
-> _Last updated – 13 June 2025_
+> _Last updated – 14 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -197,6 +199,7 @@ TEMPLATE FOR NEW ENTRIES
 | Martha is Dead | ✔️ |  | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
 | Marvel’s Avengers | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/92f91b44-6f80-4f38-8530-81bbdaeaefeb) | 
 | MechWarrior 5: Mercenaries |  ✔️  |  | DLSS |  Run game with `-dx12` commandline, requires [Fakenvapi](Fakenvapi) for DLSS inputs | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc) [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |  
+| METAL EDEN Demo |  ✔️  |  | DLSS, FSR |  FSR3.1 inputs require `Engine.ini` commands from [Wiki link](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) |  
 | [Metro Exodus: Enhanced Edition](https://github.com/cdozdil/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance |
 | [Microsoft Flight Simulator 2020](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |   | DLSS  |  Works with Windows 11, crashes with Windows 10 even with [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) |
 | [Microsoft Flight Simulator 2024](https://github.com/cdozdil/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
