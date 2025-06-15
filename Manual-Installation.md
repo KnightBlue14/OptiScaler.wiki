@@ -45,6 +45,9 @@ For more info, please check [Readme - How it works?](https://github.com/cdozdil/
 
 **3b.** **OR** download `nvngx_dlss.dll` from e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64) if you don't want to search, rename it to `nvngx.dll` and put it beside Optiscaler   
 
+> [!TIP]
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+
 ---
 
 > [!CAUTION]
