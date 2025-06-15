@@ -21,6 +21,9 @@
 **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.  
 _For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._  
 
+> [!TIP]
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+
 ---
 
 > [!CAUTION]
