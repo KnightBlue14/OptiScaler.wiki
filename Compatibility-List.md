@@ -4,6 +4,9 @@
 > OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
 > The list below includes tested games and configuration options shared by our community members.
 
+> [!TIP]
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+
 > [!NOTE]
 > For compatibility of Nukem's dlssg-to-fsr3, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
 
@@ -26,6 +29,7 @@
 [Black Myth: Wukong](Black-Myth-Wukong)  
 
 ## C
+[CAPCOM RE Engine games](Capcom-RE-engine-games)  
 [Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
 [Control Ultimate Edition](Control-Ultimate-Edition)  
 [Crysis 3 Remastered](Crysis-3-Remastered)  
@@ -35,6 +39,7 @@
 [Dead Space Remastered](Dead-Space-Remastered)  
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
+[Dragon's Dogma 2](Dragons-Dogma-2)  
 [Dying Light 2](Dying-Light-2)
 
 ## E
