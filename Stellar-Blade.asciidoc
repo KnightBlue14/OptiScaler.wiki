@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|- v0.7.7-pre9_Daria
+|v0.7.7-pre9_Daria
 
 |**Filename**
 |`dxgi.dll`
