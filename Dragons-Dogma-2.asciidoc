@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * If using DLSS inputs keeps crashing, try enabling `RestoreComputeSignature=true` or `RestoreGraphicSignature=true` in **Optiscaler.ini** (or `Restore Compute/Graphic Root Signature` under Root Signatures menu in Opti Overlay)  
-* For MH Wilds, `RestoreComputeSignature=true` was enough to fix DLSS crashes  
+* For MH Rise, `RestoreComputeSignature=true` was enough to fix DLSS crashes  
 * To fix GUI with DLSS inputs (with/without FG), user reported `RestoreComputeSignature=true` was enough (or `Restore Compute Root Signature` under Root Signatures menu in Opti Overlay)  
 
 |**Notes**
