@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|`RestoreComputeSignature=true` in **Optiscaler.ini** seems to fix crashes when using Optiscaler with DLSS
+|`RestoreComputeSignature=true` in **Optiscaler.ini** seems to fix crashes when using Optiscaler with DLSS (or `Restore Compute Root Signature` under Root Signatures menu in Opti Overlay)
 
 |**Notes**
 |Requires REFramework to work
