@@ -122,6 +122,7 @@
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
+[Stellar Blade](Stellar-Blade)  
 [Still Wakes the Deep](Still-Wakes-the-Deep)
 
 ## T
