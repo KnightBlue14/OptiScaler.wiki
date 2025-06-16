@@ -177,6 +177,7 @@ TEMPLATE FOR NEW ENTRIES
 | Jagged Alliance 3 | ❌ | |  DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Judgement | ✔️ | | DLSS | use DLSS input. FSR2.1 and XeSS do not work | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
+| Jump Ship | | ✅ |  DLSS  | DX11 game | [🐧1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
 | Jusant |  ✔️  | |  DLSS  | enable Non-linear sRGB to fix flicker |
 | Jurassic Park Evolution 2 | ❌ | |  DLSS | Use [Fakenvapi](Fakenvapi), crashes when FSR4 is selected |
 | KARMA: The Dark World |  | ✅ |  DLSS |  | [🐧1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
