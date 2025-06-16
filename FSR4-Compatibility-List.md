@@ -122,6 +122,7 @@ TEMPLATE FOR NEW ENTRIES
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog  |
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
+| Escape Simulator 2 | | ✅ | DLSS | (demo) Forced Ultra Performance preset. Needs scale override | [🐧1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
 | Eternal Strands |  ✔️  | |   DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | |  DLSS, FSR3.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
@@ -265,6 +266,7 @@ TEMPLATE FOR NEW ENTRIES
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
 | Starfield |  ❌  | ✅ | DLSS  | Works On Linux Using DLSS Inputs | [🐧1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
+| Star Overdrive | | ✅ | DLSS | (demo) | [🐧1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  |  | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |  | FSR, DLSS  | **Officially supported game**. Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | [Star Wars Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game**. Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
@@ -295,6 +297,7 @@ TEMPLATE FOR NEW ENTRIES
 | Tiny Tina’s Wonderlands | ✔️ | ✅ | FSR2  |   |  [🐧1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Quest II Playtest |  ✔️  |  |  DLSS  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  |
 | Tokyo Xtreme Racer |  ✔️  | |  DLSS  |   |
+| The Rift | | ✅ | DLSS | (demo) | [🐧1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Witcher 3 Next Gen |  ✔️  |  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Trepang2 | ✔️ |  | DLSS | Recommended to use `-dx12` as launch command to force DX12. Game has a tendency to revert preset to Performance on every boot, despite the preset set in Video Settings (can check in Opti Overlay), in that case it's enough to swap the preset back and forth | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e), [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
