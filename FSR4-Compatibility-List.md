@@ -92,7 +92,7 @@ TEMPLATE FOR NEW ENTRIES
 | Cities Skylines II |  ✔️  |  | DLSS  |  Crashes with default DX11. Launch with `-force-d3d12` parameter, requires checking if everything is properly rendering due to Unity engine  |  
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos – Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661)|
-| [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | ✅ | DLSS | Crashing on Windows, does work on Linux with WIP FSR4 support | [🐧1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
+| [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ❌  | ✅ | DLSS | On Windows needs experimental build, does work on Linux with WIP FSR4 support | [🐧1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) |
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) [🐧2](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/cdozdil/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
@@ -154,7 +154,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gripper | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069)|
 | [Guardians of the Galaxy](https://github.com/cdozdil/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | |  DLSS | **Yes** to DLSS inputs and set `Dxgi=false` under `[Spoofing]` – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
-| Haste | ❌ |  |  DLSS, FSR2 | **Dx11 game**, upscalers dont render properly in forced dx12 mode |
+| Haste | ❌ |  |  DLSS, FSR2 | **Dx11 game**, needs latest experimental build | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
 | [Hellblade: Senua’s Sacrifice](https://github.com/cdozdil/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | |  DLSS  |   |
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
 | Hell is Us Demo| ✔️ | ✅ | FSR3, DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed), [🐧2](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
