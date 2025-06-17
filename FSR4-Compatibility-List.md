@@ -187,7 +187,7 @@ TEMPLATE FOR NEW ENTRIES
 | LANESPLIT Demo | | ✅ | DLSS |  | [🐧1](https://github.com/user-attachments/assets/6a640ef3-6efe-4406-8776-cd0cb0a7ee2b) |
 | Last Train Home | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d4cf79b0-6c58-435e-9ad2-2642c0838b66)|
 | Layers of Fear (2023) | ✔️ | |  DLSS, FSR2 | Xess has graphical corruption |[1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb)|
-| LEGO Builder’s Journey | ❌ | ✅ |  DLSS | Requires [Fakenvapi](Fakenvapi), crashes when FSR4 is selected or defaulted to in .ini. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312) |
+| LEGO Builder’s Journey | ❌ | ✅ |  DLSS | Requires [Fakenvapi](Fakenvapi), needs experimental build. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312), [1](https://github.com/user-attachments/assets/d9bb1b0c-dd1f-4732-8f95-ff10b74980eb) |
 | LEGO Horizon Adventures | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/58c86f9a-e77a-4dbd-8d1f-25c388b4483b)|
 | [Lies of P](https://github.com/cdozdil/OptiScaler/wiki/Lies-of-P) |  ✔️  |  | DLSS  | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) |
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
