@@ -18,6 +18,7 @@
 * Rise of the Tomb Raider
 * Shadow of the Tomb Raider
 * Star Wars Outlaws
+* Stellar Blade
 * The Last of Us Part 1
 * Uncharted 4
 * Watch Dogs: Legion
