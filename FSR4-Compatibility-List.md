@@ -70,8 +70,7 @@ TEMPLATE FOR NEW ENTRIES
 | ASKA |  ❌  |  | FSR  |  **Dx11 game**, crashes when applying FSR4 Upscaling  |  
 | Assassin’s Creed Mirage |  ✔️  |  | DLSS, XeSS |   | 
 | [Assassin’s Creed Shadows](https://github.com/cdozdil/OptiScaler/wiki/Assassin%E2%80%99s-Creed-Shadows) |  ✔️  |  | DLSS |  **Officially supported game**. Need to disable Ubisoft Overlay. Click on your profile in the Ubisoft App, than settings, interface and uncheck `Enable overlay in the compatible games`. Using DLSS inputs and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG works without issue. Don’t use HDR. It causes extreme ghosting.  |  [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
-| [Avatar: Frontiers of Pandora](https://github.com/cdozdil/OptiScaler/wiki/Avatar-Frontiers-of-Pandora) | ❌ | |  XeSS, DLSS | On Windows needs experimental build | 
-[1](https://github.com/user-attachments/assets/7f5468df-4ba7-4c36-a28d-100382997d17) |
+| [Avatar: Frontiers of Pandora](https://github.com/cdozdil/OptiScaler/wiki/Avatar-Frontiers-of-Pandora) | ❌ | |  XeSS, DLSS | On Windows needs experimental build | [1](https://github.com/user-attachments/assets/7f5468df-4ba7-4c36-a28d-100382997d17) |
 | [Avowed](https://github.com/cdozdil/OptiScaler/wiki/Avowed) |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
 | Baldur’s Gate 3 |  ✔️  | ✅ |  DLSS | **Dx11 game** | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) [🐧2](https://github.com/user-attachments/assets/02f349fa-f3ea-450b-80e4-a8605f5cad22) |
 | [Banishers: Ghosts of New Eden](https://github.com/cdozdil/OptiScaler/wiki/Banishers:-Ghosts-of-New-Eden) |  ✔️  |  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
