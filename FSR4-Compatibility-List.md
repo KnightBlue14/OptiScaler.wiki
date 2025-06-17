@@ -40,11 +40,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **222**  
+> **Working** :muscle: – **223**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **15**
 > 
-> _Last updated – 14 June 2025_
+> _Last updated – 17 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -284,6 +284,7 @@ TEMPLATE FOR NEW ENTRIES
 | Tchia | ✔️ |  | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
 | TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b)  [🐧1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [🐧2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [🐧3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✔️ |  | FSR3, DLSS | May need to enable FSR Non-Linear sRGB Input if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
+| The Alters| ✔️ |  | DLSS | **Officially supported game**. GamePass version not detected by AMD Adrenalin (25.6.2). Enabling FSR3 in-game not detected by Optiscaler. DLSS working. | [1](https://github.com/user-attachments/assets/59b05b0a-d791-40b3-b56c-901f9dd17ead) |
 | The Ascent | ✔️ |  | DLSS | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Chant | ✔️ |  | DLSS | Use DLSS input, FSR2 has some shimmer | [1](https://github.com/user-attachments/assets/b3b9a19b-47c6-4fe5-b8ee-4b6dc7e6bd99)|
 | The Casting of Frank Stone |  | ✅ | DLSS | Use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/ee8be311-c946-4277-a238-88bad866d1d4) |
