@@ -44,7 +44,7 @@
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
-> _Last updated – 17 June 2025_
+> _Last updated – 18 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -319,9 +319,12 @@ TEMPLATE FOR NEW ENTRIES
 | Welcome to ParadiZE| ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
 | Wild Hearts |  ❌  | ✅ | DLSS | FSR4 crashes. Works on Linux with WIP FSR4 support as `winmm.dll` and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | Witchfire |  ✔️  |  | DLSS |   |   |
-| Wo Long – Fallen Dynasty | ❌ | ✅ | DLSS, FSR, XeSS  | Crashes when switching to FSR4. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) |
+| Wo Long – Fallen Dynasty | ❌ | ✅ | DLSS, XeSS  | Works in Windows with latest Experimental build. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) [🪟2 ](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298)| 
 | World War Z |  ❌  |  | FSR2 | Crashes when enable FSR2 in game under Vulkan |   |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when `OptiScaler.dll` is renamed as `winmm.dll`, and launch game from `Client-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+
+
+
 
 
