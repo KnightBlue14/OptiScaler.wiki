@@ -114,7 +114,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Doom: The Dark Ages](https://github.com/cdozdil/OptiScaler/wiki/Doom-The-Dark-Ages) |  ❌  | |  DLSS, FSR, XeSS  | Vulkan  | |
 | Dragon Age: The Veilguard | ❌ | ✅ |  DLSS, FSR2, XeSS  | DLSS/XeSS crashes, FSR2 has broken graphics, For Linux use OptiScaler as `winmm.dll` | [🐧1](https://github.com/user-attachments/assets/eec6cc7b-6c72-404e-8123-51203bb1370e) |
 | Dragon’s Dogma II |  ✔️  | |  FSR3, DLSS  | Set `FGType=nofg`; DLSS input also "works", but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  |
-| [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
+| [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS | On Windows needs experimental build, Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Echoes of Yi – Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Elden Ring |  ✔️  | |   FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
