@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler 0.7.7-pre7
+|OptiScaler_v0.7.7-pre12
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
@@ -10,13 +10,16 @@
 |Win 11 24H2
 
 |**GPU**
-|RX 6900XT
+|RX 9070XT
 
 |**Inputs**
 |DLSS
 
-|**Settings**
-|-
+**Installation**
+|- 1-1-1 in installation. Set to FSR3 in UI.
+
+|**For FSR4**
+|- You need the file OptiScaler.dll found in OptiScaler_20250617_132709.7z for FSR4 to work.
 
 |**FG-Settings**
 |OptiFG, `HUDfix limit` = 1 (might depend on GPU vendor)
@@ -28,5 +31,5 @@
 |Since the latest update merged the unofficial HDR mod, Optiscaler should work fine on its own and OptiFG should also be fixed. Follow above steps for fixing XeSS.
 
 |**Reported By**
-|PhazDelta, TheRazerMD
+|PhazDelta, TheRazerMD, SuperVargen
 |=== 
