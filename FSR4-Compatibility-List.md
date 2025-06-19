@@ -85,6 +85,7 @@ TEMPLATE FOR NEW ENTRIES
 | Bus Simulator 21 |  ✔️  |  | DLSS | Run Dx12 version, copy OptiScaler files, [Fakenvapi](Fakenvapi) and `nvngx_dlss.dll` into `\Bus Simulator 21\BusSimulator21\Binaries\Win64` | [1](https://github.com/user-attachments/assets/95f1e56d-6fe8-446d-ae1f-f030517c826c) |
 | [The Callisto Protocol](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) | ✔️  |  | FSR2 | Check [wiki page](https://github.com/cdozdil/OptiScaler/wiki/The-Callisto-Protocol) for setup | [1](https://github.com/user-attachments/assets/479f7c3c-36fd-432f-a307-b4824f51c8de) [2](https://github.com/user-attachments/assets/6b08618e-ff60-4b1f-998a-13e311a7b33a) |  
 | Capes | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/af1a8338-3772-435f-b0fd-66edf7906af9)|
+| Caravan SandWitch | ✔️ | ✅ | FSR 3.1 | Crashes without Unreal Engine tweaks for FSR3.1 | [🐧](https://github.com/user-attachments/assets/5228d065-4ce0-4772-a95c-6f2eb60d1031) |
 | Car Dealer Simulator | ✔️ | | FSR, DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/5daaf8b5-a20e-4395-b8a3-91051984971d)|
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chorus | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
