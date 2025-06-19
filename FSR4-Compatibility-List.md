@@ -40,11 +40,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **224**  
+> **Working** :muscle: – **225**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
-> _Last updated – 18 June 2025_
+> _Last updated – 19 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -137,6 +137,7 @@ TEMPLATE FOR NEW ENTRIES
 | F.I.S.T Forged in Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. – Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fort Solis |  ✔️  | ✅ |  FSR3, DLSS | **Officially supported game**. Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54), [🐧2](https://github.com/user-attachments/assets/cdf3fc82-b887-4b75-b93a-52b92e3fa5f0) | 
+| Forza Horizon 5 |  ✔️  |  |  DLSS | Needs Fakenvapi and using the [ASI method](https://github.com/cdozdil/OptiScaler/wiki/Forza-Horizon-5), if crashing, try setting `EnableFsr2Inputs=false` in Optiscaler.ini | [1](https://github.com/user-attachments/assets/e4156d14-43c2-4a3d-8b9c-1d0eb21b7a30) |
 | Forza Motorsport |  ✔️  |  |  DLSS | Requires using the latest experimental build, also needs Fakenvapi and setting `EnableFsr2Inputs=false` in Optiscaler.ini | [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54), [2](https://github.com/user-attachments/assets/9811cbba-1f49-484c-9de9-df20c2c09125) [🐧2](https://github.com/user-attachments/assets/cdf3fc82-b887-4b75-b93a-52b92e3fa5f0) |
 | Friday Night at Freddys – Security Beach  | ✔️| | DLSS | DLSS is enabled by default – no option to disable it in game settings | [1](https://github.com/user-attachments/assets/c91a187d-0f45-4901-9c6a-d32ef888e606)|
 | [Frostpunk 2](https://github.com/cdozdil/OptiScaler/wiki/Frostpunk-2) |  ✔️  | |  DLSS, XeSS, FSR  | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini  | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
@@ -273,7 +274,7 @@ TEMPLATE FOR NEW ENTRIES
 | Star Overdrive | | ✅ | DLSS | (demo) | [🐧1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
 | [Star Wars Jedi: Survivor](https://github.com/cdozdil/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  |  | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |  | FSR, DLSS  | **Officially supported game**. Also works for GamePass version with `dxgi.dll` | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
-| [Star Wars Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game** (not supported in the demo). Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
+| [Star Wars Outlaws](https://github.com/cdozdil/OptiScaler/wiki/Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game** (Whitelist not supported in the not updated demo due to FSR3.0 still). Works On Linux With WIP FSR4 Support Using DLSS Inputs (tested on Demo) | [🐧1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
 | Steelrising | ❌ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS, however crashing when trying fsr4. Works on Linux with WIP FSR4 support and DLSS inputs | [🐧1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | **Officially supported game**. Use DLSS input for best results | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
 | [Stellar Blade](https://github.com/cdozdil/OptiScaler/wiki/Stellar-Blade) | ✔️ |  | DLSS, FSR3 | **Officially supported game**, demo also worked fine with Opti FSR4 | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8), [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3), [3](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) |
@@ -281,7 +282,7 @@ TEMPLATE FOR NEW ENTRIES
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, change `Output Sync` from `Query Only` to `Fence` or `Fence with Flush` for better performance  | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  |  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
-| Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force DX12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options "FSR4_UPGRADE=1 %command% -force-d3d12" with GE-Proton-10-4 | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99), [🐧1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
+| Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force DX12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options "FSR4_UPGRADE=1 %command% -force-d3d12" with GE-Proton-10-4 | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99), [2](https://github.com/user-attachments/assets/89d5dc78-ec5d-44ff-998d-9aafbc29a403), [🐧1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
 | Tchia | ✔️ |  | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
 | TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b)  [🐧1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [🐧2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [🐧3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✔️ |  | FSR3, DLSS | May need to enable FSR Non-Linear sRGB Input if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
