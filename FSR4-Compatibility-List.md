@@ -316,8 +316,7 @@ TEMPLATE FOR NEW ENTRIES
 | VOID/BREAKER Demo | ✔️ | ✅ | DLSS | Turn "frame gen" on to see DLSS options, needs spoofing for inputs to work (frame gen doesnt seem to actually turn on, maybe it does on nvidia cards) | [1](https://github.com/user-attachments/assets/3a13d75f-444a-4c34-8cd9-26ccf27eed67) <br>🐧[1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
 | Wanted – Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | **Officially supported game**. OptiScaler crashes when switching to FSR4 |  |
-| Watch Dogs: Legion |  ❌  | ✅ |  DLSS | Works in Windows with latest Experimental build 🧪, Works On Linux With WIP FSR4 Support | 
-[1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e)<br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
+| Watch Dogs: Legion |  ❌  | ✅ |  DLSS | Works in Windows with latest Experimental build 🧪, Works On Linux With WIP FSR4 Support | [1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e)<br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in Dx12 |   |
 | Welcome to ParadiZE| ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
 | Wild Hearts |  ❌  | ✅ | DLSS | FSR4 crashes. Works on Linux with WIP FSR4 support as `winmm.dll` and DLSS inputs | 🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
