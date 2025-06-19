@@ -298,7 +298,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Outer Worlds Spacer Choice Edition | ✔️ | ✅  | FSR2 |   | [🐧1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Sinking City Remastered | ✔️ | ✅ | DLSS, FSR |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b), [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784), [🐧3](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  |  | FSR3  | XeSS & DLSS cause graphics problems  |
-| The Talos Principle: Reawakened |  ✔️  |  | FSR3, DLSS, XeSS  |  | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
+| The Talos Principle: Reawakened |  ✔️  |  | FSR3, DLSS, XeSS  | **Officially supported game** | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
 | The Thaumaturge |  ✔️  |  | DLSS, XeSS | FSR input cause crashing. Requires [Non-Linear sRGB Input](#Image-Quality) or [Non-Linear PQ Input](#Image-Quality) to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | Tiny Tina’s Wonderlands | ✔️ | ✅ | FSR2  |   |  [🐧1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Quest II Playtest |  ✔️  |  |  DLSS  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  |
