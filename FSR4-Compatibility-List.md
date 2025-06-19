@@ -48,7 +48,7 @@
 
 <!--
 TEMPLATE FOR NEW ENTRIES
-| GAME NAME           | ✔️/❌ | ✅/🚫 | DLSS/FSR2/XeSS | Notes go here                | [#](url) |
+| GAME NAME           | ✔️/❌ | ✅/⛔ | DLSS/FSR2/XeSS | Notes go here                | [#](url) |
 -->
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
@@ -178,13 +178,13 @@ TEMPLATE FOR NEW ENTRIES
 | inZOI |  ✔️  | |  DLSS, FSR | **Officially supported game**. Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
 | Jagged Alliance 3 | ❌ | |  DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
-| Judgement | ✔️ | | DLSS | use DLSS input. FSR2.1 and XeSS do not work | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
+| Judgement | ✔️ | | DLSS | Use DLSS input. FSR2.1 and XeSS do not work | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
 | Jump Ship | | ✅ |  DLSS  | **DX11 game**, use FSR3 w/Dx12 | 🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
 | Jurassic Park Evolution 2 | ❌ | |  DLSS | Use [Fakenvapi](Fakenvapi), crashes when FSR4 is selected |
-| Jusant |  ✔️  | |  DLSS  | enable Non-linear sRGB to fix flicker |
+| Jusant |  ✔️  | |  DLSS  | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker |
 | KARMA: The Dark World |  | ✅ |  DLSS |  | 🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
 | Kena: Bridge of Spirits |  ✔️  | |  DLSS |   |
-| Kiborg | ✔️ | |  DLSS | enable Non-linear sRGB to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
+| Kiborg | ✔️ | |  DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
 | Kingdom Come: Deliverance II |  ✔️  | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  |
 | LANESPLIT Demo | | ✅ | DLSS |  | 🐧[1](https://github.com/user-attachments/assets/6a640ef3-6efe-4406-8776-cd0cb0a7ee2b) |
 | Last Train Home | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d4cf79b0-6c58-435e-9ad2-2642c0838b66)|
@@ -262,10 +262,10 @@ TEMPLATE FOR NEW ENTRIES
 | Sifu | ✔️ |  | DLSS | Force Dx12 with `-dx12` launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [Silent Hill 2 (Remake)](https://github.com/cdozdil/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  |  | DLSS | **Officially supported game**. [Non-Linear sRGB Input](#Image-Quality) seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
-| Sons of the Forest |  ❌  | ✅ | DLSS, FSR3 | Game works now when using FSR3.X w/Dx12 On Windows with latest experimental build 🧪, Linux working with FSR3.X w/Dx12 | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535) <br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) |
+| Sons of the Forest |  ❌  | ✅ | DLSS, FSR3 | **Dx11 game**, use FSR3 w/Dx12. On Windows with latest Experimental build 🧪 | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535)<br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) |
 | Soulmask | ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi), need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
-| Soulslinger – Envoy of Death | ✔️ | | DLSS | enable FSR Non-Linear sRGB Input to fix screen flicker issues| [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6)|
-| Soulstice | ✔️ | |  DLSS | Run from shortcut with dx12 launch parameter, reduce antialiasing to get better quality, Graphics turn white with XeSS. | [1](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea)|
+| Soulslinger – Envoy of Death | ✔️ | | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker issues | [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6)|
+| Soulstice | ✔️ |  |  DLSS | Run from shortcut with `-dx12` launch parameter, reduce antialiasing to get better quality. Graphics turn white with XeSS (may need rechecking). | [1](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea)|
 | South of Midnight |  ✔️ | |   DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) |  
 | Spirit of the North 2 | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9)|
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
@@ -282,7 +282,7 @@ TEMPLATE FOR NEW ENTRIES
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  |  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
-| Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force DX12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options "FSR4_UPGRADE=1 %command% -force-d3d12" with GE-Proton-10-4 | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99), [2](https://github.com/user-attachments/assets/89d5dc78-ec5d-44ff-998d-9aafbc29a403) <br>🐧[1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
+| Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force DX12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options `FSR4_UPGRADE=1 %command% -force-d3d12` with GE-Proton-10-4 | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99), [2](https://github.com/user-attachments/assets/89d5dc78-ec5d-44ff-998d-9aafbc29a403) <br>🐧[1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
 | Tchia | ✔️ |  | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
 | TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) <br>🐧[1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✔️ |  | FSR3, DLSS | May need to enable FSR Non-Linear sRGB Input if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
