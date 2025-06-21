@@ -40,11 +40,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **226**  
+> **Working** :muscle: – **227**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
-> _Last updated – 20 June 2025_
+> _Last updated – 21 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -220,6 +220,7 @@ TEMPLATE FOR NEW ENTRIES
 | MYST | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522)|
 | Need for Speed: Unbound |  ❌  | ✅ | DLSS, FSR2, XeSS  |  Freezes or crashes with all inputs (Windows), Linux set dll name to `d3d12.dll` all inputs work | 🐧[1](https://github.com/user-attachments/assets/f99969b9-f98f-42b4-8c65-f1e29bfdfffa) [2](https://github.com/user-attachments/assets/f63d6e8b-c401-4c6c-b435-f704d4161c33) [3](https://github.com/user-attachments/assets/4324b070-d0d6-495c-8f8c-7c777132445e) | 
 | [NINJA GAIDEN 2 Black](https://github.com/cdozdil/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  |  | DLSS, XeSS  | **Officially supported game**. Played Gamepass version with XeSS: place OptiScaler next to `NINJAGAIDEN2BLACK.exe`, not the `wingdk.exe`. Observed flickering in cutscenes, checking [Non-Linear sRGB Input](#Image-Quality) fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
+| Nioh 2 | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12, needs AutoExposure | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
 | Nobody Wants To Die | ✔️ |  | DLSS, FSR3, XeSS |    | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man’s Sky](https://github.com/cdozdil/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
 | No Rest For The Wicked | | ✅ | DLSS | **Dx11 game**, use FSR3 w/Dx12 | 🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
