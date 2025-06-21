@@ -30,5 +30,5 @@ a|
 * After Version 1.9.0.0 + 1.10.0.0 update, the game will now greet you with a UE4 Error message if it detects software or data that's not officially distributed by the developers. Even without spoofing to recognize DLSS inputs, the game will still crash with AMD inputs. (There's a possibility that you may be able to overcome this issue with by using a different DLL.)
 
 |**Reported By**
-|TheRazerMD, and btanis
+|TheRazerMD, and btanis20
 |=== 
