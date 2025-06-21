@@ -22,7 +22,9 @@
 |-
 
 |**Known Issues**
-|FSR2 inputs use hardcoded presets - preset overrides don't work
+a|
+*FSR2 inputs use hardcoded presets - preset overrides don't work
+* After Version 1.9.0.0 + 1.10.0.0 update, the game will now greet you with a UE4 Error message if it detects software or data that's not officially distributed by the developers. Even without spoofing, and using the default AMD/Intel settings, it still crashes. (Possibly, you may be able to overcome this issue with a different DLL, other than the default `dxgi.dll`
 
 |**Notes**
 |FSR2 inputs work, but require using `Fsr2Pattern=true` in `nvngx.ini`
