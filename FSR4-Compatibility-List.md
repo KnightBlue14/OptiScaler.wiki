@@ -40,7 +40,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **227**  
+> **Working** :muscle: – **228**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
@@ -196,6 +196,7 @@ TEMPLATE FOR NEW ENTRIES
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
 | Like A Dragon: Infinite Wealth |  ✔️  |  | DLSS  |   |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | Overlay does not work so will need to set FSR 3.1 in `OptiScaler.ini` |
+| Liminalcore | ✔️ | | DLSS, FSR3 | FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini  | [1](https://github.com/user-attachments/assets/ee1cd8f9-d829-40bf-bb16-01fc871b7e5f)|
 | Loopmancer | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/01626879-c542-4608-87f6-38199a7d23b4)|
 | Lost Judgment |  ✔️  |  | DLSS  |   |
 | Lost Records: Bloom and Rage | ✔️ |  | DLSS | Requires disabling FSR3 inputs, otherwise it crashes – set `Fsr3=false` in `OptiScaler.ini` | [1](https://github.com/user-attachments/assets/0afb7b92-c432-49f6-a58c-3c0295395197)|
