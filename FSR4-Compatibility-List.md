@@ -40,11 +40,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **228**  
+> **Working** :muscle: – **229**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
-> _Last updated – 21 June 2025_
+> _Last updated – 22 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -286,6 +286,7 @@ TEMPLATE FOR NEW ENTRIES
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
 | System Shock (2023) |  ✔️  |  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
 | Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force DX12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options `FSR4_UPGRADE=1 %command% -force-d3d12` with GE-Proton-10-4 | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99), [2](https://github.com/user-attachments/assets/89d5dc78-ec5d-44ff-998d-9aafbc29a403) <br>🐧[1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
+| Tankhead | ✔️ | | DLSS, FSR3, XESS | | [1](https://github.com/user-attachments/assets/7c1260b7-f5e2-4b61-b662-1a693336fd50)|
 | Tchia | ✔️ |  | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
 | TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) <br>🐧[1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✔️ |  | FSR3, DLSS | May need to enable FSR Non-Linear sRGB Input if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
