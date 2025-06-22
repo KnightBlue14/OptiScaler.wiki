@@ -40,7 +40,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **230**  
+> **Working** :muscle: – **231**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
@@ -246,6 +246,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Resident Evil 4](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](https://github.com/cdozdil/OptiScaler/wiki/Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
 | [Returnal](https://github.com/cdozdil/OptiScaler/wiki/Returnal) |  ✔️  | |  XeSS, DLSS  | [Non-Linear sRGB Input](#Image-Quality) seems to work best | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
 | Revenge of the Savage Planet | ✔️ | | DLSS, XeSS, FSR | FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) |
+| Ripout | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f9170478-767c-4067-98d6-ab2c5bd11f48) |
 | [Rise of the Ronin](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Ronin) |  ❌  | ✅ | DLSS | On Windows needs experimental build 🧪, Had to use [Fakenvapi](Fakenvapi) to show DLSS and had to enable [Nukem’s](Nukem's-dlssg‐to‐fsr3) to enable OptiScaler menu | [1](https://github.com/user-attachments/assets/697c63c3-532c-4f12-870d-4a92421dacbe) [2](https://github.com/user-attachments/assets/73bfbb9b-74ef-4180-9fd9-5eebd3dfbb5b) [3](https://github.com/user-attachments/assets/4ea5e889-f409-4a8e-abfe-70627053cf9c) <br>🐧[1](https://github.com/user-attachments/assets/c17c1478-4b5d-4f91-bdea-8e0b34dc9433) |
 | [Rise of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Tomb-Raider) | ✔️ | ✅ | DLSS | [Non-Linear sRGB Input](#Image-Quality) seems to look the best, Needs `EnableSignatureOverride.reg` For DLSS,  For Linux run `protontricks -c 'regedit /S "PATH/TO/EnableSignatureOverride.reg"' 391220` (For Steam Ver) | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) <br>🐧[1](https://github.com/user-attachments/assets/4d7b2b0d-6205-451a-b511-d0621f13d7a3) |
 | Riven | ✔️ |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) |
