@@ -25,8 +25,7 @@
 |XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in nvngx.ini) 
 
 |**Notes**
-a|
-* OptiFG works, but there's ghosting around the HUD while panning the camera. If you toggle on `FG HUD Fix` and leave it in the default +1 value, then it will mitigate this issue
+|OptiFG works, but there's ghosting around the HUD while panning the camera. If you toggle on `FG HUD Fix` and leave it in the default +1 value, then it will mitigate this issue
 
 |**Reported By**
 |FakeMichau & btanis20
