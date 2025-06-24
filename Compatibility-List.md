@@ -139,7 +139,8 @@
 ## V
 
 ## W
-[Way of the Hunter](Way-of-the-Hunter)
+[Way of the Hunter](Way-of-the-Hunter)   
+[Wild Hearts](Wild-Hearts)   
 
 ## X
 
