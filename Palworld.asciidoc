@@ -27,7 +27,6 @@
 |**Notes**
 a|
 * OptiFG works, but there's ghosting around the HUD while panning the camera. If you toggle on `FG HUD Fix` and leave it in the default +1 value, then it will mitigate this issue
-* To access DLSS, you'll need both `fakenvapi`, and `nvapi64.dll` when setting up Optiscaler in the Win64 folder
 
 |**Reported By**
 |FakeMichau & btanis20
