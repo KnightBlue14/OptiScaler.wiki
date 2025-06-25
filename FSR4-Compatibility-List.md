@@ -50,7 +50,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **236**  
+> **Working** :muscle: – **237**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
@@ -268,6 +268,7 @@ TEMPLATE FOR NEW ENTRIES
 | Sackboy – A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to Enable [Non-Linear sRGB Input](#Image-Quality). **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Satisfactory | ✔️ | ✅ | FSR3, DLSS, XeSS | Use Dx12 | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) <br>🐧[1](https://github.com/user-attachments/assets/93cffe3c-61b6-4937-83b6-acce739d50bd) [2](https://github.com/user-attachments/assets/d2c576a2-c76a-4515-9042-4d8f2c65454c) [3](https://github.com/user-attachments/assets/ac7335d5-e903-43c5-ab1f-b79e755e7c60) |
+| Season - A Letter to the Future | ✔️ | | DLSS | launch with -dx12 parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672)|
 | Sengoku Dynasty | ✔️ |  |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
 | [Senua’s Saga: Hellblade 2](https://github.com/cdozdil/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  |  | DLSS, FSR3  | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
 | Severed Steel | ✔️ |   | DLSS | Run Dx12 (With RTX) version |  
@@ -329,7 +330,7 @@ TEMPLATE FOR NEW ENTRIES
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Trepang2 | ✔️ |  | DLSS | Recommended to use `-dx12` as launch command to force DX12. Game has a tendency to revert preset to Performance on every boot, despite the preset set in Video Settings (can check in Opti Overlay), in that case it's enough to swap the preset back and forth | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e) [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
 | Turbo Sloths | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/d45faad1-f2a7-44db-a688-e4ebbc32cce4)|
-| Twin Stones - The Journey of Bukka | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
+| Twin Stones - The Journey of Bukka | ✔️ | | DLSS | launch with -dx12 paramter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
 | Uncharted: Legacy of Thieves Collection |  ✔️  | |  DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
 | Until Dawn | ✔️ | | DLSS | enable Non-Linear sRGB Input to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless Fsr3=false is set in Optiscaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
