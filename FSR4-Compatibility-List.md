@@ -321,7 +321,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Talos Principle: Reawakened |  ✔️  |  | FSR3, DLSS, XeSS  | **Officially supported game** | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
 | [The Talos Principle 2](https://github.com/cdozdil/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  |  | FSR3  | XeSS & DLSS cause graphics problems  |
 | The Thaumaturge |  ✔️  |  | DLSS, XeSS | FSR input cause crashing. Requires [Non-Linear sRGB Input](#Image-Quality) or [Non-Linear PQ Input](#Image-Quality) to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
-| The Witcher 3 Next Gen |  ✔️  |  | XeSS |  | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c)  |
+| The Witcher 3 Next Gen |  ✔️  |  | DLSS, XeSS | DLSS-FG working very well also | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c) [2](https://github.com/user-attachments/assets/dde66cbf-a54f-46d0-9a78-05908dfe7803) |
 | Tiny Tina’s Wonderlands | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Quest II Playtest |  ✔️  |  |  DLSS  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  |
 | Tokyo Xtreme Racer |  ✔️  | |  DLSS  |   |
