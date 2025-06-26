@@ -50,7 +50,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **240**  
+> **Working** :muscle: – **241**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
@@ -246,6 +246,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Path of Exile 2](https://github.com/cdozdil/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
+| Raji - An Ancient Epic | ✔️ | | Use DLSS. FSR input not detected | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
 | [Red Dead Redemption](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  |  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
 | [Red Dead Redemption 2](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  |  | DLSS |  Use Dx12 & [Fakenvapi](Fakenvapi).Recommended turning off NV Reflex as it causes stutters | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
