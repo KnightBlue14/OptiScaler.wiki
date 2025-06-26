@@ -207,7 +207,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Lies of P](https://github.com/cdozdil/OptiScaler/wiki/Lies-of-P) |  ✔️  |  | DLSS, FSR3  | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). Tested on patch 1.8.0.0.  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
 | Like A Dragon: Infinite Wealth |  ✔️  |  | DLSS  |   |
-| Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | Overlay does not work so will need to set FSR 3.1 in `OptiScaler.ini` |
+| Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/e12d4159-c65c-48d0-b57f-6349fda85ffc) |
 | Liminalcore | ✔️ | | DLSS, FSR3 | FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini  | [1](https://github.com/user-attachments/assets/ee1cd8f9-d829-40bf-bb16-01fc871b7e5f)|
 | Loopmancer | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/01626879-c542-4608-87f6-38199a7d23b4)|
 | Lost Judgment |  ✔️  |  | DLSS  |   |
