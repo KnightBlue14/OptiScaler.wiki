@@ -50,7 +50,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **241**  
+> **Working** :muscle: – **242**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
@@ -129,6 +129,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Dying Light 2](https://github.com/cdozdil/OptiScaler/wiki/Dying-Light-2)  |  ❌  | ✅ |  DLSS, XeSS | On Windows needs experimental build 🧪, Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
 | Echoes of Yi – Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
+| Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) |
 | Elden Ring |  ✔️  | |   FSR3  |  Use ERSS mod as basis for Upscaling and FG  |
 | Empire of the Ants|  ✔️  | |   DLSS |  Copy files into `.\Empire of the Ants\Empire\Binaries\Win64\`  |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
@@ -246,7 +247,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Path of Exile 2](https://github.com/cdozdil/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
-| Raji - An Ancient Epic | ✔️ | | Use DLSS. FSR input not detected | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
+| Raji - An Ancient Epic | ✔️ | | DLSS |Use DLSS. FSR input not detected | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
 | [Red Dead Redemption](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  |  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
 | [Red Dead Redemption 2](https://github.com/cdozdil/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  |  | DLSS |  Use Dx12 & [Fakenvapi](Fakenvapi).Recommended turning off NV Reflex as it causes stutters | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3)  |
