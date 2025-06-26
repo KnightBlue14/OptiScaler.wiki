@@ -50,7 +50,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **237**  
+> **Working** :muscle: – **238**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
@@ -346,6 +346,7 @@ TEMPLATE FOR NEW ENTRIES
 | Witchfire |  ✔️  |  | DLSS |   |   |
 | Wo Long – Fallen Dynasty | ❌ | ✅ | DLSS, XeSS  | Works in Windows with latest Experimental build 🧪. Works on Linux with WIP FSR4 support and DLSS inputs | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | World War Z |  ❌  |  | FSR2 | Crashes when enable FSR2 in game under Vulkan |   |
+| WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is needed | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when `OptiScaler.dll` is renamed as `winmm.dll`, and launch game from `Client-Win64-Shipping.exe` | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 
