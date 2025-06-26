@@ -50,11 +50,11 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **238**  
+> **Working** :muscle: – **240**  
 > **Not working** :skull: – **31**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **16**
 > 
-> _Last updated – 25 June 2025_
+> _Last updated – 26 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -189,7 +189,7 @@ TEMPLATE FOR NEW ENTRIES
 | Industria | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
 | Into the Dead: Our Darkest Days |  ✔️  | |  DLSS | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | inZOI |  ✔️  | |  DLSS, FSR | **Officially supported game**. Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
-| Jagged Alliance 3 | ❌ | |  DLSS, XeSS | Crashes when FSR4 is selected or defaulted to via .ini |
+| Jagged Alliance 3 | ✔️ | |  DLSS, XeSS | Works with latest builds | [1](https://github.com/user-attachments/assets/7f082810-9f49-4bf2-956a-db825ef6d551), [2](https://github.com/user-attachments/assets/b7fa0722-5095-4d9d-afe3-517a123d0c27)   |
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Judgement | ✔️ | | DLSS | Use DLSS input. FSR2.1 and XeSS do not work | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
 | Jump Ship | | ✅ |  DLSS  | **DX11 game**, use FSR3 w/Dx12 | 🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
@@ -263,7 +263,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Rise of the Ronin](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Ronin) |  ❌  | ✅ | DLSS | On Windows needs experimental build 🧪, Had to use [Fakenvapi](Fakenvapi) to show DLSS and had to enable [Nukem’s](Nukem's-dlssg‐to‐fsr3) to enable OptiScaler menu | [1](https://github.com/user-attachments/assets/697c63c3-532c-4f12-870d-4a92421dacbe) [2](https://github.com/user-attachments/assets/73bfbb9b-74ef-4180-9fd9-5eebd3dfbb5b) [3](https://github.com/user-attachments/assets/4ea5e889-f409-4a8e-abfe-70627053cf9c) <br>🐧[1](https://github.com/user-attachments/assets/c17c1478-4b5d-4f91-bdea-8e0b34dc9433) |
 | [Rise of the Tomb Raider](https://github.com/cdozdil/OptiScaler/wiki/Rise-of-the-Tomb-Raider) | ✔️ | ✅ | DLSS | [Non-Linear sRGB Input](#Image-Quality) seems to look the best, Needs `EnableSignatureOverride.reg` For DLSS,  For Linux run `protontricks -c 'regedit /S "PATH/TO/EnableSignatureOverride.reg"' 391220` (For Steam Ver) | [1](https://github.com/user-attachments/assets/81038153-0b77-4515-9401-a7501c6faaac) <br>🐧[1](https://github.com/user-attachments/assets/4d7b2b0d-6205-451a-b511-d0621f13d7a3) |
 | Riven | ✔️ |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) |
-| Roadcraft |  | ✅ | DLSS | **Officially supported game**. Use DLSS inputs. Using FSR crashes the game as it gets to the main menu. Works for AMD if spoofed. | [1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
+| Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game**. Requires using latest build for FSR inputs to work. | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) 🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
 | [RoboCop: Rogue City](https://github.com/cdozdil/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  |  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | Sackboy – A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to Enable [Non-Linear sRGB Input](#Image-Quality). **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
