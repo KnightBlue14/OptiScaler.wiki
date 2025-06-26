@@ -338,7 +338,7 @@ TEMPLATE FOR NEW ENTRIES
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in `OptiScaler.ini` |   |
 | VOID/BREAKER Demo | ✔️ | ✅ | DLSS | Turn "frame gen" on to see DLSS options, needs spoofing for inputs to work (frame gen doesnt seem to actually turn on, maybe it does on nvidia cards) | [1](https://github.com/user-attachments/assets/3a13d75f-444a-4c34-8cd9-26ccf27eed67) <br>🐧[1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
 | Wanted – Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
-| Warhammer 40,000: Darktide |  ❌  |  | FSR, DLSS, XeSS | **Officially supported game**. OptiScaler crashes when switching to FSR4 |  |
+| Warhammer 40,000: Darktide | ❌ |  | FSR3, DLSS, XeSS | **Officially supported game**. On Windows needs experimental build 🧪 | [1](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [2](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) [3](https://github.com/user-attachments/assets/fd780d3a-8334-4efd-aba3-5faaa65c95b1) |
 | Watch Dogs: Legion |  ❌  | ✅ |  DLSS | Works in Windows with latest Experimental build 🧪, Works On Linux With WIP FSR4 Support | [1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e)<br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in Dx12 |   |
 | Welcome to ParadiZE| ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
