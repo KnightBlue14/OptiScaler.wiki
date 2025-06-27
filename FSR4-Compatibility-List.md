@@ -13,7 +13,7 @@
 > 
 > * While the new stable build is taking a while to get released, everyone can try the testing builds (mentioned as Experimental in the table)  
 > * Test builds have improved FSR4 support and pretty much fixed all the non-working games (excluding Vulkan and anti-cheat enabled games ofc).  
-> * Found under `Actions - Build` segment, or just click the link here - [Test builds](https://github.com/optiscaler/OptiScaler/actions/workflows/just_build.yml)  
+> * Found under `Actions - Build` segment, or just click here - [Test builds](https://github.com/optiscaler/OptiScaler/actions/workflows/just_build.yml) - _requires being **logged-in** to access the downloads_  
 
 ### FSR4 DLL Autolocating
 > [!NOTE]
@@ -119,7 +119,7 @@ TEMPLATE FOR NEW ENTRIES
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Chorus | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
 | Cities Skylines II |  ✔️  |  | DLSS  |  Crashes with default DX11. Launch with `-force-d3d12` parameter, requires checking if everything is properly rendering due to Unity engine  |  
-| [Clair Obscur: Expedition 33](https://github.com/cdozdil/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS , XeSS | DLSS inputs may have flicker issues on certain presets, use XeSS inputs instead, If you are using OptiFG and experiencing crashes, you may need to disable Reflex (can be done with [Fakenvapi](Fakenvapi)). Running fullscreen instead of borderless windowed may help with crashing as well. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
+| [Clair Obscur: Expedition 33](https://github.com/cdozdil/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS , XeSS | DLSS inputs may have flicker issues on certain presets, XeSS inputs should work better (requires newer than Pre9 build). Running fullscreen instead of borderless windowed may help with crashing as well. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos – Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661)|
 | [Control](https://github.com/cdozdil/OptiScaler/wiki/Control-Ultimate-Edition)  |  ✔️  | ✅ | DLSS | On Windows needs experimental build 🧪 | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
