@@ -25,7 +25,7 @@
 > [!NOTE]
 > Setup guide is for https://github.com/Etaash-mathamsetty/Proton/releases  
 > * Grab release Proton-EM 10.0-23 or newer
-> * Extract the proton into `~/.local/share/Steam/Compatibility.d/`, then either set this proton globally in steam as default or manually set game to use it
+> * Extract the proton into `~/.local/share/steam/compatibilitytools.d/`, then either set this proton globally in steam as default or manually set game to use it
 > * Set `PROTON_FSR4_UPGRADE=1` and if on RDNA3 also set `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround` in steam launch options
 > * Make sure to be on latest mesa git
 > * Setup OptiScaler as usual, and all should work :)
