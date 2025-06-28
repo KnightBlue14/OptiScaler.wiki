@@ -20,10 +20,10 @@
 VulkanExtensionSpoofing=true
 
 |**FG-Settings**
-|-
+|no FG since its Vulkan
 
 |**Known Issues**
-|no FG since its Vulkan
+|no menu
 
 |**Notes**
 |Updating RTX Remix improves performance a little, doesn't affect optiscaler.
