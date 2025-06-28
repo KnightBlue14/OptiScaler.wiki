@@ -23,8 +23,7 @@ VulkanExtensionSpoofing=true
 |-
 
 |**Known Issues**
-|Can't get FG to show up.
-Menu overlay doesn't show.
+|no FG since its Vulkan
 
 |**Notes**
 |Updating RTX Remix improves performance a little, doesn't affect optiscaler.
