@@ -15,7 +15,7 @@
 ---
 
 > [!TIP]
-> **0.** Before starting with OptiFG, please check the [OptiFG HUDfix incompatible games list](https://github.com/cdozdil/OptiScaler/wiki/Hudfix-incompatible) where OptiFG won't work properly without HUD ghosting.
+> **0.** Before starting with OptiFG, please check the [OptiFG HUDfix incompatible games list](https://github.com/optiscaler/OptiScaler/wiki/Hudfix-incompatible) where OptiFG won't work properly without HUD ghosting.
 
 **1.** To enable **OptiFG**, set `FGType=optifg` in `Optiscaler.ini`  
   
