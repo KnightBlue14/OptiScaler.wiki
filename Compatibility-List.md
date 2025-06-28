@@ -5,7 +5,7 @@
 > The list below includes tested games and configuration options shared by our community members.
 
 > [!TIP]
-> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
 > [!NOTE]
 > For compatibility of Nukem's dlssg-to-fsr3, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
