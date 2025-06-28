@@ -66,13 +66,13 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **264**  
-> **Not working** :skull: – **11**  
+> **Working** :muscle: – **265**  
+> **Not working** :skull: – **10**  
 > &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **1**
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 27 June 2025_
+> _Last updated – 28 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -363,7 +363,7 @@ TEMPLATE FOR NEW ENTRIES
 | Watch Dogs: Legion |  ✔️  | ✅ |  DLSS | Works in Windows with latest Experimental build 🧪 | [1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e)<br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
 | [Way of the Hunter](https://github.com/cdozdil/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in Dx12 |   |
 | Welcome to ParadiZE| ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
-| Wild Hearts |  ❌  | ✅ | DLSS | FSR4 crashes. Works on Linux with WIP FSR4 support as `winmm.dll` and DLSS inputs | 🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
+| Wild Hearts |  ✔️  | ✅ | DLSS | Works in Windows with latest Experimental build 🧪. Works on Linux with WIP FSR4 support as `winmm.dll` and DLSS inputs | [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68)<br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | Witchfire |  ✔️  |  | DLSS |   |   |
 | Wo Long – Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | Works in Windows with latest Experimental build 🧪. | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
