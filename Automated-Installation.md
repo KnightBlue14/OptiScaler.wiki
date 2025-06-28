@@ -1,5 +1,5 @@
 > [!CAUTION]
-> ***0. Download the latest build of Optiscaler [from here](https://github.com/cdozdil/OptiScaler/releases/latest).***  
+> ***0. Download the latest build of Optiscaler [from here](https://github.com/optiscaler/OptiScaler/releases/latest).***  
 >
 > ![image](https://github.com/user-attachments/assets/bdd6bc63-1729-4d53-872a-1ca482859a81)
 
@@ -22,21 +22,21 @@
 _For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._  
 
 > [!TIP]
-> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
 ---
 
 > [!CAUTION]
 > ### If you need **Nukem** or **Fakenvapi**, now check their respective pages:
-> * [**NukemFG mod**](https://github.com/cdozdil/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
-> * [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+> * [**NukemFG mod**](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
+> * [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
 ---
 
 > [!NOTE]
 > Pressing **`Insert`** should open the Optiscaler **Overlay** in-game with all of the options (`ShortcutKey=` can be changed in the config file). Pressing **`Page Up`** shows the performance stats overlay in the top left, and can be cycled between different modes with **`Page Down`**.
 
-For more info, please check [Readme - How it works?](https://github.com/cdozdil/OptiScaler?tab=readme-ov-file#how-it-works)  
+For more info, please check [Readme - How it works?](https://github.com/optiscaler/OptiScaler?tab=readme-ov-file#how-it-works)  
 
 ---
 > [!TIP]
