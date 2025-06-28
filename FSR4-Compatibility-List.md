@@ -70,7 +70,6 @@
 > [!TIP]  
 > **Working** :muscle: – **265**  
 > **Not working** :skull: – **10**  
-> &nbsp;&nbsp;&nbsp;&nbsp;**of which work on Linux** :penguin: - **1**
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
