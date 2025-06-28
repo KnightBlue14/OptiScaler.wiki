@@ -22,7 +22,7 @@
 |`FGType=Nukems` with Nukem's `dlssg-to-fsr3` v0.122
 
 |**Known Issues**
-|In order to fix FSR2 inputs crashing add `r.FidelityFX.FSR2.UseNativeDX12=1` to game's `Engine.ini` config file (check https://github.com/cdozdil/OptiScaler/wiki/Unreal-Engine-Tweaks[Unreal Engine wiki entry], and PCGW for config files' location)
+|In order to fix FSR2 inputs crashing add `r.FidelityFX.FSR2.UseNativeDX12=1` to game's `Engine.ini` config file (check https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks[Unreal Engine wiki entry], and PCGW for config files' location)
 
 |**Notes**
 |-
