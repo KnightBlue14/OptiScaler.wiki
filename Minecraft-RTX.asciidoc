@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre7_20250325 specifically added Overlay fixes - https://github.com/cdozdil/OptiScaler/actions/runs/14051550086[Link]
+|Latest
 
 |**Filename**
 |`dxgi.dll`, `d3d12.dll`
