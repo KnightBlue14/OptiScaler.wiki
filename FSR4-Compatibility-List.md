@@ -47,7 +47,7 @@
 > **If you have image quality issues, please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
 >
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
-> RDNA3 on Linux will have broken visuals unless this command is set: DXIL_SPIRV_CONFIG=wmma_rdna3_workaround
+> * RDNA3 on Linux will have broken visuals unless this command is set: DXIL_SPIRV_CONFIG=wmma_rdna3_workaround
 
 ### Weird black artifacts with FSR4.0.1 in some games
 > [!NOTE]  
