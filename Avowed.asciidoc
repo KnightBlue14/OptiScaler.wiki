@@ -26,7 +26,7 @@ a|
 * Slight ghosting on weapons seems to be a lingering effect, not related to Nukems mod; 
 * To fix FSR3 inputs from crashing, add `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file (check screenshot below, _%LOCALAPPDATA%\Alabama\Saved\Config\Windows_ or _WinGDK_) (might crash on switch to 3rd person perspective)
 * GamePass users might have to delete the Config folder to reset settings if not working after everything
-* For fixing UW issues where upscaler context breaks in cutscenes/dialogues, check https://github.com/cdozdil/OptiScaler/issues/332#issuecomment-2940618823[link]
+* For fixing UW issues where upscaler context breaks in cutscenes/dialogues, check https://github.com/optiscaler/OptiScaler/issues/332#issuecomment-2940618823[link]
 
 |**Notes**
 |Haven't seen any issues after hours of playing. Framegen works well.
