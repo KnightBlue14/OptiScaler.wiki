@@ -11,9 +11,9 @@
 > [!TIP]
 > **TEST EXPERIMENTAL BUILDS**
 > 
-> * While the new stable build is taking a while to get released, everyone can try the testing builds (mentioned as Experimental in the table)  
+> * While the new stable build is taking a while to get released, everyone can try the nightly test builds (mentioned as Experimental in the table)  
 > * Test builds have improved FSR4 support and pretty much fixed all the non-working games (excluding Vulkan and anti-cheat enabled games ofc).  
-> * Found under `Actions - Build` segment, or just click here - [Test builds](https://github.com/optiscaler/OptiScaler/actions/workflows/just_build.yml) - _requires being **logged-in** to access the downloads_  
+> * Can try it here - [**Nightly builds**](https://github.com/optiscaler/OptiScaler/releases/tag/nightly)  
 
 ### FSR4 DLL Autolocating
 > [!NOTE]
@@ -47,7 +47,7 @@
 > **If you have image quality issues, please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
 >
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
-> * RDNA3 on Linux will have broken visuals unless this command is set: DXIL_SPIRV_CONFIG=wmma_rdna3_workaround
+> * **RDNA3 on Linux** will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`
 
 ### Weird black artifacts with FSR4.0.1 in some games
 > [!NOTE]  
