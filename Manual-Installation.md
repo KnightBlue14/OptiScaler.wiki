@@ -1,5 +1,5 @@
 > [!CAUTION]
-> ***0. Download the latest build of Optiscaler [from here](https://github.com/cdozdil/OptiScaler/releases/latest).***  
+> ***0. Download the latest build of Optiscaler [from here](https://github.com/optiscaler/OptiScaler/releases/latest).***  
 >
 > ![image](https://github.com/user-attachments/assets/bdd6bc63-1729-4d53-872a-1ca482859a81)
 
@@ -9,7 +9,7 @@
 > [!NOTE]
 > Pressing **`Insert`** should open the Optiscaler **Overlay** in-game with all of the options (`ShortcutKey=` can be changed in the config file). Pressing **`Page Up`** shows the performance stats overlay in the top left, and can be cycled between different modes with **`Page Down`**.
 
-For more info, please check [Readme - How it works?](https://github.com/cdozdil/OptiScaler?tab=readme-ov-file#how-it-works)  
+For more info, please check [Readme - How it works?](https://github.com/optiscaler/OptiScaler?tab=readme-ov-file#how-it-works)  
 
 
 ## <img src="https://github.com/user-attachments/assets/09ef68f2-34f0-41ce-8065-66c87c51f7cb" width="200" />
@@ -46,14 +46,14 @@ For more info, please check [Readme - How it works?](https://github.com/cdozdil/
 **3b.** **OR** download `nvngx_dlss.dll` from e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64) if you don't want to search, rename it to `nvngx.dll` and put it beside Optiscaler   
 
 > [!TIP]
-> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+> If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
 ---
 
 > [!CAUTION]
 > ### If you need **Nukem** or **Fakenvapi**, now check their respective pages:
-> * [**NukemFG mod**](https://github.com/cdozdil/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
-> * [**Fakenvapi**](https://github.com/cdozdil/OptiScaler/wiki/Fakenvapi)
+> * [**NukemFG mod**](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
+> * [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
 ---
 > [!TIP]
