@@ -264,7 +264,7 @@ TEMPLATE FOR NEW ENTRIES
 |Outcast: A New Beginning |  ✔️ |  | DLSS | Run game with `-dx12` launch option,  Copy files into `.\Outcast – A New Beginning\O2\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | Outpost – Infinity Siege |  ✔️  |  | FSR3 | DLSS and XeSS cause artifacting | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
 | Pacific Drive |  ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi) |
-| [Palworld](https://github.com/optiscaler/OptiScaler/wiki/Palworld) | ✔️ |  | DLSS | Need to force Dx12 to not get jitter artifacts | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) |
+| [Palworld](https://github.com/optiscaler/OptiScaler/wiki/Palworld) | ✔️ | ✅ | DLSS | Need to force Dx12 to not get jitter artifacts, Linux needs dx12 or it will crash on intro screen | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) 🐧[1](https://github.com/user-attachments/assets/d36bf709-065c-4dae-811b-aace2408991e) |
 | Party Animals |  ❌  |  |   |   |
 | [Path of Exile 2](https://github.com/optiscaler/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
