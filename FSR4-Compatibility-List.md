@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **274**  
+> **Working** :muscle: – **275**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -91,6 +91,7 @@ TEMPLATE FOR NEW ENTRIES
 | Alan Wake Remastered | ✔️ | ✅ | DLSS | Game suffers from blacks screens and vertex explosions on AMD Zen3 and newer CPUs, it's fine on Intel. IT IS NOT an Optiscaler problem | [1](https://github.com/user-attachments/assets/bbb496ec-fcee-494e-b9b9-68b053495696) |
 | [Alan Wake 2](https://github.com/optiscaler/OptiScaler/wiki/Alan-Wake-II) |  ✔️ | | DLSS | **Newer Experimental builds** no longer need Nukem enabled first for FSR4 to work, **only Opti + Fakenvapi needed**; Win 10 crashes fixed with `FsrAgilitySDKUpgrade=true`; older builds - FSR4 requires first enabled DLSS-FG (Nukem mod) before switch, requires [Fakenvapi](Fakenvapi) and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG mod (set `FGType=nukems` in `OptiScaler.ini`, in-game **DLSS FG enabled**) | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Alone in the Dark |  ✔️   |  | DLSS  | Launch executable with [-dx12 launch](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b) option, Opti does not enable FSR4 until DLSS mode is changed and applied in game setting | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
+| Ambulance Life - A Paramedic Simulator | ✔️ | | DLSS, XESS | | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil |  ✔️  |  | DLSS |   |  
 | [A Plague Tale: Requiem](https://github.com/optiscaler/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | ✅ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | A Quiet Place: The Road Ahead |  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
