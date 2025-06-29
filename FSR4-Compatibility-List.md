@@ -83,7 +83,7 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
-| 7 Days To Die | ✔️ | | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5) |
+| 7 Days To Die | ✔️ | | DLSS | **Dx11 game**, use FSR3 w/Dx12, also make sure **EAC** is disabled | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5) |
 | Achilles – Legends Untold | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
 | AI Limit | ✔️ | | DLSS | Working with Experimental build. select DLAA in game settings. There is no ingame option to change upscaling factor but can be changed in Optiscaler | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
