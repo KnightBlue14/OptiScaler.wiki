@@ -69,12 +69,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **266**  
+> **Working** :muscle: – **268**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 28 June 2025_
+> _Last updated – 29 June 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -87,7 +87,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
 | AI Limit | ✔️ | | DLSS | Working with Experimental build. select DLAA in game settings. There is no ingame option to change upscaling factor but can be changed in Optiscaler | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
 | Akimbot | ✔️ |  | DLSS | Both TAA and DLSS must be enabled in game settings | [1](https://github.com/user-attachments/assets/66920e67-7064-49f1-9254-0c7d2c67e1d1)|
-| Alan Wake Remastered | | | DLSS | Injecting FSR 3.1 / XeSS via DLSS inputs works. Didn't test FSR4, probably works. Game will have blacks screens and vertex explosions on AMD Zen3 and newer CPUs, IT IS NOT an Optiscaler problem | |
+| Alan Wake Remastered | ✔️ | | DLSS | Injecting FSR 3.1 / XeSS via DLSS inputs works. Didn't test FSR4, probably works. Game will have blacks screens and vertex explosions on AMD Zen3 and newer CPUs, IT IS NOT an Optiscaler problem | |
 | [Alan Wake 2](https://github.com/optiscaler/OptiScaler/wiki/Alan-Wake-II) |  ✔️ | | DLSS | **Newer Experimental builds** no longer need Nukem enabled first for FSR4 to work, **only Opti + Fakenvapi needed**; Win 10 crashes fixed with `FsrAgilitySDKUpgrade=true`; older builds - FSR4 requires first enabled DLSS-FG (Nukem mod) before switch, requires [Fakenvapi](Fakenvapi) and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG mod (set `FGType=nukems` in `OptiScaler.ini`, in-game **DLSS FG enabled**) | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
 | Alone in the Dark |  ✔️   |  | DLSS  | Launch executable with [-dx12 launch](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b) option, Opti does not enable FSR4 until DLSS mode is changed and applied in game setting | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
 | Amid Evil |  ✔️  |  | DLSS |   |  
@@ -269,6 +269,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Path of Exile 2](https://github.com/optiscaler/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
+| Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji - An Ancient Epic | ✔️ | | DLSS |Use DLSS. FSR input not detected | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
 | [Red Dead Redemption](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  |  | DLSS  |  Use [Fakenvapi](Fakenvapi) |
