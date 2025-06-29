@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **272**  
+> **Working** :muscle: – **273**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -321,7 +321,7 @@ TEMPLATE FOR NEW ENTRIES
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | **Officially supported game**. Use DLSS input for best results | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
 | Steelrising | ✔️ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS. Works in Windows with latest Experimental build 🧪, [Non-Linear sRGB Input](#Image-Quality) required to avoid ghosting. | [1](https://github.com/user-attachments/assets/fc1eb79e-dd09-487d-b0b6-d1374777f78c)<br>🐧[1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | [Stellar Blade](https://github.com/optiscaler/OptiScaler/wiki/Stellar-Blade) | ✔️ |  | DLSS, FSR3 | **Officially supported game**, demo also worked fine with Opti FSR4 | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8) [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3) [3](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) |
-| Still Wakes the Deep | | ✅ | DLSS | Recently patched with updated DLSS, XeSS 2 and FSR 3.1.4. Needs testing, FSR 4 is probably natively supported | 🐧[1](https://github.com/user-attachments/assets/0a2379cd-c491-42b1-96cc-69b6fa7744f9) |
+| Still Wakes the Deep | ✔️ | ✅ | FSR3, DLSS, XeSS | Recently patched with updated DLSS, XeSS 2 and FSR 3.1.4. FSR4 not whitelisted yet. | [1](https://github.com/user-attachments/assets/17b3788d-726d-4cca-8b7f-8b5ff3f023ff) 🐧[2](https://github.com/user-attachments/assets/0a2379cd-c491-42b1-96cc-69b6fa7744f9) |
 | Suicide Squad: Kill the Justice League | | | DLSS, FSR | EAC game in both single player and multiplayer - works with EAC bypass - tested FSR 3.0/3.1/XeSS, LukeFz FG injection some time ago, OptiFG probably works | |
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
