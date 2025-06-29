@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **275**  
+> **Working** :muscle: – **276**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -220,7 +220,7 @@ TEMPLATE FOR NEW ENTRIES
 | Jump Ship | | ✅ |  DLSS  | **DX11 game**, use FSR3 w/Dx12 | 🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
 | Jurassic World Evolution 2 | ✔️ | |  DLSS | Use [Fakenvapi](Fakenvapi), Works with latest Experimental build | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
 | Jusant |  ✔️  | |  DLSS  | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker |
-| KARMA: The Dark World |  | ✅ |  DLSS |  | 🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
+| KARMA: The Dark World | ✔️ | ✅ |  FSR3, DLSS, XESS |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  🐧[2](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
 | Kena: Bridge of Spirits |  ✔️  | |  DLSS |   |
 | Kiborg | ✔️ | |  DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
 | Kingdom Come: Deliverance II |  ✔️  | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  |
