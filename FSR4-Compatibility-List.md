@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **280**  
+> **Working** :muscle: – **281**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -340,7 +340,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Ascent | ✔️ |  | DLSS | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/060f0657-5c45-4cc3-a379-386b39b464a9) |
 | The Axis Unseen | ✔️ | | DLSS, FSR3, XESS | | [1](https://github.com/user-attachments/assets/d2d848fc-9af0-4b5a-ae22-a268b02308a8) |
 | The Chant | ✔️ |  | DLSS | Use DLSS input, FSR2 has some shimmer | [1](https://github.com/user-attachments/assets/b3b9a19b-47c6-4fe5-b8ee-4b6dc7e6bd99)|
-| The Casting of Frank Stone |  | ✅ | DLSS | Use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/ee8be311-c946-4277-a238-88bad866d1d4) |
+| The Casting of Frank Stone | ✔️ | ✅ | DLSS, FSR3, XESS |  For Linux use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/e20481b6-0268-4714-8a85-5e2efe90cf52)  🐧[2](https://github.com/user-attachments/assets/ee8be311-c946-4277-a238-88bad866d1d4) |
 | The Elder Scrolls IV: Oblivion Remastered | ✔️ | ✅ | DLSS, FSR3, XeSS | **Officially supported game**. FSR Input works like a charm | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) <br>🐧[1](https://github.com/user-attachments/assets/e68b5965-a459-4215-bd3a-877b636123be) [2](https://github.com/user-attachments/assets/c3d0cafb-6804-4139-be79-3b0bbd18bdb7) [3](https://github.com/user-attachments/assets/a262eae7-d999-434c-878b-64558c515f48) |
 | The First Berserker: Khazan |  ✔️  |  | DLSS |Requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs Please Refer To [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
