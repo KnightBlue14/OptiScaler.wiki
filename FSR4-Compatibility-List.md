@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **284**  
+> **Working** :muscle: – **285**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -175,7 +175,8 @@ TEMPLATE FOR NEW ENTRIES
 | [Final Fantasy XVI](https://github.com/optiscaler/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | |  DLSS, FSR3  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
 | F.I.S.T Forged in Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. – Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
-| Forgive Me Father 2 | ✔️ | | DLSS | Create shorcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/db2d8b31-3a9b-446e-a16e-8418875d76fd)|
+| Fobia - St. Dinfna Hotel | ✔️| | DLSS | Create shorcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/c8aca27b-7d30-4acc-b47e-5e94500e5a83) |
+| Forgive Me Father 2 | ✔️ | | DLSS | Create shorcut with -dx12 launch parameter, Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/db2d8b31-3a9b-446e-a16e-8418875d76fd)|
 | Forspoken | ✔️ || DLSS | Optiscaler.dll must be renamed to d3d12.dll to detect DLSS input | [1](https://github.com/user-attachments/assets/c5a632eb-8a97-47d9-8b4a-ea26b6d904a8)|
 | Fort Solis |  ✔️  | ✅ |  FSR3, DLSS | **Officially supported game**. Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54) <br>🐧[1](https://github.com/user-attachments/assets/cdf3fc82-b887-4b75-b93a-52b92e3fa5f0) | 
 | Forza Horizon 5 |  ✔️  |  |  DLSS | Needs [Fakenvapi](Fakenvapi) and using the [ASI method](https://github.com/optiscaler/OptiScaler/wiki/Forza-Horizon-5), if crashing, try setting `EnableFsr2Inputs=false` in Optiscaler.ini | [1](https://github.com/user-attachments/assets/e4156d14-43c2-4a3d-8b9c-1d0eb21b7a30) |
