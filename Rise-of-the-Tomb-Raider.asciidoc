@@ -19,7 +19,7 @@
 |If you want to use OptiFG, boot the game in DirectX 12 mode.
 
 |**FG-Settings**
-|(pre11) For OptiFG, enable HUD Fix at limit 1. Use FG Extended, for a partially working HUDFix implementation +
+|(pre11) For OptiFG, enable HUD Fix, setting the limit to 3, to fix Lara from ghosting immensely. Use FG Extended, for a partially working HUDFix implementation +
 (Looks fine on the 7-inch screen of the ROG Ally, but it's up to your preferences).
 
 |**Known Issues**
