@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre93, 0.7.7-pre1
+|Optiscaler 0.7.0-pre93, 0.7.7-pre1, 0.7.7-pre11
 
 |**Filename**
 |`dxgi.dll`
@@ -10,26 +10,29 @@
 |Win 11 24H2
 
 |**GPU**
-|6950XT
+|6950XT, Radeon 780M (pre11)
 
 |**Inputs**
 |DLSS only game
 
 |**Settings**
-|Default
+|If you want to use OptiFG, boot the game in DirectX 12 mode.
 
 |**FG-Settings**
-|-
+|(pre11) For OptiFG, enable HUD Fix at limit 1. Use FG Extended, for a partially working HUDFix implementation +
+(Looks fine on the 7-inch screen of the ROG Ally, but it's up to your preferences).
 
 |**Known Issues**
-|Disable in-game Depth of Field, Film Grain, maybe Vignette Blur too
+|Would recommend disabling DoF, Vignette Blur, Motion Blur, Lens Flare, Screen Effects and Film Grain +
+(and also Bloom, if you don't like it. Although, I keep it on, to not lose the game's overall gorgeous presentation)
 
 |**Notes**
 |Should expose DLSS with dxgi method and spoofing. If it still doesn't expose DLSS, try using Michau's https://github.com/FakeMichau/fakenvapi[FakeNVapi] and set `OverrideNvapiDll=true` in `nvngx.ini`. If you get weird Xmas artifacts, try disabling in-game Screen Effects (other possible fixes - `AutoExposure=true` or in imGUI overlay, or `ColorResourceBarrier=4` in `nvngx.ini`) +
 https://github.com/user-attachments/assets/237c852c-4f8c-4f81-8397-ca06385bcf89[Xmas artifacts]
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD +
+Rayz0rum
 |=== 
 
 
