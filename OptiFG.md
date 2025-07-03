@@ -2,6 +2,7 @@
 * **OptiFG** was added with **v0.7**  
 * **Only supported in DX12**  
 * **Experimental way of adding FSR3-FG to games without native Frame Generation**, can also be used as a last case scenario if native FG is not working properly  
+* _If the game has **native DLSS-FG**, it's recommended to rather use_ [_**Nukem's dlssg-to-fsr3 mod**_](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
 * Since FSR3-FG doesn't support HUD interpolation, it requires a HUDless resource to avoid HUD ghosting/garbling. In games without native FG, Optiscaler tries finding the HUDless resource when the user **enables HUDfix**.  
 * Depending on how the game draws its UI/HUD, Optiscaler may or may not be successful in finding the HUDless resource.  
 
