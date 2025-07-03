@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **287**  
+> **Working** :muscle: – **288**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -169,6 +169,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 2022 |  | ✅ | DLSS | disable FSR2 inputs in `OptiScaler.ini` as they crash game, requires [Fakenvapi](Fakenvapi) and Keep DLSS at Quality as trying to switch crashes game, use optis upscale ratio override instead (works in real time) | 🐧[1](https://github.com/user-attachments/assets/238f1c4c-207f-4e4d-98bc-4ec2e5d68575) |
 | F1 2024 | ❌ | |   | Built-in EAC, Opti doesn’t work on paid, up to date versions  |  |
 | F1 Manager 2024 | ✔️ | |  DLSS |   |  |
+| Faraday Protocol | ✔️ || DLSS | create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
 | Farming Simulator 22  | ✔️ | ✅ |  DLSS, FSR3 | On Windows requires Experimental build | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) 🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️  | | DLSS, FSR3, XESS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
 | [Final Fantasy VII Rebirth](https://github.com/optiscaler/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | |  DLSS  | Spoofing within the mod will cause some stutter. It's needed to be able to use DLSS inputs though. Turning off SAM will help reduce that. | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
