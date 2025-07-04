@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **294**  
+> **Working** :muscle: – **295**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -224,6 +224,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Indiana Jones and the Great Circle](https://github.com/optiscaler/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle) |  ❌  | |    | Vulkan |
 | Indika | ✔️ | | DLSS | |[1](https://github.com/user-attachments/assets/5158b129-3696-49b2-b0d1-e669d9d6e1e3) |
 | Industria | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
+| Influx Redux | ✔️| | DLSS, FSR3.1 | FSR3 Quality mode has flashing lights on water, use Balanced/Performance modes or DLSS | [1](https://github.com/user-attachments/assets/9ec4242d-a4d0-475b-b329-b04b7faa3379)|
 | Into the Dead: Our Darkest Days |  ✔️  | |  DLSS | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | inZOI |  ✔️  | |  DLSS, FSR | **Officially supported game**. Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
 | Jagged Alliance 3 | ✔️ | |  DLSS, XeSS | Works with latest Experimental build | [1](https://github.com/user-attachments/assets/7f082810-9f49-4bf2-956a-db825ef6d551), [2](https://github.com/user-attachments/assets/b7fa0722-5095-4d9d-afe3-517a123d0c27)   |
