@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.7.7-pre12
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|SteamOS
+
+|**GPU**
+|AMD 780M (Legion Go S Z1E)
+
+|**Inputs**
+|XeSS, DLSS (check below)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|Opti FG on / HUDFix 2 / Immediate Capture On / Async On
+
+|**Known Issues**
+a|
+* DLSS inputs require Fakenvapi, but might not show up, in that case use XeSS inputs
+
+|**Notes**
+|XeSS inputs are consistent
+
+|**Reported By**
+|onehoon
+|=== 
