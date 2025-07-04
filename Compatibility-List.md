@@ -22,9 +22,10 @@
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 [Alan Wake II](Alan-Wake-II)  
 [Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
+[Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)  
 [Avatar Frontiers of Pandora](Avatar-Frontiers-of-Pandora)  
 [Avowed](Avowed)  
-[Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)
+
 
 ## B
 [Banishers: Ghosts of New Eden](Banishers-Ghosts-of-New-Eden)  
@@ -39,13 +40,15 @@
 ## D
 [Dead Island 2](Dead-Island-2)  
 [Dead Space Remastered](Dead-Space-Remastered)  
+[Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
 [Dragon's Dogma 2](Dragons-Dogma-2)  
 [Dying Light 2](Dying-Light-2)
 
 ## E
-[Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed)
+[Echo Point Nova](Echo-Point-Nova)  
+[Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed)  
 
 ## F
 [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH)  
@@ -59,9 +62,9 @@
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
 [Grand Theft Auto III - Definitive Edition](Grand-Theft-Auto-III-‐-Definitive-Edition)  
-[Grand Theft Auto: Vice City - Definitive Edition](Grand-Theft-Auto-Vice-City-‐-Definitive-Edition)  
-[Grand Theft Auto: San Andreas - Definitive Edition](Grand-Theft-Auto-San-Andreas-‐-Definitive-Edition)    
+[Grand Theft Auto: San Andreas - Definitive Edition](Grand-Theft-Auto-San-Andreas-‐-Definitive-Edition)  
 [Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced)  
+[Grand Theft Auto: Vice City - Definitive Edition](Grand-Theft-Auto-Vice-City-‐-Definitive-Edition)  
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)  
 
 ## H
