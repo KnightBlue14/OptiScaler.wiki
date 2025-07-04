@@ -69,7 +69,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **290**  
+> **Working** :muscle: – **291**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -201,6 +201,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gripper | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069)|
 | [Guardians of the Galaxy](https://github.com/optiscaler/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | |  DLSS | **Yes** to DLSS inputs and set `Dxgi=false` under `[Spoofing]` – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
 | Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
+| Gun Jam | ✔️ | | DLSS || [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd)|
 | Haste | ✔️ |  |  DLSS, FSR2 | **Dx11 game**, use FSR3 w/Dx12. Needs latest experimental build 🧪 | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
 | [Hellblade: Senua’s Sacrifice](https://github.com/optiscaler/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | ✅ |  DLSS  |   |
 | Hell is Us Demo| ✔️ | ✅ | FSR3, DLSS | | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed) <br>🐧[1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
