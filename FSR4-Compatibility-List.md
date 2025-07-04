@@ -25,7 +25,7 @@
 > [!NOTE]
 > Setup guide is for https://github.com/Etaash-mathamsetty/Proton/releases  
 > * Grab release Proton-EM 10.0-23 or newer OR Proton-GE 10.4 OR Proton Experimental Bleeding Edge
-> * Extract the proton into `~/.local/share/steam/compatibilitytools.d/`, then either set this proton globally in steam as default or manually set game to use it
+> * Extract the proton into `~/.local/share/Steam/compatibilitytools.d/`, then either set this proton globally in steam as default or manually set game to use it
 > * Env Vars/Settings (e.g Steam Launch Options) <br>
     RDNA4: `PROTON_FSR4_UPGRADE=1` <br>
     RDNA3: `PROTON_FSR4_UPGRADE=1` + `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`, and in **OptiScaler.ini** Set`Fsr4Update=true`
