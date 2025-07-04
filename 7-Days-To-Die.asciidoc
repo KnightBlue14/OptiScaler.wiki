@@ -1,0 +1,35 @@
+[cols="1,1"]
+|===
+|**Version**
+|v0.7.7-pre12
+
+|**Filename**
+|-
+
+|**OS**
+|Windows, Linux
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|-
+
+|**Notes**
+a|
+**Dx11 game**, use FSR3 w/Dx12, also make sure **EAC** is disabled +
+ +
+https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5[1] 🐧 https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384[1]
+
+|**Reported By**
+|-
+|=== 
