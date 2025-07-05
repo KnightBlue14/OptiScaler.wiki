@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **299**  
+> **Working** :muscle: – **300**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -344,6 +344,7 @@ TEMPLATE FOR NEW ENTRIES
 | Steelrising | ✔️ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS. Works in Windows with latest [experimental build](#test-experimental-builds) 🧪, [Non-Linear sRGB Input](#Image-Quality) required to avoid ghosting. | [1](https://github.com/user-attachments/assets/fc1eb79e-dd09-487d-b0b6-d1374777f78c) <br>🐧[1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | [Stellar Blade](https://github.com/optiscaler/OptiScaler/wiki/Stellar-Blade) | ✔️ |  | DLSS, FSR3 | **Officially supported game**, demo also worked fine with Opti FSR4 | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8) [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3) [3](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) |
 | Still Wakes the Deep | ✔️ | ✅ | FSR3, DLSS, XeSS | Recently patched with updated DLSS, XeSS 2 and FSR 3.1.4. FSR4 not whitelisted yet. | [1](https://github.com/user-attachments/assets/17b3788d-726d-4cca-8b7f-8b5ff3f023ff) <br>🐧[1](https://github.com/user-attachments/assets/0a2379cd-c491-42b1-96cc-69b6fa7744f9) |
+| Stranger of Paradise: Final Fantasy Origin | ✔️ | | DLSS | use Dx11Upscaler=fsr31_12 in Optiscaler.ini to prevent crashing during startup | [1](https://github.com/user-attachments/assets/80b91588-6a13-49b5-aa54-c5397e17b97d)|
 | Suicide Squad: Kill the Justice League | | | DLSS, FSR | EAC game in both single player and multiplayer - works with EAC bypass - tested FSR 3.0/3.1/XeSS, LukeFz FG injection some time ago, OptiFG probably works | |
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/a16af7c7-95d0-4c92-9e72-cf71de511507) [2](https://github.com/user-attachments/assets/ca72e2ca-c466-4f00-bd4f-3cb196bfb0eb) |
