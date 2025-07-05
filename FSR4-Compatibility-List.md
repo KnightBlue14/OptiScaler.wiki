@@ -383,7 +383,7 @@ TEMPLATE FOR NEW ENTRIES
 | Turbo Sloths | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/d45faad1-f2a7-44db-a688-e4ebbc32cce4)|
 | Twin Stones - The Journey of Bukka | ✔️ | | DLSS | launch with -dx12 paramter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
 | Uncharted: Legacy of Thieves Collection |  ✔️  | |  DLSS  | Set `FGType=nofg`  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) |
-| Until Dawn | ✔️ | | DLSS | enable Non-Linear sRGB Input to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless Fsr3=false is set in Optiscaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
+| Until Dawn | ✔️ | | DLSS | **Officially supported game**. Enable Non-Linear sRGB Input to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless Fsr3=false is set in Optiscaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Vindictus: Defying Fate | ✔️ |  | DLSS | Choosing FSR in game will crash the game (Windows 11) |[1](https://github.com/user-attachments/assets/5c6193db-7c22-4672-b657-5b55008c3787) | 
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in `OptiScaler.ini` |   |
