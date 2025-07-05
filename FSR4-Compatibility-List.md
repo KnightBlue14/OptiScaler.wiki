@@ -69,12 +69,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **295**  
+> **Working** :muscle: – **296**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 04 July 2025_
+> _Last updated – 05 July 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -273,6 +273,7 @@ TEMPLATE FOR NEW ENTRIES
 | MYST | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522)|
 | Need for Speed: Unbound | ✔️ | ✅ | DLSS, FSR2, XeSS  | On Windows needs experimental build 🧪, Linux set dll name to `d3d12.dll`, all inputs work | 🐧[1](https://github.com/user-attachments/assets/f99969b9-f98f-42b4-8c65-f1e29bfdfffa) 🐧[2](https://github.com/user-attachments/assets/f63d6e8b-c401-4c6c-b435-f704d4161c33) 🐧[3](https://github.com/user-attachments/assets/4324b070-d0d6-495c-8f8c-7c777132445e) [1](https://github.com/user-attachments/assets/ffe052ca-8741-4f43-ad54-e5b1c06e5a8c) [2](https://github.com/user-attachments/assets/bb74052c-c198-498c-92aa-87ec60c17286) [3](https://github.com/user-attachments/assets/8ba2a264-5312-4eaf-bad1-db197909e3b4) |
 | Necromunda: Hired Gun | ✔️ |  | DLSS | Necessary to force enable Nvidia GPU spoofing for DXGI to access games DLSS options|[1](https://github.com/user-attachments/assets/d4129cfd-0127-4d02-8009-bf3e18625d22)|
+| Neverness to Everness | ✔️ | | DLSS | Use OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/75ef5d3c-addf-40e2-b292-7bc2000667ac) |
 | [NINJA GAIDEN 2 Black](https://github.com/optiscaler/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  |  | DLSS, XeSS  | **Officially supported game**. Played Gamepass version with XeSS: place OptiScaler next to `NINJAGAIDEN2BLACK.exe`, not the `wingdk.exe`. Observed flickering in cutscenes, checking [Non-Linear sRGB Input](#Image-Quality) fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
 | Nioh 2 | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12, needs AutoExposure | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
 | Nobody Wants To Die | ✔️ | ✅ | DLSS, FSR3, XeSS | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
