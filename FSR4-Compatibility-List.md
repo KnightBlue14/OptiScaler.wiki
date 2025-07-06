@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **302**  
+> **Working** :muscle: – **303**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -109,6 +109,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Banishers: Ghosts of New Eden](https://github.com/optiscaler/OptiScaler/wiki/Banishers-Ghosts-of-New-Eden) |  ✔️  |  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Batora : Lost Haven |  ✔️  |  |  DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/e694e6a2-49ab-490b-aadc-e334010d0aab) |
 | Bears in Space | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/94ff3251-b5f6-401e-9cce-c215af92e3d9)|
+| BEAST: False Prophet | ✔️ || DLSS || [1](https://github.com/user-attachments/assets/9b713ba1-c655-4a06-a1a5-b7a248624c2a) |
 | [Black Myth: Wukong](https://github.com/optiscaler/OptiScaler/wiki/Black-Myth-Wukong) |  ✔️  |  | FSR3, XeSS  | In case of shimmery foliage at render scale 66-99%, force FSR4 model 1. Photo mode is broken. | [1](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9)
 | BlackTail |  ✔️  |  | DLSS | Run Dx12 version, Use [Fakenvapi](Fakenvapi), also requires a copy of `nvngx_dlss.dll` in `\BLACKTAIL\BLACKTAIL\Binaries\Win64` | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
 | Blades of Fire |  ✔️  |  | DLSS | **Officially supported game**. Use keyboard to navigate Opti overlay, mouse stuck  | [1](https://github.com/user-attachments/assets/b34f676a-b32b-40eb-8fb3-de8d148f258c) |
