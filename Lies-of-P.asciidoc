@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.7-pre1
+|Optiscaler 0.7.7-pre1, 0.7.7-pre12
 
 |**Filename**
 |`dxgi.dll`
@@ -13,7 +13,7 @@
 |RX 6950XT
 
 |**Inputs**
-|DLSS, FSR2
+|DLSS, FSR 3.1 (previously FSR2)
 
 |**Settings**
 |- 
@@ -27,8 +27,8 @@
 |**Notes**
 a|
 * FSR2 inputs work, but require using `Fsr2Pattern=true` in `nvngx.ini`
-* After Version 1.9.0.0 + 1.10.0.0 update, the game will now greet you with a UE4 Error message if it detects software or data that's not officially distributed by the developers. Even without spoofing to recognize DLSS inputs, the game will still crash with AMD inputs. (There's a possibility that you may be able to overcome this issue with by using a different DLL.)
+* Latest version of the game updated to FSR 3.1, and FFX inputs work just fine
 
 |**Reported By**
-|TheRazerMD, and btanis20
+|TheRazerMD
 |=== 
