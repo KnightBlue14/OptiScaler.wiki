@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **307**  
+> **Working** :muscle: – **308**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -297,6 +297,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Path of Exile 2](https://github.com/optiscaler/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
+| Psycho Fear | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji - An Ancient Epic | ✔️ | | DLSS |Use DLSS. FSR input not detected | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
