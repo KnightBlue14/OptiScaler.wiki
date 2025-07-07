@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **308**  
+> **Working** :muscle: – **307**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -325,11 +325,10 @@ TEMPLATE FOR NEW ENTRIES
 | Sengoku Dynasty | ✔️ |  |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
 | [Senua’s Saga: Hellblade 2](https://github.com/optiscaler/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  |  | DLSS, FSR3  | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing DLSS is NEEDED to expose DLSS FG and Reflex. Spoofing Nvidia will cause some minor shadow glitches not present otherwise | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
 | Severed Steel | ✔️ |   | DLSS | Run Dx12 (With RTX) version |  
-| Shadows of Doubt | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ada6f24-3f9b-40f7-a8aa-ccb12d0ef284)|
 | Shadow Warrior 3 | ✔️ |  | DLSS | Run game with `-dx12` launch option | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
 | [Shadow of the Tomb Raider](https://github.com/optiscaler/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | ✅ | DLSS, XeSS | Needs `EnableSignatureOverride.reg` + [Fakenvapi](Fakenvapi) For DLSS Option To Work, For Linux run `protontricks -c 'regedit /S "PATH/TO/EnableSignatureOverride.reg"' 750920` (For Steam Ver) | 🐧[1](https://github.com/user-attachments/assets/c52dc0de-2a94-4098-b7e8-27f3ba1f52b0) [2](https://github.com/user-attachments/assets/2b0de2ef-068e-4fc7-a42a-ee938450a886) |
 | Shadowgunners | ✔️ |  | DLSS  |  | [1](https://github.com/user-attachments/assets/20dea75b-7869-4328-b2f0-c30b743ed0ba) |
-| Shadows of Doubt | ✔️ |  |  DLSS | **Dx11 game**, On Windows needs [experimental build](#test-experimental-builds) 🧪, use FSR3 w/Dx12. Soft hangs if DLSS enabled while loading into game. Crashes with FSR4 override. | [1](https://github.com/user-attachments/assets/0f89d384-2cb5-4f65-a7ed-d458b2fc1cfe) |
+| Shadows of Doubt | ✔️ |  |  DLSS | **Dx11 game**, On Windows needs [experimental build](#test-experimental-builds) 🧪, use FSR3 w/Dx12. | [1](https://github.com/user-attachments/assets/0f89d384-2cb5-4f65-a7ed-d458b2fc1cfe), [2](https://github.com/user-attachments/assets/2ada6f24-3f9b-40f7-a8aa-ccb12d0ef284) |
 | Sherlock Holmes – The Awakened | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/77a466c1-d4e9-4a82-9a97-c2f0b9183eaa) |
 | Sifu | ✔️ |  | DLSS | Force Dx12 with `-dx12` launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [Silent Hill 2 (Remake)](https://github.com/optiscaler/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  |  | DLSS | **Officially supported game**. [Non-Linear sRGB Input](#Image-Quality) seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
