@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **314**  
+> **Working** :muscle: – **315**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -323,7 +323,7 @@ TEMPLATE FOR NEW ENTRIES
 | Sackboy – A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to Enable [Non-Linear sRGB Input](#Image-Quality). **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Satisfactory | ✔️ | ✅ | FSR3, DLSS, XeSS | Use Dx12 | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) <br>🐧[1](https://github.com/user-attachments/assets/93cffe3c-61b6-4937-83b6-acce739d50bd) [2](https://github.com/user-attachments/assets/d2c576a2-c76a-4515-9042-4d8f2c65454c) [3](https://github.com/user-attachments/assets/ac7335d5-e903-43c5-ab1f-b79e755e7c60) |
-| Scathe | ✔️ | | DLSS | FSR input causes crash | [1](https://github.com/user-attachments/assets/d9d57bae-6802-4107-822e-16efd3e02733)|
+| Scathe | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter. FSR input causes crash | [1](https://github.com/user-attachments/assets/d9d57bae-6802-4107-822e-16efd3e02733)|
 | Season - A Letter to the Future | ✔️ | | DLSS | launch with -dx12 parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672)|
 | Sengoku Dynasty | ✔️ |  |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
 | [Senua’s Saga: Hellblade 2](https://github.com/optiscaler/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  |  | DLSS, FSR3  | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing DLSS is NEEDED to expose DLSS FG and Reflex. Spoofing Nvidia will cause some minor shadow glitches not present otherwise | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
@@ -338,6 +338,7 @@ TEMPLATE FOR NEW ENTRIES
 | Simulakros | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
 | Slender: The Arrival | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
+| Someday You'll Return - Director's Cut | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/4f4308fa-abfd-44ab-9172-4d861c85528b) |
 | Sons of the Forest |  ✔️  | ✅ | DLSS, FSR3 | **Dx11 game**, use FSR3 w/Dx12. On Windows with latest [experimental build](#test-experimental-builds) 🧪 | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535) <br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) |
 | Soulmask | ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi), need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
 | Soulslinger – Envoy of Death | ✔️ | | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker issues | [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6)|
