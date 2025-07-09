@@ -1,4 +1,4 @@
-* [Home](https://github.com/cdozdil/OptiScaler/wiki)
+* [Home](https://github.com/optiscaler/OptiScaler/wiki)
 * [Installation](Installation)
 * [Compatibility List](Compatibility-List)
 * [Hudfix Incompatible Games](Hudfix-incompatible)
