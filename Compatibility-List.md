@@ -69,6 +69,7 @@
 
 ## H
 [Hellblade: Senua's Sacrifice](Hellblade-Senua's-Sacrifice)  
+[High on Life](../High-on-Life)  
 [HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
 [Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
