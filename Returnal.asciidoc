@@ -16,7 +16,7 @@
 |DLSS, XeSS, FSR2 (not supported)
 
 |**Settings**
-|`Dxgi=false`
+|-
 
 |**FG-Settings**
 |OptiFG seems to work with `HUDfix limit 1` and `FG Async`
@@ -27,7 +27,9 @@ a|
 * FSR2 inputs not supported even with Engine.ini tweak command
 
 |**Notes**
-|-
+a|
+* `Dxgi=false` enough to get DLSS inputs, but SL spoof doesn't expose Reflex
+* `Dxgi=true` needed for **AMD/Intel** to unlock Reflex and DLSS FG for Nukems mod
 
 |**Reported By**
 |TheRazerMD
