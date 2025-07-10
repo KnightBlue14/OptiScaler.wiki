@@ -29,8 +29,8 @@ a|
 
 |**Notes**
 a|
-* Since the game uses FSR 1, you're forced to use DLSS inputs if you want to use XeSS/FSR 2.X.Xs or 3.X
-* To get rid of the rainbow pixels found in certain effects, you're forced to play the game with Opti FG turned on 
+* Since the game uses FSR 1, you'll have to use the DLSS inputs if you want to use XeSS or FSR 2.X.X/3.X
+* To get rid of the rainbow pixels found in certain effects, you must play the game with Opti FG turned on 
 
 |**Reported By**
 |btanis20
