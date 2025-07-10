@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **317**  
+> **Working** :muscle: – **318**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -337,6 +337,7 @@ TEMPLATE FOR NEW ENTRIES
 | Sifu | ✔️ |  | DLSS | Force Dx12 with `-dx12` launch option, otherwise needs [Fakenvapi](Fakenvapi) to fix performance | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [Silent Hill 2 (Remake)](https://github.com/optiscaler/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  |  | DLSS | **Officially supported game**. [Non-Linear sRGB Input](#Image-Quality) seems to fix DLSS flickering | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5)  |
 | Simulakros | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
+| SlavicPunk: Oldtimer | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718)|
 | Slender: The Arrival | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
 | Someday You'll Return - Director's Cut | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/4f4308fa-abfd-44ab-9172-4d861c85528b) |
