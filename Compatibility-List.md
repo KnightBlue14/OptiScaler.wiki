@@ -2,7 +2,7 @@
 > **This is `not` a complete list of games supported by OptiScaler.**
 >
 > OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
-> The list below includes tested games and configuration options shared by our community members.
+> The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.
 
 > [!TIP]
 > If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
