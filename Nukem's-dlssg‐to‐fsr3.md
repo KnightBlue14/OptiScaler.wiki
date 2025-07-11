@@ -11,6 +11,10 @@
   
 **2.** Put ***ONLY*** the `dlssg_to_fsr3_amd_is_better.dll` in the same folder as Optiscaler (by the main game exe)   
 
+> [!CAUTION]
+> _DO NOT ADD any other file from Nukem ZIP, **especially** the 200kb `nvngx.dll`. You'll break the mod!_  
+> **_ONLY_ transfer `dlssg_to_fsr3_amd_is_better.dll`!!!**
+
 **3.** Set `FGType=nukems` in `Optiscaler.ini`    
 
 **4.** Select **DLSS FG in-game** to activate  
