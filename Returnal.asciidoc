@@ -23,7 +23,7 @@
 
 |**Known Issues**
 a|
-* XeSS inputs not working (but seem to work for RDNA4 + FSR4 with 0.7.7-pre11 and above)   
+* XeSS inputs only work for XeSS->Opti XeSS or XeSS->FSR4   
 * FSR2 inputs not supported even with Engine.ini tweak command
 
 |**Notes**
