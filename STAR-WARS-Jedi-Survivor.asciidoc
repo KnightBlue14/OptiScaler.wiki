@@ -22,7 +22,9 @@
 |-
 
 |**Known Issues**
-|XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in `nvngx.ini`), FSR2 inputs not supported
+a|
+* FSR2 inputs not supported
+* XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in `Optiscaler.ini`)
 
 |**Notes**
 |Recommended to use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed)
