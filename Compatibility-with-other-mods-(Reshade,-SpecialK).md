@@ -9,7 +9,7 @@
 
 If there is another mod (e.g. **Reshade** etc.) that uses the same filename (e.g. `dxgi.dll`), you can create a new folder called `plugins` where you can put other mod files. OptiScaler will check this folder and if it finds the same dll file (for example `dxgi.dll`), it will load that file instead of the original library.  
 
-![image](https://github.com/optiscaler/OptiScaler/assets/35529761/c4bf2a85-107b-49ac-b002-59d00fd06982)
+![plugins](https://github.com/optiscaler/OptiScaler/assets/35529761/c4bf2a85-107b-49ac-b002-59d00fd06982)
 
 ## Reshade
 Another option for **Reshade** 
@@ -19,7 +19,7 @@ Another option for **Reshade**
 
 If it's working successfully, you should see the Reshade boot notification.
 
-<img width="1254" height="261" alt="image(1)" src="https://github.com/user-attachments/assets/3d21a36d-a86d-418d-9a03-1e8b53cb3f6c" />
+![reshade64](https://github.com/user-attachments/assets/3d21a36d-a86d-418d-9a03-1e8b53cb3f6c)
 
 
 ## SpecialK
@@ -47,8 +47,8 @@ If it's working successfully, you should see the SK boot notification.
 _Screenshots below for illustration._
 
 
-![image copy](https://github.com/user-attachments/assets/b41b4743-079c-4f34-a3ea-cf11f4d332c9)
-![image(2) copy](https://github.com/user-attachments/assets/4ca8e772-234f-4937-a37e-5288c0f89479)
+![SKplugins](https://github.com/user-attachments/assets/b41b4743-079c-4f34-a3ea-cf11f4d332c9)
+![SKplugins2](https://github.com/user-attachments/assets/4ca8e772-234f-4937-a37e-5288c0f89479)
 
 ---
 
@@ -66,5 +66,5 @@ _Screenshots below for illustration._
 
 If it's working successfully, you should see the SK boot notification.
 
-<img width="1184" height="256" alt="image" src="https://github.com/user-attachments/assets/a0657143-6e9e-4002-b3bc-5a8d3781f806" />
+![loadSK](https://github.com/user-attachments/assets/a0657143-6e9e-4002-b3bc-5a8d3781f806)
 
