@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **322**  
+> **Working** :muscle: – **323**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -168,7 +168,7 @@ TEMPLATE FOR NEW ENTRIES
 | Escape Simulator 2 | | ✅ | DLSS | (demo) Forced Ultra Performance preset. Needs scale override | 🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
 | Eternal Strands |  ✔️  | |   DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | |  DLSS, FSR3.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
-| Evil West |  ✔️  | |   DLSS  | Run game with `-dx12` launch option  | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
+| Evil West |  ✔️  | |   DLSS  | Run game with `-dx12` launch option, DX11 mode has low performance and severe shimmer | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
 | EVOTINCTION | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/25ba74ff-6870-4e00-884f-65e570f6d6ea) |
 | F1 2020 | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/95f17dc5-fd23-4f1c-a85d-d8c95ee01b7f) |
 | F1 2022 |  | ✅ | DLSS | disable FSR2 inputs in `OptiScaler.ini` as they crash game, requires [Fakenvapi](Fakenvapi) and Keep DLSS at Quality as trying to switch crashes game, use optis upscale ratio override instead (works in real time) | 🐧[1](https://github.com/user-attachments/assets/238f1c4c-207f-4e4d-98bc-4ec2e5d68575) |
@@ -321,18 +321,19 @@ TEMPLATE FOR NEW ENTRIES
 | Riven | ✔️ |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) |
 | Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game**. Requires using latest build for FSR inputs to work. | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
 | [RoboCop: Rogue City](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  |  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
+| Romancelvania | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter, DX11 mode has low performance | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
 | Sackboy – A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to Enable [Non-Linear sRGB Input](#Image-Quality). **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Sands of Aura | ✔️ | | DLSS | create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/edafadf5-f805-4b46-9975-d5e299c35ae7) |
 | Satisfactory | ✔️ | ✅ | FSR3, DLSS, XeSS | Use Dx12 | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) <br>🐧[1](https://github.com/user-attachments/assets/93cffe3c-61b6-4937-83b6-acce739d50bd) [2](https://github.com/user-attachments/assets/d2c576a2-c76a-4515-9042-4d8f2c65454c) [3](https://github.com/user-attachments/assets/ac7335d5-e903-43c5-ab1f-b79e755e7c60) |
 | Scathe | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter. FSR input causes crash | [1](https://github.com/user-attachments/assets/d9d57bae-6802-4107-822e-16efd3e02733)|
 | Scorn | ✔️ | | FSR2 | |[1](https://github.com/user-attachments/assets/2549e4f1-afec-4ff5-be99-1ab90e389727)|
-| SCP: Secret Files | ✔️ | | DLSS | create shortcut with -dx12 launch parameter, FSR2 input crashes when selected | [1](https://github.com/user-attachments/assets/0d34f123-744c-4b37-8fad-8a663dabbb2c) |
+| SCP: Secret Files | ✔️ | | DLSS | create shortcut with -dx12 launch parameter, FSR2 input crashes when selected, DX11 mode has low performance and severe shimmer | [1](https://github.com/user-attachments/assets/0d34f123-744c-4b37-8fad-8a663dabbb2c) |
 | Season - A Letter to the Future | ✔️ | | DLSS | launch with -dx12 parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672)|
 | Sengoku Dynasty | ✔️ |  |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
 | [Senua’s Saga: Hellblade 2](https://github.com/optiscaler/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  |  | DLSS, FSR3  | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing DLSS is NEEDED to expose DLSS FG and Reflex. Spoofing Nvidia will cause some minor shadow glitches not present otherwise | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) |
 | Severed Steel | ✔️ |   | DLSS | Run Dx12 (With RTX) version |  
-| Shadow Warrior 3 | ✔️ |  | DLSS | Run game with `-dx12` launch option | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
+| Shadow Warrior 3 | ✔️ |  | DLSS | Run game with `-dx12` launch option, DX11 mode has low performance and severe shimmer | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
 | [Shadow of the Tomb Raider](https://github.com/optiscaler/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | ✅ | DLSS, XeSS | Needs `EnableSignatureOverride.reg` + [Fakenvapi](Fakenvapi) For DLSS Option To Work, For Linux run `protontricks -c 'regedit /S "PATH/TO/EnableSignatureOverride.reg"' 750920` (For Steam Ver) | 🐧[1](https://github.com/user-attachments/assets/c52dc0de-2a94-4098-b7e8-27f3ba1f52b0) [2](https://github.com/user-attachments/assets/2b0de2ef-068e-4fc7-a42a-ee938450a886) |
 | Shadowgunners | ✔️ |  | DLSS  |  | [1](https://github.com/user-attachments/assets/20dea75b-7869-4328-b2f0-c30b743ed0ba) |
 | Shadows of Doubt | ✔️ |  |  DLSS | **Dx11 game**, On Windows needs [experimental build](#test-experimental-builds) 🧪, use FSR3 w/Dx12. | [1](https://github.com/user-attachments/assets/0f89d384-2cb5-4f65-a7ed-d458b2fc1cfe), [2](https://github.com/user-attachments/assets/2ada6f24-3f9b-40f7-a8aa-ccb12d0ef284) |
