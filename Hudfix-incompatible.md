@@ -11,6 +11,7 @@
 * Final Fantasy VII Rebirth
 * Ghost of Tsushima
 * Grand Theft Auto V Enhanced
+* Marvel's Guardians of the Galaxy
 * Marvel's Spider-Man
 * Marvel's Spider-Man: Miles Morales
 * Marvel's Spider-Man 2
