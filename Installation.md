@@ -2,11 +2,13 @@
 > _**Warning**: **Do not use this mod with online games.** It may trigger anti-cheat software and cause bans!_
 
 ## OptiScaler Installation
-* [Automated Installation](Automated-Installation)
+* [**Automated Installation**](Automated-Installation)
 
 * [Manual Installation](Manual-Installation)
 
-* [Legacy Installation (Deprecated)](Legacy-Installation)
+* [Legacy Installation (Deprecated)](Legacy-Installation)  
+
+* [**Updating Optiscaler**](Updating-Optiscaler)  
 
 ## Nukem's dlssg-to-fsr3 Installation
 * [Installation](Nukem's-dlssg‐to‐fsr3)
