@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.7-pre1
+|Optiscaler 0.7.7-pre1, 0.7.7-pre12
 
 |**Filename**
 |`dxgi.dll`
@@ -16,7 +16,7 @@
 |XeSS, DLSS
 
 |**Settings**
-|can use `Dxgi=false` if using AMD/Intel since XeSS inputs work fine, no spoofing needed. Check notes for DLSS inputs
+|Can use `Dxgi=false` if using AMD/Intel since XeSS inputs work fine, no spoofing needed. Check notes for DLSS inputs
 
 |**FG-Settings**
 |-
