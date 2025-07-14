@@ -9,6 +9,10 @@
 
 If there is another mod (e.g. **Reshade** etc.) that uses the same filename (e.g. `dxgi.dll`), you can create a new folder called `plugins` where you can put other mod files. OptiScaler will check this folder and if it finds the same dll file (for example `dxgi.dll`), it will load that file instead of the original library.  
 
+> [!TIP]
+> * Above `plugins` folder method also works for loading **ASI plugins**  
+> * Requires setting `LoadAsiPlugins=true` in **Optiscaler.ini**
+
 ![plugins](https://github.com/optiscaler/OptiScaler/assets/35529761/c4bf2a85-107b-49ac-b002-59d00fd06982)
 
 ## Reshade
