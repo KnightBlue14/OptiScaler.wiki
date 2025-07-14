@@ -68,12 +68,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **323**  
+> **Working** :muscle: – **324**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 12 July 2025_
+> _Last updated – 15 July 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -241,6 +241,7 @@ TEMPLATE FOR NEW ENTRIES
 | Kena: Bridge of Spirits |  ✔️  | |  DLSS |   |
 | Kiborg | ✔️ | |  DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
 | Kingdom Come: Deliverance II |  ✔️  | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10)  |
+| Kunitsu-Gami Path of the Goddess | ✔️ | | DLSS | Enable Restore Compute Root Signature to fix graphics corruption (Under Advanced Settings > Root Signatures), FSR3 input is not detected | [1](https://github.com/user-attachments/assets/3f2a0f91-de63-4741-9689-9d8c59e50911) |
 | Land of the Vikings | ✔️ | | DLSS| Create a shortcut with `-dx12` launch parameter, Use Model 5 to reduce shimmering trees | [1](https://github.com/user-attachments/assets/f6a18948-5fe5-4912-83fd-5b6977167ac2)|
 | LANESPLIT Demo | | ✅ | DLSS |  | 🐧[1](https://github.com/user-attachments/assets/6a640ef3-6efe-4406-8776-cd0cb0a7ee2b) |
 | Last Train Home | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d4cf79b0-6c58-435e-9ad2-2642c0838b66)|
