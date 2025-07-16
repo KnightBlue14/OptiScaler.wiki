@@ -1,4 +1,8 @@
-## Games known to be incompatible with Hudfix using own OptiScaler FG:
+> [!NOTE]
+> * These games have shown different issues like wrong colours, different tonemapping, incorrect textures in FG Debug View after trying multiple options.  
+> * All those issues render OptiFG's FSR-FG unuseable.  
+
+## Games known to be incompatible with HUDfix using OptiFG:
 
 * Alan Wake 2
 * Assassin's Creed: Mirage
@@ -24,7 +28,7 @@
 * Uncharted 4
 * Watch Dogs: Legion
 
-***
-_**In some of those games with native DLSS FG support, you can use Nukem's dlssg-to-fsr3 mod.**_
+---
 
-Check here - [Nukem installation](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
+* _**In some of those games with native DLSS FG support, you can use Nukem's dlssg-to-fsr3 mod.**_
+* Check here - [Nukem installation](https://github.com/optiscaler/OptiScaler/wiki/Nukem's-dlssg%E2%80%90to%E2%80%90fsr3)
