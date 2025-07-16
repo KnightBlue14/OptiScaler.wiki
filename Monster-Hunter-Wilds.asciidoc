@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler 0.7.7-pre7
+|OptiScaler 0.7.7-pre7, pre12
 
 |**Filename**
 |-
@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * With default OptiFG setting, game hangs after closing - check FG settings above for the fix  
-* If crashing before or during shader compilation, use `Dxgi=false` on AMD/Intel as the game does not seem to like spoofing (no DLSS inputs this way)
+* If crashing before or during shader compilation, use `Dxgi=false` on **AMD/Intel** as the game does not seem to like spoofing (no DLSS inputs this way) - use FSR 3.1 or XeSS inputs
 
 |**Notes**
 |Requires REFramework to work
