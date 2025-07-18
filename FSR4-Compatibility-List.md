@@ -324,6 +324,7 @@ TEMPLATE FOR NEW ENTRIES
 | Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game**. Requires using latest build for FSR inputs to work. | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
 | [RoboCop: Rogue City](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  |  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | Romancelvania | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter, DX11 mode has low performance | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
+| Rune Factory Guardians of Azuma | ✔️ | | DLSS | EnableFsr3Inputs=false and EnableFsr2Inputs=false need to set on config.ini to avoid crash on boot | [1](https://github.com/optiscaler/OptiScaler/issues/599#issuecomment-3086661690)
 | Sackboy – A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to Enable [Non-Linear sRGB Input](#Image-Quality). **Works but not worth it because of bad Image Quality (Ghosting)** | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Sands of Aura | ✔️ | | DLSS | create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/edafadf5-f805-4b46-9975-d5e299c35ae7) |
