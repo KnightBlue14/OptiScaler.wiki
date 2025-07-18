@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **327**  
+> **Working** :muscle: – **328**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -287,7 +287,7 @@ TEMPLATE FOR NEW ENTRIES
 | Nioh 2 | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12, needs AutoExposure | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
 | Nobody Wants To Die | ✔️ | ✅ | DLSS, FSR3, XeSS | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man’s Sky](https://github.com/optiscaler/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
-| No Rest For The Wicked | | ✅ | DLSS | **Dx11 game**, use FSR3 w/Dx12 | 🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
+| No Rest For The Wicked | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) 🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
 | Observer – System Redux | ✔️ |  | DLSS  | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
 | Oddsparks - An Automation Adventure | ✔️ | | DLSS | Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b)|
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
