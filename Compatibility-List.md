@@ -122,7 +122,8 @@
 [Rise of the Ronin](Rise-of-the-Ronin)  
 [Rise of the Tomb Raider](Rise-of-the-Tomb-Raider)  
 [Robocop Rogue City](Robocop-Rogue-City)   
-[RTX Remix Games](RTX-Remix-Games)
+[RTX Remix Games](RTX-Remix-Games)  
+[Rune Factory Guardians of Azuma](Rune-Factory-Guardians-of-Azuma)  
 
 ## S
 [Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
