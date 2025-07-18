@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **326**  
+> **Working** :muscle: – **327**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -265,7 +265,7 @@ TEMPLATE FOR NEW ENTRIES
 | Martha is Dead | ✔️ |  | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
 | Marvel’s Avengers | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/92f91b44-6f80-4f38-8530-81bbdaeaefeb) | 
 | MechWarrior 5: Mercenaries |  ✔️  |  | DLSS |  Run game with `-dx12` commandline, requires [Fakenvapi](Fakenvapi) for DLSS inputs | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc) [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |
-| Memory's Reach Demo | | ✅ | DLSS | **DX11 game**, use FSR3 w/Dx12. In-game FSR is just FSR1 | 🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
+| Memory's Reach Demo | ✔️ | ✅ | DLSS | **DX11 game**, use FSR3 w/Dx12. In-game FSR is just FSR1 | [1](https://github.com/user-attachments/assets/f624ef20-403e-4111-8e37-0eda6f0e2526) 🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
 | METAL EDEN Demo |  ✔️  |  | DLSS, FSR |  FSR3.1 inputs require `Engine.ini` commands from [Wiki link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) |  
 | [Metro Exodus: Enhanced Edition](https://github.com/optiscaler/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard |
 | [Microsoft Flight Simulator 2020](https://github.com/optiscaler/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |   | DLSS  |  Works with Windows 11, crashes with Windows 10 even with [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) |
