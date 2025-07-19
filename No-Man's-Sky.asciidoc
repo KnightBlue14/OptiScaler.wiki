@@ -1,4 +1,43 @@
-== Report 1: AMD FSR 3.1 Override (by VeryInky)
+[cols="1,1"]
+|===
+|**Version**
+|0.7.7-pre13
+
+|**Filename**
+|`dbghelp.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 6950XT
+
+|**Inputs**
+|DLSS, FSR2 (not supported)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* Recommended to use Optiscaler as `dbghelp.dll` for early hooking
+* For AMD/Intel, requires **Fakenvapi** along with setting `Vulkan=true` and `VulkanExtensionSpoofing=true` in **Optiscaler.ini**
+* Overlays not working properly is a side-effect of an anti-crash measure when using Nukems FG mod 
+
+|**Notes**
+a|
+* Since the game was updated with XeSS, XeSS inputs can be used without spoofing
+* Pre12 and Pre13 Nightlies + Fakenvapi 1.3.4 + Nukems 0.130 seem to work fine for AMD/Intel, broken rendering and such issues when using DLSS inputs have been fixed
+
+
+|**Reported By**
+|TheRazerMD
+|=== 
+
+---
 
 [cols="1,1"]
 |===
@@ -34,7 +73,7 @@ Playing on a 4K 240Hz monitor, FPS increased from approximately 100-120 FPS (usi
 |VeryInky
 |===
 
-== Report 2: NVIDIA DLSS/DLSSG (by FakeMichau)
+---
 
 [cols="1,1"]
 |===
