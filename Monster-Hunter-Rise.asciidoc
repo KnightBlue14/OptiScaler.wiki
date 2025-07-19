@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre9
+|0.7.7-pre9, pre12
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |-
 
 |**GPU**
-|Nvidia
+|Nvidia, AMD
 
 |**Inputs**
 |DLSS
