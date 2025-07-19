@@ -68,12 +68,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **329**  
+> **Working** :muscle: – **330**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 18 July 2025_
+> _Last updated – 19 July 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -164,6 +164,7 @@ TEMPLATE FOR NEW ENTRIES
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog  |
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
+| Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game. DX11 only | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
 | Escape Simulator 2 | ✔️ | ✅ | DLSS | (demo) Forced Ultra Performance preset. Needs scale override, DLSS option is found in the Dynamic Resolution setting | [1](https://github.com/user-attachments/assets/66116ee9-e432-4724-8843-45794e74bc21) 🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
 | Eternal Strands |  ✔️  | |   DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
