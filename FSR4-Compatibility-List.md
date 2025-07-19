@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **330**  
+> **Working** :muscle: – **331**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -372,6 +372,7 @@ TEMPLATE FOR NEW ENTRIES
 | Suicide Squad: Kill the Justice League | | | DLSS, FSR | EAC game in both single player and multiplayer - works with EAC bypass - tested FSR 3.0/3.1/XeSS, LukeFz FG injection some time ago, OptiFG probably works | |
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/2d92e61c-68b5-4c25-bab8-14936e9d8abb) |
+| Supraland : Six feet under| ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b865f172-e46b-423d-9df4-cf07cdbbb273) |
 | System Shock (2023) |  ✔️  |  | DLSS | Launch with `-dx12` | [1](https://github.com/user-attachments/assets/17869a32-3289-4fb6-a394-9f278e67a699) |
 | Tainted Grail: The Fall of Avalon | ✔️  | ✅ | DLSS | Recommended to use `-force-d3d12` as launch command to force DX12, much better performance .DLSS to FSR3 and FSR4 tested successfully on Linux with minor instability issues. Steam launch options `FSR4_UPGRADE=1 %command% -force-d3d12` with GE-Proton-10-4 | [1](https://github.com/user-attachments/assets/ed1be669-f974-40f2-b0ab-6ef3237e6c99), [2](https://github.com/user-attachments/assets/89d5dc78-ec5d-44ff-998d-9aafbc29a403) <br>🐧[1](https://github.com/user-attachments/assets/7d3fb185-abc3-4746-b8e4-ef7d9a9651a9) |
 | Tales of Kenzera: ZAU | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/bdde0aaf-9873-479b-842b-e89fd72d38d1)
