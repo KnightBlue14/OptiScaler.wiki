@@ -2,7 +2,7 @@
 > FSR4 supported on **RDNA4 GPUs only** (9060 XT, 9070 and 9070 XT)
 >
 > * FSR4 **doesn’t support Vulkan** yet!
-> * FSR4 should work on **DX11** when using **FSR3.X w/Dx12**
+> * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12**
 > * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10)
 > * Please check the [general compatibility list](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
