@@ -68,7 +68,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **334**  
+> **Working** :muscle: – **335**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -94,7 +94,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ambulance Life - A Paramedic Simulator | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil |  ✔️  |  | DLSS |   |  
 | [A Plague Tale: Requiem](https://github.com/optiscaler/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | ✅ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
-| Apocalypse 2.0 | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/42efc3aa-d0eb-445d-860f-8c6114b1f995)|
+| Apocalypse 2.0 | ✔️ | | DLSS | Disable Display Res.MV to fix shimmer issues| [1](https://github.com/user-attachments/assets/42efc3aa-d0eb-445d-860f-8c6114b1f995)|
 | A Quiet Place: The Road Ahead |  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Ark: Survival Ascended |  ✔️  |  | DLSS | **Officially supported game**. FG doesn’t work | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
@@ -129,7 +129,8 @@ TEMPLATE FOR NEW ENTRIES
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
 | Choo Choo Charles | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/267ebae4-16bb-426b-8096-ceafe51d90af)|
 | Chorus | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
-| Chronicles of Sagrea | ✔️ | | FSR, DLSS| |[1](https://github.com/user-attachments/assets/9b8d5331-4caa-4c60-947a-3508cb4fb997) |
+| Chronicles of Sagrea | ✔️ | | FSR2, DLSS| |[1](https://github.com/user-attachments/assets/9b8d5331-4caa-4c60-947a-3508cb4fb997) |
+| Cions of Vega | ✔️ | | DLSS | create shortcut with -dx12 launch parameter, DX11 mode has shimmer | [1](https://github.com/user-attachments/assets/2b5ff056-f8ad-4fd0-b2a9-692d1d13e299)|
 | Cities Skylines II |  ✔️  |  | DLSS  |  Crashes with default DX11. Launch with `-force-d3d12` parameter, requires checking if everything is properly rendering due to Unity engine  |  
 | [Clair Obscur: Expedition 33](https://github.com/optiscaler/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS , XeSS | DLSS inputs may have flicker issues on certain presets, XeSS inputs should work better (requires newer than Pre9 build). Running fullscreen instead of borderless windowed may help with crashing as well. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
