@@ -25,8 +25,8 @@
 |-
 
 |**Notes**
-|May need to enable FSR2 pattern matching for FSR2 inputs. DLSS inputs work fine with any installation.
+|Enable Auto Exposure when using FSR2 inputs.
 
 |**Reported By**
-|san9scurtu
+|sashascurtu
 |=== 
