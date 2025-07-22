@@ -143,7 +143,7 @@
 [The Talos Principle 2](The-Talos-Principle-2)  
 [Thymesia](Thymesia)  
 [Tiny Tina's Wonderlands](Tiny-Tinas-Wonderlands)  
-[Tony Hawk's Pro Skater 3-4](Tony-Hawk's-Pro-Skater-3-4)   
+[Tony Hawk's Pro Skater 3+4](Tony-Hawk's-Pro-Skater-3-4)   
 [Trepang2](Trepang2)  
 
 ## U
