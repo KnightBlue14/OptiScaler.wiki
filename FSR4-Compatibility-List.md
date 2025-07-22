@@ -328,6 +328,7 @@ TEMPLATE FOR NEW ENTRIES
 | Riven | ✔️ |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) |
 | Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game**. Requires using latest build for FSR inputs to work. | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
 | [RoboCop: Rogue City](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  |  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
+| RoboCop: Rogue City - Unfinished Business |  ✔️  |  | DLSS | Requires Non-Linear sRGB Input to be activated else the screen flashes black frames | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
 | Romancelvania | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter, DX11 mode has low performance | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
 | Rune Factory Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` need to set in OptiScaler.ini to avoid crash on boot | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Sackboy: A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
