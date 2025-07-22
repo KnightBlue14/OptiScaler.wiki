@@ -9,6 +9,7 @@
 * Avatar Frontiers of Pandora 
 * Cyberpunk 2077
 * Dragon Age: The Veilguard
+* Dragon's Dogma 2
 * Dying Light 2
 * F1 2020
 * F1 2021
