@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.0-pre71, 0.7.7-pre7
+|v0.7.7-pre13
 
 |**Filename**
-|`winhttp.dll`
+|`winmm.dll`, `winhttp.dll`
 
 |**OS**
 |Windows
@@ -23,15 +23,16 @@
 
 |**Known Issues**
 a|
-* Sandbox mode is not working with latest patches
-* might require `Dxgi=false` to enable RT
 * FSR3.1 crashes, requires custom FFX VK dll - https://github.com/user-attachments/files/19523229/EternalFSR31VKcustom.zip[link]
 * RTSS overlay conflicts with Optiscaler - when RTSS active, Opti overlay is invisible, when you hide RTSS, overlay works fine
 
 
 |**Notes**
-|Needs Goghor's link:https://github.com/MOVZX/CyberFSR2/releases/tag/2.0.0.15[DLSS Unlocker] - add `winmm.dll` from Goghor zip along with Optiscaler (named as `winhttp.dll`) to expose DLSS menu
-
+a|
+* Use Optiscaler as `winmm.dll`
+* For AMD/Intel, requires using OptiPatcher to expose DLSS setting and keep Raytracing possible - https://github.com/optiscaler/OptiPatcher/releases[link]
+* Put **OptiPatcher.asi** in a `plugins` folder, and set `LoadAsiPlugins=true` in Optiscaler.ini (requires Opti Pre12 or newer)
+* OptiPatcher also works for Sandbox mode
 
 |**Reported By**
 |Apricorum & bluestang, TheRazerMD
