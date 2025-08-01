@@ -434,6 +434,6 @@ TEMPLATE FOR NEW ENTRIES
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is needed | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
-| Wuchang: Fallen Feathers | ✔️ |  | FSR3 | Uses % scale instead of presets, may need to tinker with FSR4 model | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
+| Wuchang: Fallen Feathers | ✔️ |  | FSR3 | As of v1.3 no longer allows for Native resolution, FSR is limited to 80% or less by the game | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
