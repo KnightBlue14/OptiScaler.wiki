@@ -22,7 +22,9 @@
 |If crashing, then try with `FGType=nofg` in Optiscaler.ini (Alternatively if you want to use fg without crashing (might not work for all cases) you can use OptiScaler v0.7.0-pre66 version and change nvngx.dll to winmm.dll)
 
 |**Known Issues**
-|OptiFG HUDfix might not be working properly, depending on the version
+a|
+* OptiFG HUDfix might not be working properly, depending on the version
+* Spoofing causes weird rendering artifacts/crashes in certain places (like Valentine discoball artifact, or broken lights in cities) - fixed when using https://github.com/optiscaler/OptiPatcher[OptiPatcher] - check https://github.com/optiscaler/OptiScaler/issues/388#issuecomment-3121911286[comment]
 
 |**Notes**
 a|
