@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * Requires using Optiscaler as `Optiscaler.asi` with `Ultimate ASI Loader` otherwise crashes on launch - check **Notes**
+* Might also require `Fakenvapi`
 * MS Store/GP version of the game is supported, but **Opti Overlay does not work** - requires changing settings through `Optiscaler.ini` - https://github.com/optiscaler/OptiScaler/issues/462[link]
 * FSR2 inputs don't work and should be disabled with `EnableFsr2Inputs=false`, newer Pre12 automatically force this
 
