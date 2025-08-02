@@ -24,6 +24,8 @@ _**Latency Flex** is cross-vendor and cross-platform, can be used as an alternat
 > ### In-game working example of AL2
 > * **Reflex** needs to be **enabled** in game settings (DLSS FG automatically activates it)
 > * Overlay in the top left is the **AL2 overlay** which is possible to cycle with `Alt+Shift+L`
+> * Some games have AL2 enabled on RDNA GPUs at all times with no in-game AL2 toggle: e.g. Cyberpunk 2077 as of Patch 2.3.0
+> * Some games have **Reflex** enabled at all times with no in-game Reflex toggle, so AL2 gets enabled automatically: e.g. Alan Wake 2
 >
 > ![The Witcher 3 Wild Hunt_2025 04 18-20 34](https://github.com/user-attachments/assets/89a3807a-dbf1-4271-8b75-c824759a5013)
 
