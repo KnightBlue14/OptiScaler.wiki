@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * Testers reported using Opti as `dxgi.dll` worked fine, but some reported `winmm.dll` instead had to be used to boot
-* Recommended to test various names if game not booting
+* Recommended to test various supported Opti names if game not booting
 
 |**Notes**
 a|
