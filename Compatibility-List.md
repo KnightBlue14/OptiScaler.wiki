@@ -49,6 +49,7 @@
 ## E
 [Echo Point Nova](Echo-Point-Nova)  
 [Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed)  
+[Escape from Tarkov (SPT)](Escape-from-Tarkov-(SPT))  
 
 ## F
 [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH)  
@@ -104,7 +105,8 @@
 [Palworld](Palworld)  
 [Path of Exile 2](Path-of-Exile-2)  
 [POOLS](POOLS)  
-[Portal Prelude RTX](Portal-Prelude-RTX)
+[Portal Prelude RTX](Portal-Prelude-RTX)  
+[Prey 2017 Luma Remastered](Prey-Luma-Remastered-mod)  
 
 ## Q
 
