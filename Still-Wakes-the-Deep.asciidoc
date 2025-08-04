@@ -1,6 +1,45 @@
 [cols="1,1"]
 |===
 |**Version**
+|0.7.7-pre13
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 6950XT
+
+|**Inputs**
+|DLSS, XeSS, FSR3.1 (check below)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* FSR 3.1 inputs crash without modifying - either set `EnableFfxInputs=false` _**OR**_ add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing[FSR 3.1 UE Engine.ini tweaks]
+* Game doesn't provide any INI configs except GameUserSettings.ini, so you have to **create `Engine.ini`**, and after adding the commands, make it **read-only**, otherwise the game will delete it
+* After that, FSR 3.1 inputs will work
+
+|**Notes**
+|-
+
+|**Reported By**
+|TheRazerMD
+|=== 
+
+
+---
+
+[cols="1,1"]
+|===
+|**Version**
 |0.7.7 pre7
 
 |**Filename**
