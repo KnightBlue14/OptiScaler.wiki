@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre93, 0.7.7-pre6, pre9
+|Optiscaler 0.7.0-pre93, 0.7.8
 
 |**Filename**
-|`dxgi.dll`, `version.dll`, `dbghelp.dll` for DLSS Enabler for latest game version
+|`dxgi.dll`, `version.dll`, `dbghelp.dll`
 
 |**OS**
 |Windows 11 24H2
@@ -23,8 +23,8 @@
 
 |**Known Issues**
 a|
-* FSR2 inputs not supported
-* XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in `Optiscaler.ini`)
+* FSR2 inputs not supported.
+* Overlay doesn't work in fullscreen mode - use fullscreen windowed.
 
 |**Notes**
 |Recommended to use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed)
