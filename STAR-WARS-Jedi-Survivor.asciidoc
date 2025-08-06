@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * FSR2 inputs not supported.
-* Overlay doesn't work in fullscreen mode - use fullscreen windowed.
+* Overlay doesn't work consistently in fullscreen mode - use fullscreen windowed for best compatibility.
 
 |**Notes**
 |Recommended to use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed)
