@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.0-pre93, 0.7.8
+|OptiScaler 0.7.8
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `dbghelp.dll`
@@ -31,5 +31,5 @@ a|
 |Recommended to use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed)
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, san9
 |=== 
