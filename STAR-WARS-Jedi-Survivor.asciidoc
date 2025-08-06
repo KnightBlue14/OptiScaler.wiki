@@ -25,6 +25,7 @@
 a|
 * FSR2 inputs not supported.
 * Overlay doesn't work consistently in fullscreen mode - use fullscreen windowed for best compatibility.
+* Subtitles and other text in cutscenes may appear blurry when using Nukem mod.
 
 |**Notes**
 |Recommended to use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed)
