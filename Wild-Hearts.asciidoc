@@ -13,7 +13,7 @@
 |Radeon RX 7900 XTX
 
 |**Inputs**
-|DLSS
+|DLSS 2
 
 |**Settings**
 |-
