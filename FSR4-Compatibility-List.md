@@ -255,7 +255,7 @@ TEMPLATE FOR NEW ENTRIES
 | Layers of Fear (2023) | ✔️ | |  DLSS, FSR2 | Xess has graphical corruption |[1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb)|
 | LEGO Builder’s Journey | ✔️ | ✅ |  DLSS | Requires [Fakenvapi](Fakenvapi), needs [experimental build](#test-experimental-builds) 🧪 | [1](https://github.com/user-attachments/assets/d9bb1b0c-dd1f-4732-8f95-ff10b74980eb) <br>🐧[1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312) |
 | LEGO Horizon Adventures | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/58c86f9a-e77a-4dbd-8d1f-25c388b4483b)|
-| [Lies of P](https://github.com/optiscaler/OptiScaler/wiki/Lies-of-P) |  ✔️  | **Officially supported game** | DLSS, FSR3.1  |  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
+| [Lies of P](https://github.com/optiscaler/OptiScaler/wiki/Lies-of-P) |  ✔️  |  | DLSS, FSR3.1  | **Officially supported game** | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
 | Like A Dragon: Infinite Wealth |  ✔️  |  | DLSS  |   |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/e12d4159-c65c-48d0-b57f-6349fda85ffc) |
