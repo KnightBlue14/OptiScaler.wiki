@@ -84,7 +84,7 @@ or
 ## Examples of properly working HUDfix
 
 * [Palworld](https://github.com/user-attachments/assets/d566e495-d761-492b-b80e-2a15745aab0e)  
-* [HZD Remastered](https://github.com/user-attachments/assets/ac5d9700-6e84-4d4b-95c1-8b254a9d20a8) - HUDfix isn't even required as the game already provides a HUDless resource  
+* [HZD Remastered](https://github.com/user-attachments/assets/ac5d9700-6e84-4d4b-95c1-8b254a9d20a8)
 * [Midnight Suns](https://github.com/user-attachments/assets/d42249de-b5eb-40eb-9d36-8145e3e2f021)  
 * [Path of Exile 2](https://github.com/user-attachments/assets/0ac48ff8-2547-4bc8-9dca-5d2ed89c0229)  
 * [Thymesia](https://github.com/user-attachments/assets/7a46b879-8c03-4ac8-9b8e-c1ef074d68ee)  
@@ -96,7 +96,7 @@ or
 
 * [AC Mirage](https://github.com/user-attachments/assets/ed6a603f-7727-4c75-8a1d-808b0fd2ab61) - HUDfix incompatible  
 * [Dying Light 2](https://github.com/user-attachments/assets/fb502e30-b662-4f4c-afc2-d84819acea7d) - HUDfix incompatible  
-* [FF14](https://github.com/user-attachments/assets/4c28df3a-ad9d-4c0e-978c-c84be5f81595)  
+* [MH Rise](https://github.com/user-attachments/assets/4c28df3a-ad9d-4c0e-978c-c84be5f81595)  
 * [FF16](https://github.com/user-attachments/assets/c359059a-c1a6-4374-bd7f-62b52a3c40da)  
 * [Misconfigured PoE2](https://github.com/user-attachments/assets/923f7190-f8d7-43c4-a15b-0c27b3ca7f9a)  
 
