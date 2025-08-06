@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> FSR4 supported on **RDNA4 GPUs only** (9060 XT, 9070 and 9070 XT)
+> FSR4 supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
 >
 > * FSR4 **doesn’t support Vulkan** yet!
 > * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12**
