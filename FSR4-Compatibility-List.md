@@ -255,7 +255,7 @@ TEMPLATE FOR NEW ENTRIES
 | Layers of Fear (2023) | ✔️ | |  DLSS, FSR2 | Xess has graphical corruption |[1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb)|
 | LEGO Builder’s Journey | ✔️ | ✅ |  DLSS | Requires [Fakenvapi](Fakenvapi), needs [experimental build](#test-experimental-builds) 🧪 | [1](https://github.com/user-attachments/assets/d9bb1b0c-dd1f-4732-8f95-ff10b74980eb) <br>🐧[1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312) |
 | LEGO Horizon Adventures | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/58c86f9a-e77a-4dbd-8d1f-25c388b4483b)|
-| [Lies of P](https://github.com/optiscaler/OptiScaler/wiki/Lies-of-P) |  ✔️  |  | DLSS, FSR3.1  |  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
+| [Lies of P](https://github.com/optiscaler/OptiScaler/wiki/Lies-of-P) |  ✔️  | **Officially supported game** | DLSS, FSR3.1  |  | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
 | Like A Dragon: Infinite Wealth |  ✔️  |  | DLSS  |   |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/e12d4159-c65c-48d0-b57f-6349fda85ffc) |
@@ -433,7 +433,7 @@ TEMPLATE FOR NEW ENTRIES
 | Wo Long: Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | Works in Windows with latest [experimental build](#test-experimental-builds) 🧪. | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is needed | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
-| Wreckfest 2 | ✔️ |  | DLSS, FSR3 | Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
-| Wuchang: Fallen Feathers | ✔️ |  | FSR3 | As of v1.3 no longer allows for Native resolution, FSR is limited to 80% or less by the game | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
+| Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
+| Wuchang: Fallen Feathers | ✔️ |  | FSR3 | **Officially supported game**. As of v1.3 no longer allows for Native resolution, FSR is limited to 80% or less by the game | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | Wuthering Waves | ✔️ |  | DLSS | Only working when OptiScaler.dll is renamed as winmm.dll, and launch game from Client-Win64-Shipping.exe | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use DX12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
