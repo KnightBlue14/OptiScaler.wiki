@@ -57,6 +57,7 @@
 [FINAL FANTASY XVI](FINAL-FANTASY-XVI)   
 [Flintlock: The Siege of Dawn](Flintlock-The-Siege-of-Dawn)   
 [Forgive me Father 2](Forgive-me-Father-2)  
+[Forspoken](Forspoken)  
 [Forza Horizon 5](Forza-Horizon-5)  
 [Frostpunk 2](Frostpunk-2)  
 
