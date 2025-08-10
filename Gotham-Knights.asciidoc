@@ -22,10 +22,10 @@
 |-
 
 |**Known Issues**
-| I couldn't get FSR2 to work. It produce a visual bug where the screen was entirely static except for an outline of the player character
+|I couldn't get FSR2 to work. It produce a visual bug where the screen was entirely static except for an outline of the player character
 
 |**Notes**
-| 
+|-
 
 |**Reported By**
 |CriticalComposer
