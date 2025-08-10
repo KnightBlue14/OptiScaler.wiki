@@ -63,7 +63,7 @@
 
 ## G
 [God of War Ragnarok](God-of-War-Ragnarok)  
-[Gotham Knights](Gotham-Knights)
+[Gotham Knights](Gotham-Knights)   
 [Grand Theft Auto III - Definitive Edition](Grand-Theft-Auto-III-‐-Definitive-Edition)  
 [Grand Theft Auto: San Andreas - Definitive Edition](Grand-Theft-Auto-San-Andreas-‐-Definitive-Edition)  
 [Grand Theft Auto V Enhanced](Grand-Theft-Auto-V-Enhanced)  
@@ -140,7 +140,7 @@
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
 [Stellar Blade](Stellar-Blade)  
-[Still Wakes the Deep](Still-Wakes-the-Deep)
+[Still Wakes the Deep](Still-Wakes-the-Deep)   
 [Suicide Squad: Kill The Justice League](Suicide-Squad-Kill-The-Justice-League)
 
 ## T
