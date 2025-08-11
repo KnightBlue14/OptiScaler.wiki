@@ -52,7 +52,7 @@
 > [!NOTE]  
 > * **Presented with weird black artifacts on the top and bottom of your screen during movement, as shown in the image**  
 > * Seems to happen on some games when FSR 4.0.1 uses a preset ratio above Quality (1.5), meaning Native AA (1.0) or Ultra Quality (1.3) may cause this issue.  
-> * Affected games – Horizon Forbidden West, Cyberpunk 2077, Stalker 2.  
+> * Affected games – Horizon Forbidden West, Cyberpunk 2077, Stalker 2, Star Wars Jedi: Survivor.  
 > * Not present in God of War Ragnarok  
 > 
 > **"FIX"** – either try switching to a lower preset like Quality/Balanced, or download the FSR4.0.0 `amdxcffx64.dll` and place it in the same folder as `OptiScaler.dll`. OptiScaler will use the local 4.0.0 DLL instead of the global driver 4.0.1 for that particular game.  
