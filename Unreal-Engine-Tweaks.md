@@ -18,11 +18,3 @@ Edit `Engine.ini` and add
 [SystemSettings]
 r.FidelityFX.FSR3.UseNativeDX12=1
 ```
-
-#### When using FSR3.1 inputs game is crashing
-Edit `Engine.ini` and add
-```ini
-[SystemSettings]
-r.FidelityFX.FSR3.UseNativeDX12=1
-r.FidelityFX.FSR3.UseRHI=0
-```
