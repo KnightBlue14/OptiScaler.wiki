@@ -41,6 +41,7 @@
 [Dead Island 2](Dead-Island-2)  
 [Dead Space Remastered](Dead-Space-Remastered)  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
+[Diablo 4](Diablo-4)  
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
 [Dragon's Dogma 2](Dragons-Dogma-2)  
