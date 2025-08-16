@@ -101,6 +101,7 @@
 
 ## N
 [NINJA GAIDEN 2 Black](NINJA-GAIDEN-2-Black)  
+[Nioh 2 – The Complete Edition](Nioh-2-The-Complete-Edition)  
 [No Man's Sky](No-Man's-Sky)  
 
 ## O
