@@ -19,7 +19,8 @@
 |- Hud Fix 1, Allow Async
 
 |**Known Issues**
-|- N/A
+a|
+* `City Glow Effect -> Off` required to fix crashes with Opti if present
 
 |**Notes**
 |- Launch Command -dx12 on steam ect
