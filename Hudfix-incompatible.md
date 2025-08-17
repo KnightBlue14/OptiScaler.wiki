@@ -27,7 +27,6 @@
 * Stellar Blade
 * The Last of Us Part 1
 * Uncharted 4
-* Watch Dogs: Legion
 
 ---
 
