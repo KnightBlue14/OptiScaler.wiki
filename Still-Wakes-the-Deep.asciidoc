@@ -25,7 +25,7 @@
 a|
 * FSR 3.1 inputs crash without modifying - either set `EnableFfxInputs=false` _**OR**_ add https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing[FSR 3.1 UE Engine.ini tweaks]
 * Game doesn't provide any INI configs except GameUserSettings.ini, so you have to **create `Engine.ini`**, and after adding the commands, make it **read-only**, otherwise the game will delete it
-* After that, FSR 3.1 inputs will work
+* After that, FSR 3.1 inputs will work (still won't work on Native AA, only hooks on upscaling presets, Quality and below)
 
 |**Notes**
 |-
