@@ -1,1 +1,1 @@
-With new update hud problems fixed but if you enable optiframe generation games crashing after 2 3 min
+Dying Light 2 With new update hud problems fixed but if you enable optiframe generation games crashing after 2 3 min
