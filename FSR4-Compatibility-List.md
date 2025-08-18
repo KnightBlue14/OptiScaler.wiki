@@ -11,7 +11,6 @@
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
 > * While the new stable build is taking a while to get released, everyone can try the nightly test builds (mentioned as Experimental in the table)  
-> * Test builds have improved FSR4 support and pretty much fixed all the non-working games (excluding Vulkan and anti-cheat enabled games ofc).  
 > * Can try it here – [**Nightly builds**](https://github.com/optiscaler/OptiScaler/releases/tag/nightly)  
 
 ### FSR4 DLL Autolocating
