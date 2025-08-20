@@ -68,12 +68,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **342**  
+> **Working** :muscle: – **343**  
 > **Not working** :skull: – **9**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 19 August 2025_
+> _Last updated – 20 August 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -140,6 +140,7 @@ TEMPLATE FOR NEW ENTRIES
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/optiscaler/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
 | Cyberpunk 2077 |  ✔️ | ✅ | FSR3, XeSS  | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10), FSR4 crashes with DLSS inputs. If FSR3 inputs are not working, use XeSS inputs. When using [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG, after enabling DLSS-FG in-game, please restart game to apply. | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
+| Daemon x Machina Titanic Scion (Demo) | ✔️ | |  DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Daydream: Forgotten Sorrow | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c)|
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
 | [Dead Island 2](https://github.com/optiscaler/OptiScaler/wiki/Dead-Island-2) |  ✔️  | |  FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
@@ -171,7 +172,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game. DX11 only | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
 | Escape from Tarkov - SPT | ✔️ | |  DLSS | Works only for Singleplayer Tarkov (SPT) mod without EAC. Unity game, DX11. Use `FSR3.X/4 w/Dx12` |[1](https://github.com/user-attachments/assets/ee327080-60e0-4cf8-98b2-9d9e729b3f56)|
-| Escape Simulator 2 | ✔️ | ✅ | DLSS | (Demo) forced Ultra Performance preset. Needs scale override, DLSS option is found in the Dynamic Resolution setting | [1](https://github.com/user-attachments/assets/66116ee9-e432-4724-8843-45794e74bc21) 🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
+| Escape Simulator 2 | ✔️ | ✅ | DLSS | (Demo) forced Ultra Performance preset. Needs scale override, DLSS option is found in the Dynamic Resolution setting | [1](https://github.com/user-attachments/assets/66116ee9-e432-4724-8843-45794e74bc21) <br>🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
 | Eternal Strands |  ✔️  | |   DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | |  DLSS, FSR3.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
 | Evil West |  ✔️  | |   DLSS  | Run game with `-dx12` launch option, DX11 mode has low performance and severe shimmer | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
@@ -293,7 +294,7 @@ TEMPLATE FOR NEW ENTRIES
 | Nioh 2 | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, needs AutoExposure | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
 | Nobody Wants To Die | ✔️ | ✅ | DLSS, FSR3, XeSS | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man’s Sky](https://github.com/optiscaler/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
-| No Rest For The Wicked | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) 🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
+| No Rest For The Wicked | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) <br>🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
 | Observer: System Redux | ✔️ |  | DLSS  | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
 | Oddsparks: An Automation Adventure | ✔️ | | DLSS | Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b)|
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
@@ -309,7 +310,7 @@ TEMPLATE FOR NEW ENTRIES
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
 | POOLS | ✔️ | | DLSS | DX11 Game, Use FSR 3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
-| Psycho Fear | ✔️ | | DLSS | Enable Non-Linear sRGB Input to fix flickering screen | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
+| Psycho Fear | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✔️ | | DLSS |Use DLSS. FSR input not detected | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
@@ -331,7 +332,7 @@ TEMPLATE FOR NEW ENTRIES
 | Riven | ✔️ |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/a074623c-9634-403b-95e4-954cc1689426) |
 | Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game**.| [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
 | [RoboCop: Rogue City](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  |  | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
-| RoboCop: Rogue City - Unfinished Business |  ✔️  |  | DLSS | Requires Non-Linear sRGB Input to be activated else the screen flashes black frames | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
+| RoboCop: Rogue City - Unfinished Business |  ✔️  |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
 | Romancelvania | ✔️ | | DLSS | Create shortcut with -dx12 launch parameter, DX11 mode has low performance | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
 | Rune Factory Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` need to set in OptiScaler.ini to avoid crash on boot | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Sackboy: A Big Adventure | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) |
