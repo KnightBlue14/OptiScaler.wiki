@@ -153,7 +153,7 @@ TEMPLATE FOR NEW ENTRIES
 | Desordre | ✔️ | |  DLSS | XeSS may have graphical issues with some Opti versions, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
 | Diablo II: Resurrected |  ✔️  | |  DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
-| Diablo IV | ✔️ | |  DLSS | Use Dx12 |
+| [Diablo IV](https://github.com/optiscaler/OptiScaler/wiki/Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
 | [Doom Eternal](https://github.com/optiscaler/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  | |
 | [Doom: The Dark Ages](https://github.com/optiscaler/OptiScaler/wiki/Doom-The-Dark-Ages) |  ❌  | |  DLSS, FSR, XeSS  | Vulkan  | |
@@ -171,7 +171,7 @@ TEMPLATE FOR NEW ENTRIES
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game. DX11 only | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
-| Escape from Tarkov - SPT | ✔️ | |  DLSS | Works only for Singleplayer Tarkov (SPT) mod without EAC. Unity game, DX11. Use `FSR3.X/4 w/Dx12` |[1](https://github.com/user-attachments/assets/ee327080-60e0-4cf8-98b2-9d9e729b3f56)|
+| [Escape from Tarkov - SPT](https://github.com/optiscaler/OptiScaler/wiki/Escape-from-Tarkov-(SPT)) | ✔️ | |  DLSS | Works only for Singleplayer Tarkov (SPT) mod without EAC. Unity game, DX11. Use `FSR3.X/4 w/Dx12` |[1](https://github.com/user-attachments/assets/ee327080-60e0-4cf8-98b2-9d9e729b3f56)|
 | Escape Simulator 2 | ✔️ | ✅ | DLSS | (Demo) forced Ultra Performance preset. Needs scale override, DLSS option is found in the Dynamic Resolution setting | [1](https://github.com/user-attachments/assets/66116ee9-e432-4724-8843-45794e74bc21) <br>🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
 | Eternal Strands |  ✔️  | |   DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | |  DLSS, FSR3.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
@@ -192,7 +192,7 @@ TEMPLATE FOR NEW ENTRIES
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fobia – St. Dinfna Hotel | ✔️| | DLSS | Create shorcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/c8aca27b-7d30-4acc-b47e-5e94500e5a83) |
 | Forgive Me Father 2 | ✔️ | | DLSS | Create shorcut with -dx12 launch parameter, Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/db2d8b31-3a9b-446e-a16e-8418875d76fd)|
-| Forspoken | ✔️ || DLSS | OptiScaler.dll must be renamed to d3d12.dll to detect DLSS input | [1](https://github.com/user-attachments/assets/c5a632eb-8a97-47d9-8b4a-ea26b6d904a8)|
+| [Forspoken](https://github.com/optiscaler/OptiScaler/wiki/Forspoken) | ✔️ || DLSS | OptiScaler.dll must be renamed to d3d12.dll to detect DLSS input | [1](https://github.com/user-attachments/assets/c5a632eb-8a97-47d9-8b4a-ea26b6d904a8)|
 | Fort Solis |  ✔️  | ✅ |  FSR3, DLSS | **Officially supported game**. Use FSR3 in game settings, DLSS has some ghosting next to the main character and more shimmer| [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54) <br>🐧[1](https://github.com/user-attachments/assets/cdf3fc82-b887-4b75-b93a-52b92e3fa5f0) | 
 | [Forza Horizon 5](https://github.com/optiscaler/OptiScaler/wiki/Forza-Horizon-5) |  ✔️  |  |  DLSS | Needs [Fakenvapi](Fakenvapi) and using the [ASI method](https://github.com/optiscaler/OptiScaler/wiki/Forza-Horizon-5), if crashing, try setting `EnableFsr2Inputs=false` in OptiScaler.ini | [1](https://github.com/user-attachments/assets/e4156d14-43c2-4a3d-8b9c-1d0eb21b7a30) |
 | Forza Motorsport |  ✔️  |  |  DLSS | Requires [Fakenvapi](Fakenvapi) and setting `EnableFsr2Inputs=false` in OptiScaler.ini | [1](https://github.com/user-attachments/assets/81157eb2-1f71-4058-890a-4ddf4d1f6b54) [2](https://github.com/user-attachments/assets/5b509cd1-e0ed-4300-9334-0602477d1866) <br> |
@@ -205,7 +205,7 @@ TEMPLATE FOR NEW ENTRIES
 | Ghostrunner II | ✔️ | ✅ | FSR2, XeSS, DLSS | Game must run in Dx12 (`-dx12`), spoofing seems to cause a big performance overhead, so recommended to use FSR or XeSS inputs  | [1](https://github.com/user-attachments/assets/c23d2906-3504-4277-b59c-e588b7bc1a4e) <br>🐧[1](https://github.com/user-attachments/assets/631052a3-c49c-45e2-a09d-4af1731d45e1) [2](https://github.com/user-attachments/assets/29ec94b0-d02f-4a92-888c-4b910d2e9c4c) [3](https://github.com/user-attachments/assets/205e7c8f-d55d-43b0-903a-6311aced513e) |
 | Ghostwire: Tokyo |  ✔️  | |  DLSS, FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
 | God of War |  ✔️  | ✅ |  DLSS  | **Dx11 game**, use FSR3.X/4 w/Dx12, [Non-Linear sRGB Input](#Image-Quality) seems to look the best; use [Fakenvapi](Fakenvapi) to fix performance  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) <br>🐧[1](https://github.com/user-attachments/assets/5b4eb08b-cdae-404f-b21f-4d5c2feb0e0a) |
-| Gotham Knights | ✔️ |  | DLSS |   | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) |
+| [Gotham Knights](https://github.com/optiscaler/OptiScaler/wiki/Gotham-Knights) | ✔️ |  | DLSS |   | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) |
 | Gori: Cuddly Carnage | ✔️ |  | DLSS | XeSS has graphical issues | [1](https://github.com/user-attachments/assets/cbeb5ce7-f6ea-457f-b089-b498f2fcb508)|
 | [Grand Theft Auto: San Andreas – Definitive Edition](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | [Grand Theft Auto V Enhanced](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto-V-Enhanced) |  ✔️  | |  FSR, DLSS  | **Officially supported game**. To stop crashes with OptiScaler, either set `Dxgi=false` or add [Fakenvapi](Fakenvapi) (also enables DLSS inputs)  | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb) [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
@@ -291,7 +291,7 @@ TEMPLATE FOR NEW ENTRIES
 | Neverness to Everness | ✔️ | | DLSS | Use OptiScaler as `winmm.dll`, requires Fakenvapi | [1](https://github.com/user-attachments/assets/75ef5d3c-addf-40e2-b292-7bc2000667ac) |
 | Nightingale | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/22d70a57-bac5-47bf-89f8-106afa67cfad)|
 | [NINJA GAIDEN 2 Black](https://github.com/optiscaler/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  |  | DLSS, XeSS  | **Officially supported game** (with [AMD FSR Technical Preview](https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-FSR-TECH-PREVIEW.html) driver). Played Gamepass version with XeSS: place OptiScaler next to `NINJAGAIDEN2BLACK.exe`, not the `wingdk.exe`. Observed flickering in cutscenes, checking [Non-Linear sRGB Input](#Image-Quality) fixed this | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
-| Nioh 2 | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, needs AutoExposure | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
+| [Nioh 2](https://github.com/optiscaler/OptiScaler/wiki/Nioh-2-The-Complete-Edition) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, needs AutoExposure | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
 | Nobody Wants To Die | ✔️ | ✅ | DLSS, FSR3, XeSS | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43)  |
 | [No Man’s Sky](https://github.com/optiscaler/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
 | No Rest For The Wicked | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) <br>🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
@@ -378,7 +378,7 @@ TEMPLATE FOR NEW ENTRIES
 | Stranger of Paradise: Final Fantasy Origin | ✔️ | | DLSS | Use `Dx11Upscaler=fsr31_12` in OptiScaler.ini to prevent crashing during startup | [1](https://github.com/user-attachments/assets/80b91588-6a13-49b5-aa54-c5397e17b97d)|
 | Stranded: Alien Dawn | ✔️ | | DLSS | FSR2 inputs don’t seem to work | [1](https://github.com/user-attachments/assets/0967d562-333b-4d41-9ea1-175f1cfbb11f)|
 | Strayed Lights | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/0f35df46-6824-49fc-9ac6-e659d30b286b) |
-| Suicide Squad: Kill the Justice League | | | DLSS, FSR | EAC game in both single player and multiplayer – works with EAC bypass – tested FSR 3.0/3.1/XeSS, LukeFz FG injection some time ago, OptiFG probably works | |
+| [Suicide Squad: Kill the Justice League](https://github.com/optiscaler/OptiScaler/wiki/Suicide-Squad-Kill-The-Justice-League) | | | DLSS, FSR | EAC game in both single player and multiplayer – works with EAC bypass – tested FSR 3.0/3.1/XeSS, LukeFz FG injection some time ago, OptiFG probably works | |
 | Sumerian Six | ✔️ |  | DLSS | Enable FSR Non-Linear sRGB Input otherwise screen will flash constantly | [1](https://github.com/user-attachments/assets/08628021-7ebd-43f1-838d-03232e112171)|
 | Supraland |  ✔️  |  | DLSS  | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/2d92e61c-68b5-4c25-bab8-14936e9d8abb) |
 | Supraland : Six inches under| ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b865f172-e46b-423d-9df4-cf07cdbbb273) |
