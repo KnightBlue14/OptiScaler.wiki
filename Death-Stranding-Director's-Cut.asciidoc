@@ -1,33 +1,32 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre12
+|0.7.8
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|SteamOS
+|Windows 11
 
 |**GPU**
-|AMD 780M (Legion Go S Z1E)
+|AMD RX 9070 XT
 
 |**Inputs**
-|XeSS, DLSS (check below)
+|DLSS, XeSS
 
 |**Settings**
-|-
+|For FSR4 output, try `Non-Linear PQ Input` - may improve image quality.
 
 |**FG-Settings**
 |Opti FG on / HUDFix 2 / Immediate Capture On / Async On
 
 |**Known Issues**
-a|
-* DLSS inputs require Fakenvapi, but might not show up, in that case use XeSS inputs
+|-
 
 |**Notes**
-|XeSS inputs are consistent
+|-
 
 |**Reported By**
-|onehoon
+|onehoon (FG), san9 (rest)
 |=== 
