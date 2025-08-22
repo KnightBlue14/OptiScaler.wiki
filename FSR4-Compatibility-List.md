@@ -118,7 +118,7 @@ TEMPLATE FOR NEW ENTRIES
 | Bleak Faith: Forsaken |  ✔️  |  | DLSS  | Launch game with `-dx12` parameter  | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
 | Blind Fate: Edo no Yami | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/02207259-81f7-416a-8004-b89d8ce63a39)|
 | Bloodhound | ✔️ | | DLSS, FSR3 | Create a shortcut with `-dx12` launch parameter |[1](https://github.com/user-attachments/assets/93a83d27-5fb3-4563-a6f6-10c9a149bda1)|
-| Bright Memory |  | ✅ | DLSS | Launch game with `-dx12`. Only enables DLSS inputs if RT is also enabled | 🐧[1](https://github.com/user-attachments/assets/d73d5495-214d-4e81-8879-9efa574b588f)|
+| Bright Memory |  | ✅ | DLSS | Launch game with `-dx12`. Only enables DLSS inputs if RT is also enabled. Needs Nvidia spoof to expose DLSS and "RTX" options | 🐧[1](https://github.com/user-attachments/assets/d73d5495-214d-4e81-8879-9efa574b588f)|
 | Bright Memory: Infinite |  ✔️  |  | DLSS, FSR | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53) [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
 | Broken Pieces | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34)|
 | Brothers: A Tale of Two Sons Remake | ✔️ | |  DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/cc6978e6-57e9-4c6e-b792-363b7dc6ee4f)|
