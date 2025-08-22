@@ -28,7 +28,7 @@
 > * Env Vars/Settings (e.g Steam Launch Options) <br>
     RDNA4: `PROTON_FSR4_UPGRADE=1` <br>
     RDNA3: `PROTON_FSR4_UPGRADE=1` + `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`, and in OptiScaler.ini set`Fsr4Update=true`
-> * Make sure to be on latest mesa git
+> * Make sure to be on Mesa 25.2.0 or newer
 > * Setup OptiScaler as usual, and all should work :)
 
 ### DirectX 12 Agility SDK for Windows 10
