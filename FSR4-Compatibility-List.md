@@ -10,7 +10,7 @@
 
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
-> * **0.7.8** was released, there are no newer Nightlies at the moment
+> * **0.7.9** was released, there are no newer Nightlies at the moment
 > * ~While the new stable build is taking a while to get released, everyone can try the nightly test builds (mentioned as Experimental in the table)~  
 > * Can try it here – [**Nightly builds**](https://github.com/optiscaler/OptiScaler/releases/tag/nightly)  
 
