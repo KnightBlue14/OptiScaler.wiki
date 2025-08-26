@@ -22,8 +22,10 @@
 
 ### FSR4 Linux Setup
 > [!NOTE]
+> _**FSR 4.0.2 requires [Proton-EM 10.0-2D](https://github.com/Etaash-mathamsetty/Proton/releases/tag/EM-10.0-2D) in order to work**_
+>  
 > Setup guide is for https://github.com/Etaash-mathamsetty/Proton/releases  
-> * Grab release Proton-EM 10.0-23 or newer OR Proton-GE 10.4 OR Proton Experimental Bleeding Edge
+> * Grab release Proton-EM 10.0-2D or newer OR Proton-GE 10.4 OR Proton Experimental Bleeding Edge
 > * Extract the proton into `~/.local/share/Steam/compatibilitytools.d/`, then either set this proton globally in steam as default or manually set game to use it
 > * Env Vars/Settings (e.g Steam Launch Options) <br>
     RDNA4: `PROTON_FSR4_UPGRADE=1` <br>
