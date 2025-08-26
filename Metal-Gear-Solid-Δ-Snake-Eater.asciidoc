@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+|v0.9.0-pee1
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Windows 11 24H2
+
+|**GPU**
+|Radeon RX 7900 XTX
+
+|**Inputs**
+|DLSS 4, FSR
+
+|**Settings**
+|HUD Fix 2+ & Force Reflex (Force Enabled)
+
+|**FG-Settings**
+|Optiscaler (Upscaler) -> FSR FG
+
+|**Known Issues**
+a|
+* After some brief testing, it appears that selecting `Optiscaler (Upscaler) -> XeFG` doesn't work. (See Notes section for a solution.)
+
+|**Notes**
+a|
+* The game has slight ghosting/garbling around the HUD; enabling HUD Fix 2+ will completely eliminate this.
+
+|**Reported By**
+|btanis20
+|=== 
