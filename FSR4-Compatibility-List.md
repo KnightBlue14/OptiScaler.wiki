@@ -436,7 +436,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Wild Hearts](https://github.com/optiscaler/OptiScaler/wiki/Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux with WIP FSR4 support as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | Witchfire |  ✔️  |  | DLSS |   |   |
 | Wo Long: Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
-| Wolfenstein: Youngblood |  ❌  |  | DLSS | Vulkan | Optiscaler Nvidia GPU spoofing can't expose Ray Tracing option AMD/Intel - game uses early draft Nvidia Vulkan RT extensions |
+| Wolfenstein: Youngblood |  ❌  |  | DLSS | Vulkan - Optiscaler Nvidia GPU spoofing can't expose Ray Tracing option on AMD/Intel - game uses early draft Nvidia Vulkan RT extensions |  |
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is needed | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
