@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.7-pre1, 0.7.7-pre12
+|0.7.9
 
 |**Filename**
 |`dxgi.dll`
@@ -26,9 +26,11 @@
 
 |**Notes**
 a|
-* FSR2 inputs work, but require using `Fsr2Pattern=true` in `nvngx.ini`
-* Latest version of the game updated to FSR 3.1, and FFX inputs work just fine
+* FSR2 inputs work, but require using `Fsr2Pattern=true` in `nvngx.ini`.
+* Latest version of the game updated to FSR 3.1, and FFX inputs work just fine.
+* Spoofing to NVIDIA incurs a performance penalty, better use `Dxgi=false` and stick to FSR inputs.
+* For DLSS inputs without the performance penalty, try https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, san9
 |=== 
