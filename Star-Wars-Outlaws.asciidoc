@@ -23,6 +23,7 @@
 
 |**Known Issues**
 a|
+* Full game was updated to FSR 3.1, so the below fix should no longer be needed - demo is still FSR 3.0 tho
 * Game uses a custom FSR 3.0 interface which results in a crash when Optiscaler tries hooking the inputs. To fix crashes, set `Fsr3=false` in Optiscaler.ini and use DLSS or XeSS inputs
 
 |**Notes**
