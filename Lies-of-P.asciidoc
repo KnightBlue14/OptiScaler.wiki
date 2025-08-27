@@ -26,8 +26,8 @@
 
 |**Notes**
 a|
-* Old game versions: FSR2 inputs work, but require using `Fsr2Pattern=true` in `OptiScaler.ini`.
-* Recent game versions: updated to FSR 3.1, and FFX inputs work just fine.
+* Game version older than 1.8.0.0: FSR2 inputs work, but require using `Fsr2Pattern=true` in `OptiScaler.ini`.
+* Game version 1.8.0.0 and newer: updated to FSR 3.1, and FFX inputs work just fine.
 * Spoofing to NVIDIA incurs a performance penalty, better use `Dxgi=false` and stick to FSR inputs.
 * For DLSS inputs without the performance penalty, try https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 
