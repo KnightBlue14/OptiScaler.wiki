@@ -49,6 +49,7 @@
 
 ## E
 [Echo Point Nova](Echo-Point-Nova)  
+[Echoes of the End](Echoes-of-the-End)  
 [Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed)  
 [Escape from Tarkov (SPT)](Escape-from-Tarkov-(SPT))  
 
