@@ -70,7 +70,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **344**  
+> **Working** :muscle: – **345**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -277,6 +277,8 @@ TEMPLATE FOR NEW ENTRIES
 | Medieval Dynasty | ✔️ |  | XeSS |  | [1](https://github.com/user-attachments/assets/f072086b-bd14-4a06-bf84-f557304a6589) |
 | Memory’s Reach (Demo) | ✔️ | ✅ | DLSS | **DX11 game**, use FSR3.X/4 w/Dx12. In-game FSR is just FSR1 | [1](https://github.com/user-attachments/assets/f624ef20-403e-4111-8e37-0eda6f0e2526) <br>🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
 | METAL EDEN (Demo) |  ✔️  |  | DLSS, FSR |  FSR3.1 inputs require `Engine.ini` commands from [Wiki link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) |  
+| Metal Gear Solid Delta: Snake Eater |  ✔️  |  | DLSS |  | 
+[1](https://github.com/user-attachments/assets/f4c218e6-74f9-448e-8db8-2f9040e538ec) |  
 | [Metro Exodus: Enhanced Edition](https://github.com/optiscaler/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard |
 | [Microsoft Flight Simulator 2020](https://github.com/optiscaler/OptiScaler/wiki/Microsoft-Flight-Simulator-2020) |  ✔️  |   | DLSS  |  Works with Windows 11, crashes with Windows 10 even with [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) |
 | [Microsoft Flight Simulator 2024](https://github.com/optiscaler/OptiScaler/wiki/Microsoft-Flight-Simulator-2024) |  ✔️  |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
