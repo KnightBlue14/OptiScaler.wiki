@@ -1,19 +1,19 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre11
+|0.7.9
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 10
+|Windows 11
 
 |**GPU**
 |Radeon RX 9070 XT
 
 |**Inputs**
-|FSR3.0, XeSS; DLSS not viable for AMD
+|FSR3.0, XeSS, DLSS
 
 |**Settings**
 |`Dxgi=false`
@@ -24,13 +24,15 @@
 |**Known Issues**
 a|
 * Spoofing causes blue texture corruptions on AMD/Intel - hence `Dxgi=false`
-* Native coupled FSR 3.0 FG doesn't play well with Optiscaler when replacing upscaler (not smooth, drunken feeling)
+* Native coupled FSR 3.0 FG doesn't play well with Optiscaler when replacing the upscaler (not smooth, drunken feeling).
 * In-Game resolution scale resets after launch, i.e. 100% -> 100%, 75% -> 66% (goes to closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.)
-* XeSS input only works for XeSS output or FSR4 output as of writing.
+* XeSS input only works for XeSS output or FSR4 output.
+* Photo mode is broken when using FSR4.
 
 |**Notes**
-|-
+a|
+* DLSS inputs (upscaler & frame generation) require https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 
 |**Reported By**
-|sashascurtu
+|san9
 |=== 
