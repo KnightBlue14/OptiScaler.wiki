@@ -27,7 +27,6 @@ a|
 * Native coupled FSR 3.0 FG doesn't play well with Optiscaler when replacing the upscaler (not smooth, drunken feeling).
 * In-Game resolution scale resets after launch, i.e. 100% -> 100%, 75% -> 66% (goes to closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.)
 * XeSS input only works for XeSS output or FSR4 output.
-* Photo mode is broken when using FSR4.
 
 |**Notes**
 a|
