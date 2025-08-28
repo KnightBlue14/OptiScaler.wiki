@@ -16,10 +16,10 @@
 |FSR3.0, XeSS, DLSS
 
 |**Settings**
-|`Dxgi=false`
+|`Dxgi = false`
 
 |**FG-Settings**
-|-
+|`FGType = nukems`
 
 |**Known Issues**
 a|
