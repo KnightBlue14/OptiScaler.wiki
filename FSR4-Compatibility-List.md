@@ -70,12 +70,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **345**  
+> **Working** :muscle: – **346**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 26 August 2025_
+> _Last updated – 29 August 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -164,6 +164,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Dragon’s Dogma II](https://github.com/optiscaler/OptiScaler/wiki/Dragons-Dogma-2) |  ✔️  | |  FSR3, DLSS  | Set `FGType=nofg`; DLSS input also "works", but breaks GUI, to fix GUI try enabling options under Root Signatures tab (specifically `Restore Compute Root Signature`, reported by a user)  | [1](https://github.com/user-attachments/assets/f9df3dca-10d1-4471-a89e-65e3354a9c08)  |
 | [Dying Light 2](https://github.com/optiscaler/OptiScaler/wiki/Dying-Light-2)  |  ✔️  | ✅ |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown .dlls |
+| Echoes of the end | ✔️ | | DLSS, FSR3.1 | Use [Non-Linear sRGB Input](https://github.com/optiscaler/OptiScaler/wiki/FSR4-Compatibility-List#Image-Quality) to fix screen flicker. FSR3.1 input crashes when selected. To fix this, create an engine.ini file in the <AppData\Local\TheDarken\Saved\Config\Windows\> directory and add the fsr3.1 commands from [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) page. NOTE: Set Engine.ini to Read-only to prevent the game from deleting it at launch.| [1](https://github.com/user-attachments/assets/cbdcb032-cf75-445a-9477-8ba0cbe21165)|
 | Echoes of Yi: Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) |
 | Edge of Eternity | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c0059e05-f134-46af-8b85-aa00234ca702)|
