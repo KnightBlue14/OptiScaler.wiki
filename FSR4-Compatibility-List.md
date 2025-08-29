@@ -70,7 +70,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **346**  
+> **Working** :muscle: – **347**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -144,6 +144,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Crysis 3 Remastered](https://github.com/optiscaler/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
 | Cyberpunk 2077 |  ✔️ | ✅ | FSR3, XeSS, DLSS, FSR4  | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). If FSR3 inputs are not working, use XeSS inputs. When using [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG, after enabling DLSS-FG in-game, please restart game to apply. On Linux, DLSS inputs are fine. FSR4 in-game is a preset, can be exposed in-game from game ini regardless of GPU hardware when using Opti. It's using FFX inputs (FSR 3.1) - can also be used as an upscaler input for FSR 3.1 / XeSS / FSR4. | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) |
 | Daemon x Machina Titanic Scion (Demo) | ✔️ | |  DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
+| Dakar Desert Rally | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
 | Daydream: Forgotten Sorrow | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c)|
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
 | [Dead Island 2](https://github.com/optiscaler/OptiScaler/wiki/Dead-Island-2) |  ✔️  | |  FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
