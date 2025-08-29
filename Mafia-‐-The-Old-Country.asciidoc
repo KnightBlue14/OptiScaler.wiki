@@ -23,12 +23,11 @@
 
 |**Known Issues**
 a|
-* As of v1.0, DLSS Frame Generation isn't functioning properly, so Nukem's DLSS-to-FSRG method will not recognize that it's toggled on.
 * Using OptiFG causes HUD elements to garble and/or ghost, even when toggling on `FG HUD Fix`. (Please see the Notes section for a workaround.)
 
 |**Notes**
 a|
-* If you decide to play the game HUD-less, then you won't come across any visual issues when using OptiFG
+* After August 2025 Patch, in-game DLSS Frame Gen is working so you'll be able to use Nukems' DLSS-to-FSRG.
 
 |**Reported By**
 |btanis20
