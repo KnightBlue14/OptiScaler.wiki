@@ -7,6 +7,7 @@
 > * Please check the [general compatibility list](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
 > * **Linux** devs managed to get FSR4 working on RDNA3 – performance overhead explains why no official support (yet?) 
+> * While RDNA3 is not officially supported it has been tested and working. (ymmv)
 
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
