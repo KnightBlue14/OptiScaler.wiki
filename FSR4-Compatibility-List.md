@@ -308,7 +308,7 @@ TEMPLATE FOR NEW ENTRIES
 |Outcast: A New Beginning |  ✔️ |  | DLSS | Run game with `-dx12` launch option,  Copy files into `.\Outcast - A New Beginning\O2\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | Outriders |  ✔️  |  | DLSS | DX12 | [1](https://github.com/user-attachments/assets/dba6e9f4-bd0d-4e23-b2c0-f28bba5651a6)|
 | Outpost: Infinity Siege |  ✔️  |  | DLSS, FSR3, XeSS |  | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
-| Pacific Drive |  ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi) |
+| Pacific Drive |  ✔️  | ✅ | DLSS  | Use [Fakenvapi](Fakenvapi) - Linux RDNA3 with FSR4+FG: HUDfix to stabilize the ui.  Use OptiFG to enable FG, nukem cant enable DLSS FG in game menu | 0 <br>🐧[1](https://github.com/user-attachments/assets/4f0e228d-6477-4455-9514-49aa1bd5d7d7)
 | [Palworld](https://github.com/optiscaler/OptiScaler/wiki/Palworld) | ✔️ | ✅ | DLSS | Need to force Dx12 to not get jitter artifacts, Linux needs dx12 or it will crash on intro screen | [1](https://github.com/user-attachments/assets/28812f00-a1e2-4b8f-a438-a90f0c246eaf) <br>🐧[1](https://github.com/user-attachments/assets/d36bf709-065c-4dae-811b-aace2408991e) |
 | Panicore | ✔️ | | DLSS, FSR2.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/0f6bb504-9719-43c0-8567-1a31372e9148)|
 | Party Animals |  ❌  | ✅ | DLSS  |   | 🐧[1](https://github.com/user-attachments/assets/4ad74da9-8901-4557-93dc-8f9af10b6779)  |
