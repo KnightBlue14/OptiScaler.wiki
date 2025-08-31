@@ -13,13 +13,13 @@
 |Radeon RX 7900 XTX
 
 |**Inputs**
-|DLSS 4, FSR
+|DLSS 4, FSR 3
 
 |**Settings**
-|HUD Fix 2+ & Force Reflex (Force Enabled)
+|`HUD Fix 2+ & Force Reflex (Force Enabled)` for OptiFG
 
 |**FG-Settings**
-|Optiscaler (Upscaler) -> FSR FG
+|Optiscaler (Upscaler) -> FSR FG or Nukem's DLSSG -> DLSS FG
 
 |**Known Issues**
 a|
@@ -28,6 +28,12 @@ a|
 |**Notes**
 a|
 * The game has slight ghosting/garbling around the HUD; enabling HUD Fix 2+ will completely eliminate this.
+* As of Ver. 1.1.2, the game still doesn't feature DLSS Frame Generation, FSR 3 Frame Generation and Nvidia Reflex. However, the game contains those necessary plugins; it's just not visible in the Graphics Settings to the end user. To enable them, go to C:\Users\[User Name]\App Data\Local\MGSDelta\Saved\Config\Windows and click on `Engine.ini`. Scroll all the way to the bottom and add the following lines below:
+* After adding those lines, add `dlss-to-fsr3-amd-is-better.dll` and FakeMichau's `fakenvapi` into the root game folder and you'll see both Nukems' DLSSG and Anti-Lag 2/XeLL working.
+
+[SystemSettings] t.Streamline.Reflex.Enable=1 r.Streamline.DLSSG.Enable=1 (DLSS Frame Gen and Reflex; line break after each line)
+
+[SystemSettings] r.FidelityFX.FI.Enabled=1 (FSR 3 Frame Gen; line break after each line)
 
 |**Reported By**
 |btanis20
