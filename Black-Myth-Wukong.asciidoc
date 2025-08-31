@@ -1,10 +1,10 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.9
+|0.9.0-pre2
 
 |**Filename**
-|`dxgi.dll`
+|`dxgi.dll`, `winmm.dll`
 
 |**OS**
 |Windows 11
@@ -19,7 +19,7 @@
 |`Dxgi = false`
 
 |**FG-Settings**
-|`FGType = nukems`
+|`FGType = nukems`; 0.9.0 onwards: DLSSG via Streamline input, FSRFG or XeFG output
 
 |**Known Issues**
 a|
