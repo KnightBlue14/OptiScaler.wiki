@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler 0.7.8
+|0.9.0-pre2
 
 |**Filename**
 |`dxgi.dll`, `version.dll`, `dbghelp.dll`, `winmm.dll`
@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|-
+|nukems; 0.9.0 onwards: DLSSG via Streamline input, FSRFG or XeFG output
 
 |**Known Issues**
 a|
