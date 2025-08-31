@@ -7,7 +7,7 @@
 > ![image](https://github.com/user-attachments/assets/bdd6bc63-1729-4d53-872a-1ca482859a81)
 
 > [!NOTE]
-> _Since 0.7.7-Pre8, forced debugging is disabled. If you want to send a log file, set `LogLevel=0` and `LogToFile=true` and zip the log if it's too big._
+> _If you want to send a log file, set `LogLevel=0` and `LogToFile=true`, reproduce the issue and zip the log if it's too big._
 
 > [!NOTE]
 > * Pressing **`Insert`** should open the Optiscaler **Overlay** in-game with all of the options (_`ShortcutKey=` can be changed in the config file_). 
@@ -48,7 +48,9 @@ For more info, please check [Readme - How it works?](https://github.com/optiscal
 
 **2.** Rename OptiScaler's `OptiScaler.dll` (for old versions, it's `nvngx.dll`) to one of the [supported filenames](#optiscaler-supports-these-filenames) (preferred `dxgi.dll`, but depends on the game)$`^1`$  
 
+* **Spoofing** is always **enabled** by default. If you want to disable it, then set `Dxgi=false` in _**OptiScaler.ini**_.
 * **Step 3** is no longer needed since **0.7.7-pre12/0.7.8** - only required in some rare edge case where Optiscaler can't automatically locate `nvngx_dlss.dll` when spoofing - in such cases, just notify us and we'll improve the locator
+* With the changes mentioned above, spoofing working properly means `nvngx replacement: Exists` will be mentioned in the Opti Overlay, and that's the important part, `nvngx.dll: Doesn't Exist` is irrelevant if nvngx replacement exists.
 
 ~**3a.** **Either** locate the `nvngx_dlss.dll` file (for UE games, generally in one of the subfolders under `Engine/Plugins`), create a copy, rename the copy to `nvngx.dll` and put it beside Optiscaler~    
 
