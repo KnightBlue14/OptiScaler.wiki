@@ -27,7 +27,7 @@
 >  
 > Setup guide is for Linux Proton with FSR4 
 > * Use [ProtonUp-QT](https://github.com/DavidoTek/ProtonUp-Qt) or similar to download and install a supported version of proton for steam games. When installing a new version with steam make sure that steam is closed or restart steam to access the installed version.
-> * Grab release [Proton-EM](https://github.com/Etaash-mathamsetty/Proton) 10.0-2D or newer OR [Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom) 10.4 OR [proton-cachyos](https://github.com/CachyOS/proton-cachyos) 10.0-20250623 OR Steam Proton Experimental Bleeding Edge
+> * Grab release [Proton-EM](https://github.com/Etaash-mathamsetty/Proton) 10.0-2D, or newer OR [Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom) 10.4, OR [proton-cachyos](https://github.com/CachyOS/proton-cachyos) 10.0-20250623, OR Steam Proton Experimental Bleeding Edge
 > * Extract the proton into `~/.local/share/Steam/compatibilitytools.d/`, then either set this proton globally in steam as default or manually set game to use it
 > * Env Vars/Settings (e.g Steam Launch Options) <br>
     RDNA4: `PROTON_FSR4_UPGRADE=1` <br>
@@ -222,7 +222,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Gun Jam | ✔️ | | DLSS || [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd)|
 | Haste | ✔️ |  |  DLSS, FSR2 | **Dx11 game**, use FSR3.X/4 w/Dx12.| [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072) |
-| [Hellblade: Senua’s Sacrifice](https://github.com/optiscaler/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | ⛔ |  DLSS  | OptiFG only upscales to FSR 3.1.5 +FG, cannot get nukems to register DLSS->FSR3.   |
+| [Hellblade: Senua’s Sacrifice](https://github.com/optiscaler/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | ⛔ | DLSS, FSR1 | OptiFG only upscales to FSR 3.1.5 +FG, cannot get nukems to register DLSS->FSR3.   |
 | Hell is Us (Demo) | ✔️ | ✅ | FSR3, DLSS | | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed) <br>🐧[1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
 | Hell Pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
