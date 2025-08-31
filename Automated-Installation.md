@@ -7,7 +7,7 @@
 > ![image](https://github.com/user-attachments/assets/bdd6bc63-1729-4d53-872a-1ca482859a81)
 
 > [!NOTE]
-> _Since 0.7.7-Pre8, forced debugging is disabled. If you want to send a log file, set `LogLevel=0` and `LogToFile=true` and zip the log if it's too big._
+> _If you want to send a log file, set `LogLevel=0` and `LogToFile=true`, reproduce the issue and zip the log if it's too big._
 
 ## Automated
 
