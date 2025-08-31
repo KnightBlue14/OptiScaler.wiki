@@ -73,11 +73,11 @@
 
 > [!TIP]  
 > **Working** :muscle: – **347**  
-> **Not working** :skull: – **10**  
+> **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 29 August 2025_
+> _Last updated – 31 August 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
