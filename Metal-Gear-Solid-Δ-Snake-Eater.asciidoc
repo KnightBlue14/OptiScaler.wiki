@@ -16,10 +16,10 @@
 |DLSS 4, FSR 3
 
 |**Settings**
-|`HUD Fix 2+ & Force Reflex (Force Enabled)` for OptiFG
+|"HUD Fix 2+ & Force Reflex (Force Enabled)" for OptiFG
 
 |**FG-Settings**
-|Optiscaler (Upscaler) -> FSR FG or Nukem's DLSSG -> DLSS FG
+|"Optiscaler (Upscaler) -> FSR FG" or "Nukem's DLSSG -> DLSS FG"
 
 |**Known Issues**
 a|
