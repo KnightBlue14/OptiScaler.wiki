@@ -72,12 +72,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **347**  
+> **Working** :muscle: – **348**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 31 August 2025_
+> _Last updated – 02 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -151,6 +151,7 @@ TEMPLATE FOR NEW ENTRIES
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
 | [Dead Island 2](https://github.com/optiscaler/OptiScaler/wiki/Dead-Island-2) |  ✔️  | |  FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
+| Dead Rising Deluxe Remaster | ✔️ | | FSR3, XESS, DLSS | enable Restore Compute Root Signature to fix DLSS input graphical issues | [1](https://github.com/user-attachments/assets/c580b55c-ceb9-4f9f-81db-7558656c8fa0) |
 | [Dead Space (2023)](https://github.com/optiscaler/OptiScaler/wiki/Dead-Space-Remastered) | ✔️ | ✅ |  FSR2, DLSS |  For DLSS inputs [Fakenvapi](Fakenvapi) is needed. Disable Motion Blur to fix ghosting around Isaac’s head. | [1](https://github.com/user-attachments/assets/f08c5e9f-64b6-492e-a90c-ce47f7ea9bc6) <br>🐧[1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up-to-date versions  |
 | [Death Stranding: Director’s Cut](https://github.com/optiscaler/OptiScaler/wiki/Death-Stranding-Director's-Cut)|  ✔️  | ✅ | XeSS, DLSS | Try [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715) <br>🐧[1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
