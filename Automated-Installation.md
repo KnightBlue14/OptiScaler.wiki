@@ -24,8 +24,14 @@
 > [!TIP]
 > **2a.** For **AMD/Intel**, about using **DLSS Inputs** - it is necessary to select **Yes** if you intend to use Nukem mod, if you want Reflex->AL2 conversion (both require _**Fakenvapi**_), and especially if the game has only DLSS
 
+> [!IMPORTANT]
+> * **From 0.7.8**, selecting **Yes** to **DLSS Inputs** (as AMD/Intel) no longer creates a `nvngx.dll`, since @FakeMichau managed to workaround that. One less step required now if you were doing it manually.   
+> * Now only selecting **No** to DLSS Inputs should **modify Optiscaler.ini** and change `Dxgi=auto` to **`Dxgi=false`**.  
+> * With the changes mentioned above, spoofing working properly means `nvngx replacement: Exists` will be mentioned in the Opti Overlay, and that's the important part, `nvngx.dll: Doesn't Exist` is irrelevant if nvngx replacement exists.
+> * If you get **`Access denied`** error during the install, just manually rename the OptiScaler.dll, it's a permissions issue regarding your game folder.
+
 ### **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.  
-_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._  
+~_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._~  
 
 > [!TIP]
 > If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [**Fakenvapi**](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
