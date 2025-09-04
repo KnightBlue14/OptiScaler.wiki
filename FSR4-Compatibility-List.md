@@ -72,12 +72,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **348**  
+> **Working** :muscle: – **349**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 02 September 2025_
+> _Last updated – 04 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -141,6 +141,7 @@ TEMPLATE FOR NEW ENTRIES
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661)|
 | [Control](https://github.com/optiscaler/OptiScaler/wiki/Control-Ultimate-Edition)  |  ✔️  | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
+| Cronos: The New Dawn | ✔️ |  | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/56b5af85-8db0-4ac1-86bb-54656aeced10)|
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) <br>🐧[1](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/optiscaler/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
@@ -309,6 +310,7 @@ TEMPLATE FOR NEW ENTRIES
 | Oddsparks: An Automation Adventure | ✔️ | | DLSS | Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b)|
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
 | Orbit.Industries | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
+| Otherskin | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
 |Outcast: A New Beginning |  ✔️ |  | DLSS | Run game with `-dx12` launch option,  Copy files into `.\Outcast - A New Beginning\O2\Binaries\Win64\` | [1](https://github.com/user-attachments/assets/8e448366-8977-47a5-8452-5acba09978c1)|
 | Outriders |  ✔️  |  | DLSS | DX12 | [1](https://github.com/user-attachments/assets/dba6e9f4-bd0d-4e23-b2c0-f28bba5651a6)|
 | Outpost: Infinity Siege |  ✔️  |  | DLSS, FSR3, XeSS |  | [1](https://github.com/user-attachments/assets/71cbbfe3-9beb-4ab6-9fad-b4fac49b80e2) |
@@ -397,7 +399,7 @@ TEMPLATE FOR NEW ENTRIES
 | Tales of Kenzera: ZAU | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/bdde0aaf-9873-479b-842b-e89fd72d38d1)
 | Tankhead | ✔️ | | DLSS, FSR3, XeSS | | [1](https://github.com/user-attachments/assets/7c1260b7-f5e2-4b61-b662-1a693336fd50)|
 | Tchia | ✔️ |  | DLSS | Use DLSS. XeSS has severe graphical corruption| [1](https://github.com/user-attachments/assets/4864e75f-43ec-48b0-b340-f7d97290885b)|
-| TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), FSR4 works, but hair is terrible on certain characters | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) <br>🐧[1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
+| TEKKEN 8 | ✔️ | ✅ | DLSS, FSR2, XeSS | Requires [Fakenvapi](Fakenvapi), hair is terrible on certain characters, the stage DESCENT INTO SUBCONSCIOUS shows severe graphical artifacts on using Optiscaler FSR4 on the second floor (seems to be either game or FSR4 specific). | [1](https://github.com/user-attachments/assets/02401cb5-2587-433b-94bb-f8c3c85317d2) [2](https://github.com/user-attachments/assets/e4cac364-caaa-449e-a3ce-7bf5d389516b) <br>🐧[1](https://github.com/user-attachments/assets/cf749c64-6104-422f-88b8-79a391f97953) [2](https://github.com/user-attachments/assets/585afd1b-14ce-423a-bdb9-839b28ff971c) [3](https://github.com/user-attachments/assets/60aada13-0641-4b8b-9406-78a8d21feda7) |
 | Tempest Rising | ✔️ |  | FSR3, DLSS | May need to enable [Non-Linear sRGB Input](#Image-Quality) if there screen flashes |[1](https://github.com/user-attachments/assets/25ed12a2-253a-4e89-b6ce-516cbe5b7df8)|
 | Test Drive Unlimited Solar Crown | ✔️ |  | DLSS |  |[1](https://github.com/user-attachments/assets/c53f249b-93b6-4f93-8f6f-b5108b5a25de)|
 | Testament : The Order of High Human | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d42c35bd-809c-4da1-8af1-6693f2513f89)| 
@@ -424,7 +426,7 @@ TEMPLATE FOR NEW ENTRIES
 | Time Breaker | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/802739e0-a700-4c9f-9eef-5e9555c151bc)|
 | Tiny Tina’s Wonderlands | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Station | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c25a8c87-ad7b-4c46-b9b9-13d921b8844e)|
-| Titan Quest II Playtest |  ✔️  |  |  DLSS  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  |
+| Titan Quest II |  ✔️  |  |  DLSS, FSR3.1  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  | [1](https://github.com/user-attachments/assets/c235dc55-abed-4d7a-9195-dbcbe1af5b2b)   |
 | Tokyo Xtreme Racer |  ✔️  | |  DLSS  |   |
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Trepang2 | ✔️ |  | DLSS | Recommended to use `-dx12` as launch command to force DX12. Game has a tendency to revert preset to Performance on every boot, despite the preset set in Video Settings (can check in Opti Overlay), in that case it’s enough to swap the preset back and forth | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e) [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
