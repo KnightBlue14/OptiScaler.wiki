@@ -17,6 +17,7 @@
 
 ## 0 
 [171](171)  
+[7 Days to Die](7-Days-to-Die)
 
 ## A
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
