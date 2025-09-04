@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-|nukems; 0.9.0 onwards: DLSSG via Streamline input, FSRFG or XeFG output
+|`nukems`; 0.9.0 onwards: DLSSG via Streamline input, FSRFG or XeFG output
 
 |**Known Issues**
 a|
@@ -31,7 +31,7 @@ a|
 |**Notes**
 a|
 * Use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed, also gives AL2)
-* For DLSSG via Streamline input: Find `GameUserSettings.ini`, most likely in `AppData\Local\SwGame\Saved\Config\WindowsNoEditor`, and create `Engine.ini` in the same folder with the following two lines:
+* For DLSSG via Streamline input: Find `GameUserSettings.ini`, most likely in `%LOCALAPPDATA%\SwGame\Saved\Config\WindowsNoEditor`, and create `Engine.ini` in the same folder with the following two lines:
 ```
 [SystemSettings]
 r.NGX.DLSS.DilateMotionVectors=0
