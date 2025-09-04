@@ -19,13 +19,13 @@
 |-
 
 |**FG-Settings**
-|OptiFG, `HUDfix limit` = 1 (might depend on GPU vendor)
+|OptiFG, `HUDfix limit` = 1 (might depend on GPU vendor), Hudfix needs default brightness settings.
 
 |**Known Issues**
 |To make **XeSS** work, requires updating the `dxcompiler.dll` - https://github.com/microsoft/DirectXShaderCompiler/releases[link], dxc_.zip - bin/x64 subfolder
 
 |**Notes**
-|Since the latest update merged the unofficial HDR mod, Optiscaler should work fine on its own and OptiFG should also be fixed. Follow above steps for fixing XeSS.
+|Since the latest update merged the unofficial HDR mod, Optiscaler should work fine on its own and OptiFG should also be fixed. Follow above steps for fixing XeSS. 
 
 |**Reported By**
 |PhazDelta, TheRazerMD, SuperVargen
