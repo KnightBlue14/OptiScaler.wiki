@@ -35,6 +35,7 @@
 [CAPCOM RE Engine games](Capcom-RE-engine-games)  
 [Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
 [Control Ultimate Edition](Control-Ultimate-Edition)  
+[Cronos: The New Dawn](Cronos-The-New-Dawn)  
 [Crysis 3 Remastered](Crysis-3-Remastered)  
 
 ## D
