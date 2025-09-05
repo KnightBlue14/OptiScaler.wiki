@@ -8,6 +8,7 @@ Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
 r.NGX.DLSS.DilateMotionVectors=0
+r.Streamline.DilateMotionVectors=0
 ```
 
 #### When using FSR2 inputs and the game is crashing
