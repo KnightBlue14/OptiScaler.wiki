@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.9-RC3
+|v0.9.0-pre2
 
 |**Filename**
 |`dxgi.dll`
@@ -10,16 +10,16 @@
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 7900 XTX
+|Radeon RX 9070 XT
 
 |**Inputs**
-|DLSS 4, FSR 3.1, XeSS
+|DLSS, FSR 3.1, XeSS
 
 |**Settings**
 |-
 
 |**FG-Settings**
-|Nukem's DLSSG
+|In-game coupled FSR3.1 FG or nukems
 
 |**Known Issues**
 |-
@@ -27,9 +27,8 @@
 |**Notes**
 a|
 * With Nukem's `dlss-to-fsr3-amd-is-better.dll` and FakeMichau's `fakenvapi`, the game will recognize the spoofed Nvidia GPU with no issues.
-* The game also features FSR 3.1 Frame Generation so leave "FGType = nofg" in the `Optiscaler.ini` file, if you plan on using the in-game Frame Gen.
-* I haven't tested FSR 3.1 and XeSS, so I'm presuming that there won't be any problems with these inputs.
+* XeSS input only works for XeSS or FSR4 output.
 
 |**Reported By**
-|btanis20
+|btanis20, san9
 |=== 
