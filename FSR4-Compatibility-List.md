@@ -141,7 +141,7 @@ TEMPLATE FOR NEW ENTRIES
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661)|
 | [Control](https://github.com/optiscaler/OptiScaler/wiki/Control-Ultimate-Edition)  |  ✔️  | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
-| Cronos: The New Dawn | ✔️ |  | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/56b5af85-8db0-4ac1-86bb-54656aeced10)|
+| [Cronos: The New Dawn](https://github.com/optiscaler/OptiScaler/wiki/Cronos-The-New-Dawn) | ✔️ |  | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/56b5af85-8db0-4ac1-86bb-54656aeced10)|
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) <br>🐧[1](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) |
 | [Crysis 3 Remastered](https://github.com/optiscaler/OptiScaler/wiki/Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12 | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
