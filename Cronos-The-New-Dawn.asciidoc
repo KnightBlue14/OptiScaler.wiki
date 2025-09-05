@@ -28,6 +28,7 @@
 a|
 * With Nukem's `dlss-to-fsr3-amd-is-better.dll` and FakeMichau's `fakenvapi`, the game will recognize the spoofed Nvidia GPU with no issues.
 * XeSS input only works for XeSS or FSR4 output.
+* The .dll files for XeSS FG is there, but even after updating it to XeSS SDK 2.1.0, FG is hidden.
 
 |**Reported By**
 |btanis20, san9
