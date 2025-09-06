@@ -79,6 +79,7 @@
 [High on Life](../High-on-Life)  
 [HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
 [Hogwarts Legacy](Hogwarts-Legacy)  
+[Horizon Forbidden West Complete Edition](Horizon-Forbidden-West-Complete-Edition)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
 
 ## I
