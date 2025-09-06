@@ -4,7 +4,7 @@
 |v0.9.0-pre2
 
 |**Filename**
-|`dxgi.dll`
+|`dxgi.dll`, `winmm.dll`
 
 |**OS**
 |Windows 11 24H2
@@ -19,16 +19,17 @@
 |-
 
 |**FG-Settings**
-|In-game coupled FSR3.1 FG or nukems
+a|
+* In-game coupled FSR3.1 FG
+* DLSSG input -> XeFG output
 
 |**Known Issues**
 |-
 
 |**Notes**
 a|
-* With Nukem's `dlss-to-fsr3-amd-is-better.dll` and FakeMichau's `fakenvapi`, the game will recognize the spoofed Nvidia GPU with no issues.
 * XeSS input only works for XeSS or FSR4 output.
-* The .dll file for XeSS FG is there, but even after updating it to XeSS SDK 2.1.0, FG is hidden.
+* The .dll file for XeSS FG is there, but even after updating it to XeSS SDK 2.1.0, FG is hidden. Unknown if game natively supports XeSS FG.
 
 |**Reported By**
 |btanis20, san9
