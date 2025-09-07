@@ -20,8 +20,7 @@
 
 |**FG-Settings**
 a|
-* In-game coupled FSR3.1 FG
-* DLSSG input -> XeFG output
+* FSR FG input / DLSSG input -> XeFG output
 
 |**Known Issues**
 |-
