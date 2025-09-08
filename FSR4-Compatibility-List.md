@@ -12,8 +12,13 @@
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
 > * **0.7.9** was released, there are no newer Nightlies at the moment
+> <details>
+>  <summary><b>Click here for more info</b></summary>  
+>  
 > * ~While the new stable build is taking a while to get released, everyone can try the nightly test builds (mentioned as Experimental in the table)~  
 > * Can try it here – [**Nightly builds**](https://github.com/optiscaler/OptiScaler/releases/tag/nightly)  
+>  
+> </details>  
 
 ### FSR4 DLL Autolocating
 > [!NOTE]
@@ -21,9 +26,15 @@
 > * [**FSR 4.0.1 – 1.0.0.40394**](https://github.com/user-attachments/files/19853595/FSR4.0.1_1.0.0.40394.zip)  
 > * [FSR 4.0.0 – 1.0.0.39849](https://github.com/user-attachments/files/20740129/FSR.4.0.0.-.1.0.0.39849.zip)  
 
+---
+
 ### FSR4 Linux Setup
 > [!NOTE]
-> _**FSR 4.0.2 requires [Proton-EM 10.0-2D](https://github.com/Etaash-mathamsetty/Proton/releases/tag/EM-10.0-2D) or any other newer which supports FSR 4.0.2/FFX SDK 2.0.0 in order to work**_
+> <details>
+>  <summary><b>Click here for more info</b></summary>
+>  
+> * _**FSR 4.0.2 requires [Proton-EM 10.0-2D](https://github.com/Etaash-mathamsetty/Proton/releases/tag/EM-10.0-2D) or any other newer which supports FSR 4.0.2/FFX SDK 2.0.0 in order to work**_  
+> * FFX SDK 2.0 (which Opti 0.7.9 uses) now comes with the Upscaler dll which contains built-in FSR 4.0.2 also. To downgrade back to FSR 4.0.0, you'll have to just replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8. 
 >  
 > Setup guide is for Linux Proton with FSR4 
 > * Use [ProtonUp-QT](https://github.com/DavidoTek/ProtonUp-Qt) or similar to download and install a supported version of proton for steam games. When installing a new version with steam make sure that steam is closed or restart steam to access the installed version.
@@ -34,11 +45,15 @@
     RDNA3: `PROTON_FSR4_UPGRADE=1` + `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`, and in OptiScaler.ini set`Fsr4Update=true`
 > * Make sure to be on Mesa 25.2.0 or newer
 > * Setup OptiScaler as usual, and all should work :)
+> 
+> </details>
+
+---
 
 ### DirectX 12 Agility SDK for Windows 10
 > [!NOTE]  
 > [**PotatoOfDoom**](https://github.com/PotatoOfDoom) added experimental support for updating the DirectX 12 Agility SDK which should help games crashing on Windows 10.  
-> To make it work, copy D3D12_Optiscaler folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in OptiScaler.ini
+> To make it work, copy `D3D12_Optiscaler` folder from OptiScaler archive to games exe folder and set `FsrAgilitySDKUpgrade=true` in **OptiScaler.ini**
 
 ### RDNA4 Detection
 > [!NOTE]  
@@ -54,13 +69,19 @@
 
 ### Weird black artifacts with FSR4.0.1 in some games
 > [!NOTE]  
+> ![image](https://github.com/user-attachments/assets/7fc9e247-94cf-4e5f-a2a3-e7df07b37ee0)
+> <details>
+>  <summary><b>Click here for more info</b></summary>
+>  
 > * **Presented with weird black artifacts on the top and bottom of your screen during movement, as shown in the image**  
 > * Seems to happen on some games when FSR 4.0.1 uses a preset ratio above Quality (1.5), meaning Native AA (1.0) or Ultra Quality (1.3) may cause this issue.  
 > * Affected games – Horizon Forbidden West, Cyberpunk 2077, Stalker 2, Star Wars Jedi: Survivor.  
 > * Not present in God of War Ragnarok  
 > 
 > **„FIX“** – either try switching to a lower preset like Quality/Balanced, or download the FSR4.0.0 `amdxcffx64.dll` and place it in the same folder as `OptiScaler.dll`. OptiScaler will use the local 4.0.0 DLL instead of the global driver 4.0.1 for that particular game.  
-> ![image](https://github.com/user-attachments/assets/7fc9e247-94cf-4e5f-a2a3-e7df07b37ee0)  
+ 
+>  
+> </details>
 
 > [!IMPORTANT]
 >
