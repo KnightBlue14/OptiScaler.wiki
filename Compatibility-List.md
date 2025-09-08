@@ -81,6 +81,7 @@
 [Hogwarts Legacy](Hogwarts-Legacy)  
 [Horizon Forbidden West Complete Edition](Horizon-Forbidden-West-Complete-Edition)  
 [Horizon Zero Dawn](Horizon-Zero-Dawn)
+[Horizon Zero Dawn Remastered](Horizon-Zero-Dawn-Remastered)
 
 ## I
 [Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle)
