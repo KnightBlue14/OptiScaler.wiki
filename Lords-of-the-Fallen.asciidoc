@@ -27,7 +27,7 @@
 |**Notes**
 |- READ ALL, VERY IMPORTANT. This compatibility list is for Gamepass version of the game, probably steam version doesnt have many problems. First,  you have to uninstall the Easy anticheat from the game, the  game has this option from the files, just find it. You have to create a shortcut on the desktop of the game's exe, keep in mind that in Unreal Engine games, the exe ends in "name of the game -WinGDK-Shipping", after having the shortcut on the desktop, you will enter the properties of the shortcut and in the destination, at the end you will add a space and then write the following command: 
 -FSRFG, to activate the amd frame generation, This game has fsrfg decoupled, but in the game settings it will appear greyed out when you don't have fsr(upscaler) enabled, so when you select DLSS as upscaler, make sure you have had enabled fsrfg. you can use this Fsrfg imputs to use XeFG without no problems with the hud.  
-<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/c50dee8a-7cb8-404b-893d-7005d35a53d5" />
+https://imgur.com/a/2d8oFLi
 
 
 
