@@ -93,12 +93,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **351**  
+> **Working** :muscle: – **352**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 04 September 2025_
+> _Last updated – 09 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -477,3 +477,4 @@ TEMPLATE FOR NEW ENTRIES
 | Wuchang: Fallen Feathers | ✔️ |  | FSR3 | **Officially supported game**. As of v1.3 no longer allows for Native resolution, FSR is limited to 80% or less by the game. | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | Wuthering Waves | ✔️ |  | DLSS, FSR3.1 | Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use Dx12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
+| Zoochosis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
