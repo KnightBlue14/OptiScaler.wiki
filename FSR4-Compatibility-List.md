@@ -107,7 +107,7 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
-| 7 Days To Die | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, also make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
+| [7 Days To Die](https://github.com/optiscaler/OptiScaler/wiki/7-Days-to-Die) | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, also make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | Achilles: Legends Untold | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
 | AI Limit | ✔️ | | DLSS | Select DLAA in game settings. There is no ingame option to change upscaling factor but can be changed in OptiScaler. | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
@@ -115,7 +115,7 @@ TEMPLATE FOR NEW ENTRIES
 | Akimbot | ✔️ |  | DLSS | Both TAA and DLSS must be enabled in game settings | [1](https://github.com/user-attachments/assets/66920e67-7064-49f1-9254-0c7d2c67e1d1)|
 | Alan Wake Remastered | ✔️ | ✅ | DLSS | Game suffers from blacks screens and vertex explosions on AMD Zen3 and newer CPUs, it’s fine on Intel. IT IS NOT an OptiScaler problem. | [1](https://github.com/user-attachments/assets/bbb496ec-fcee-494e-b9b9-68b053495696) |
 | [Alan Wake 2](https://github.com/optiscaler/OptiScaler/wiki/Alan-Wake-II) |  ✔️ | | DLSS | [Fakenvapi](Fakenvapi) is required, crashes on Win 10 fixed with `FsrAgilitySDKUpgrade=true`. | [1](https://github.com/user-attachments/assets/a6072762-3068-4403-83f6-c8024f1324a4) [2](https://github.com/user-attachments/assets/bc844918-78a9-48f1-b6ad-fce85d61ca1c) |
-| Alone in the Dark |  ✔️   |  | DLSS  | Launch executable with `-dx12` [launch option](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b), Opti does not enable FSR4 until DLSS mode is changed and applied in game settings. | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
+| Alone in the Dark | ✔️ |  | DLSS  | Launch executable with `-dx12` [launch option](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b), Opti does not enable FSR4 until DLSS mode is changed and applied in game settings. | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
 | Ambulance Life: A Paramedic Simulator | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil | ✔️ | ✅ | DLSS | Linux: use `dxgi.dll`, hudfix=true. | 🐧[1](https://github.com/user-attachments/assets/e24dd648-a7bd-4449-b488-95b8bd8b891c) |
 | [A Plague Tale: Requiem](https://github.com/optiscaler/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | ✅ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
