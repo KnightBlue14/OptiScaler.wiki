@@ -93,12 +93,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **352**  
+> **Working** :muscle: – **353**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 09 September 2025_
+> _Last updated – 10 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -175,6 +175,7 @@ TEMPLATE FOR NEW ENTRIES
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
 | Dead Rising Deluxe Remaster | ✔️ | | FSR3, XeSS, DLSS | Enable Restore Compute Root Signature to fix DLSS input graphical issues | [1](https://github.com/user-attachments/assets/c580b55c-ceb9-4f9f-81db-7558656c8fa0) |
 | [Dead Space (2023)](https://github.com/optiscaler/OptiScaler/wiki/Dead-Space-Remastered) | ✔️ | ✅ |  FSR2, DLSS |  For DLSS inputs [Fakenvapi](Fakenvapi) is needed. Disable Motion Blur to fix ghosting around Isaac’s head. | [1](https://github.com/user-attachments/assets/f08c5e9f-64b6-492e-a90c-ce47f7ea9bc6) <br>🐧[1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
+| Deadzone Rogue | ✔️ | |  DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/eea3fbdb-15d3-4cda-9063-7a2bb74df2be)|
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up-to-date versions  |
 | [Death Stranding: Director’s Cut](https://github.com/optiscaler/OptiScaler/wiki/Death-Stranding-Director's-Cut)|  ✔️  | ✅ | XeSS, DLSS | Try [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715) <br>🐧[1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
 | Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
