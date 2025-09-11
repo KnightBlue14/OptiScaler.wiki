@@ -93,12 +93,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **353**  
+> **Working** :muscle: – **354**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 10 September 2025_
+> _Last updated – 11 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -218,6 +218,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Final Fantasy VII Rebirth](https://github.com/optiscaler/OptiScaler/wiki/FINAL-FANTASY-VII-REBIRTH) |  ✔️  | ✅ |  DLSS  | Spoofing within the mod will cause some stutter. It’s needed to be able to use DLSS inputs though. Turning off SAM will help reduce that. | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XIV](https://github.com/optiscaler/OptiScaler/wiki/Final-Fantasy-XIV-Dawntrail) | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy XVI](https://github.com/optiscaler/OptiScaler/wiki/FINAL-FANTASY-XVI) |  ✔️  | ✅ |  DLSS, FSR3  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
+| Firefighting Simulator: Ignite | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182)|
 | F.I.S.T.: Forged In Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues. | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
