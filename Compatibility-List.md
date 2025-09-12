@@ -31,7 +31,7 @@
 ## B
 [Banishers: Ghosts of New Eden](Banishers-Ghosts-of-New-Eden)  
 [Black Myth: Wukong](Black-Myth-Wukong)  
-[Borderlands 4](Boderlands-4)  
+[Borderlands 4](Borderlands-4)  
 
 ## C
 [CAPCOM RE Engine games](Capcom-RE-engine-games)  
