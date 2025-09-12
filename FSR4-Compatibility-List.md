@@ -67,7 +67,7 @@
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
 > * **RDNA3 on Linux** will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`
 
-### Weird black artifacts with FSR4.0.1 in some games
+### Weird black artifacts with FSR 4.0.1 & 4.0.2 in some games
 > [!NOTE]  
 > ![image](https://github.com/user-attachments/assets/7fc9e247-94cf-4e5f-a2a3-e7df07b37ee0)
 > <details>
