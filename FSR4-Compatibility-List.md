@@ -2,12 +2,13 @@
 > FSR4 supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
 >
 > * FSR4 **doesn’t support Vulkan** yet!
-> * FSR4 should work on **Dx11** when using **FSR3.X/4 w/Dx12**
-> * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10)
+> * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
+> * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10) 
+> ---
 > * Please check the [general compatibility list](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
 > * **Linux** devs managed to get FSR4 working on RDNA3 – performance overhead explains why no official support (yet?) 
-> * While RDNA3 is not officially supported it has been tested and working. (ymmv)
+> * While RDNA3 is not officially supported, it has been tested and working. (ymmv)
 
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
@@ -82,6 +83,29 @@
  
 >  
 > </details>
+
+### FSR4 shimmering on Unreal Engine DX11 
+> [!NOTE]
+> <details>
+>  <summary><b>Click here for more info</b></summary>
+> 
+> * Shimmering seems to be related to **enabled Dilated Motion Vectors** when using **DLSS inputs** in **DX11**  
+> * Using the **Engine.ini command** to disable Dilated MVs fixes the issue  
+> 
+>   * Edit game's `Engine.ini` and add
+> ```ini
+> [SystemSettings]
+> r.NGX.DLSS.DilateMotionVectors=0  
+> ```
+> * Check PCGamingWiki for config file location
+> * If the **Engine.ini doesn't exist**, you'll have to create it and possibly make it Read-Only if the game deletes it on boot
+> ---
+> * **If you're using/forcing Native AA** (1.0 scaling), you can just **disable Dilated MV** under `Advanced Init Flags` in OptiScaler overlay without editing the Engine.ini
+>   * This **_won't work for upscaling presets_** (e.g. Quality), as motion vectors will be broken due to mismatched resolution
+> 
+> </details>
+
+---
 
 > [!IMPORTANT]
 >
