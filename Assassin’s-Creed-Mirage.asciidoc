@@ -10,11 +10,11 @@
 
 |**Inputs** |FSR2 , required to use DLSSG streamline inputs
 
-|**Settings** |`Dxgi=false`, requires **DLSSG Mod by LukeFZ**
+|**Settings** |`Dxgi=true`, requires **DLSSG Mod by LukeFZ**
 
 |**FG-Settings** |DLSSG via Streamline v2 -> FSRFG / XEFG
 
-|**Known Issues** |`Dxgi=false` is required for AMD GPUs , doesn't work without DXGI spoofing
+|**Known Issues** |`Dxgi=true` is required for AMD GPUs , doesn't work without DXGI spoofing
 
 |**Notes** a|
 * Download https://www.nexusmods.com/assassinscreedmirage/mods/48?tab=files[DLSSG Mod by LukeFZ]  
