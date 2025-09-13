@@ -13,7 +13,7 @@
 |RX 6800XT, RX 9070XT
 
 |**Inputs**
-|DLSS, FSR3.1 
+|DLSS, FSR3.1 (RDNA2/3/4 only) , XESS(Intel gpus only)
 
 |**Settings**
 |
