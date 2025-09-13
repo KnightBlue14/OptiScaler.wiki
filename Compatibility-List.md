@@ -21,7 +21,7 @@
 
 ## A
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
-[Alan Wake II](Alan-Wake-II)
+[Alan Wake II](Alan-Wake-II)  
 [Assassin’s Creed Mirage](Assassin’s-Creed-Mirage)  
 [Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)  
