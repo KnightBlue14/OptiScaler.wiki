@@ -32,7 +32,7 @@ a|
 |**Notes**
 a|
 * Use DLSS inputs as that unlocks DLSS FG with Nukem mod too (requires `Fakenvapi` if not exposed, also gives AL2)
-* Use keyboard to navigate Optiscaler overlay if the mouse is bounded to the game.
+* Mouse could be bounded to the game, either go to the game menu or use keyboard to navigate through Optiscaler overlay.
 
 |**Reported By**
 |TheRazerMD, san9
