@@ -25,6 +25,7 @@
 a|
 * FSR2 inputs not supported.
 * Overlay doesn't work consistently in fullscreen mode - use fullscreen windowed for best compatibility.
+* Opti Overlay does not seem to register mouse clicks - requires keyboard navigation (arrow keys, space and tab)
 * Subtitles and other text in cutscenes may appear blurry when using Nukem mod.  
 * Linux requires `dxvk.conf` spoofing for whatever reason - https://github.com/optiscaler/OptiScaler/blob/master/Spoofing.md#linux[link]
 
