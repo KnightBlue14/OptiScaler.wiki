@@ -171,7 +171,7 @@
 ## W
 [Way of the Hunter](Way-of-the-Hunter)   
 [Wild Hearts](Wild-Hearts)   
-
+[Wuthering Waves](Wuthering-Waves)
 ## X
 
 ## Y
