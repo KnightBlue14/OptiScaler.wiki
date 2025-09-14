@@ -19,7 +19,7 @@
 |`Dxgi=false` to stop crashing for just FSR inputs; for DLSS inputs - requires `Fakenvapi` for **AMD/Intel**
 
 |**FG-Settings**
-|Recommend just using `FGType=nofg`
+|Nukems should be working fine now since DLSS-FG was added
 
 |**Known Issues**
 a|
