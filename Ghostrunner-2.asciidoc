@@ -28,7 +28,7 @@ a|
 a|
 * In-game FG setting should be re-toggled after every boot.
 * For FSR2 inputs, 1.0 ratio (Native AA) disables upscaling, use 1.01 or higher.
-* Spoofing for DLSS(G) inputs (Dxgi=true) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
+* Spoofing for DLSS(G) inputs (`Dxgi=true`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
 
 |**Notes**
 a|* Run the game in DirectX 12 mode (launch option `-dx12`).
