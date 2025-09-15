@@ -30,6 +30,9 @@
 > * With the changes mentioned above, spoofing working properly means `nvngx replacement: Exists` will be mentioned in the Opti Overlay, and that's the important part, `nvngx.dll: Doesn't Exist` is irrelevant if nvngx replacement exists.
 > * If you get **`Access denied`** error during the install, just manually rename the OptiScaler.dll, it's a permissions issue regarding your game folder.
 
+> [!NOTE]
+> _For FSR2/3-only games that **don't have DLSS** (e.g. The Callisto Protocol or The Outer Worlds: Spacer's Choice Edition), you have to **provide** the `nvngx_dlss.dll` in order to use DLSS in Optiscaler - download link e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/)_
+
 ### **3.** If the batch file wasn't successful, please check the [Manual](Manual-Installation) steps.  
 ~_For **AMD/Intel**, it usually fails at locating the `nvngx_dlss.dll` (devs put it in an unexpected place). In that case, it's enough to follow **Step 3** from Manual install._~  
 
