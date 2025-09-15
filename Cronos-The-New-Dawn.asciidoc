@@ -55,7 +55,7 @@ a|
 
 |**FG-Settings**
 a|
-* FSR FG input / DLSSG input -> XeFG output
+* FSR3.1 FG input / DLSSG via Streamline input -> XeFG output
 
 |**Known Issues**
 a|* Spoofing for DLSS(G) inputs (`Dxgi = true`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
