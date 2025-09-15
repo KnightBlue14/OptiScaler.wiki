@@ -51,19 +51,19 @@ a|
 |DLSS, FSR 3.1, XeSS
 
 |**Settings**
-|-
+|`Dxgi=false`
 
 |**FG-Settings**
 a|
 * FSR FG input / DLSSG input -> XeFG output
 
 |**Known Issues**
-|-
+a|* Spoofing for DLSS(G) inputs (`Dxgi = true`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
+* XeSS input only works for XeSS or FSR4 output.
 
 |**Notes**
-a|
-* XeSS input only works for XeSS or FSR4 output.
-* The .dll file for XeSS FG is there, but even after updating it to XeSS SDK 2.1.0, FG is hidden. Unknown if game natively supports XeSS FG.
+a|* The .dll file for XeFG is there, but even after updating it to XeSS SDK 2.1.0, FG is hidden. Unknown if XeFG **natively** supported.
+* DLSS(G) inputs without the performance penalty require https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 
 |**Reported By**
 |san9
