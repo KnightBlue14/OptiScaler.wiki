@@ -22,7 +22,7 @@
 |Opti FG on / HUDFix 2 / Immediate Capture On / Async On
 
 |**Known Issues**
-|-
+|FSR inputs crash
 
 |**Notes**
 |-
