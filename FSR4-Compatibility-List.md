@@ -167,7 +167,7 @@ TEMPLATE FOR NEW ENTRIES
 | Bleak Faith: Forsaken |  ✔️  |  | DLSS  | Launch game with `-dx12` parameter  | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
 | Blind Fate: Edo no Yami | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/02207259-81f7-416a-8004-b89d8ce63a39)|
 | Bloodhound | ✔️ | | DLSS, FSR3 | Create a shortcut with `-dx12` launch parameter |[1](https://github.com/user-attachments/assets/93a83d27-5fb3-4563-a6f6-10c9a149bda1)|
-| Borderlands 4 | ✔️ |  | DLSS, FSR3, XeSS | spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
+| [Borderlands 4](https://github.com/optiscaler/OptiScaler/wiki/Borderlands-4) | ✔️ |  | DLSS, FSR3, XeSS | spoofing causes a big performance overhead, so recommended to use FSR or XeSS inputs. Reflex works without spoof | [1](https://github.com/user-attachments/assets/923526e7-bc57-4369-8b27-c7e759c02550) |
 | Bright Memory |  | ✅ | DLSS | Launch game with `-dx12`. DLSS inputs are only enabled if RT is also enabled. Requires Nvidia spoof to expose DLSS and „RTX“ options. | 🐧[1](https://github.com/user-attachments/assets/d73d5495-214d-4e81-8879-9efa574b588f)|
 | Bright Memory: Infinite |  ✔️  |  | DLSS, FSR | Launch game with `-dx12` | [1](https://github.com/user-attachments/assets/0854c111-4732-4305-99ce-91247b2c6c53) [2](https://github.com/user-attachments/assets/2455d4c1-e865-40c6-8b8c-e68a789f311d) |
 | Broken Pieces | ✔️ |  | DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/8fe2f502-7041-4f20-8e1f-f3c3d2203d34)|
@@ -475,11 +475,11 @@ TEMPLATE FOR NEW ENTRIES
 | The Thaumaturge |  ✔️  |  | DLSS, XeSS | FSR input cause crashing. Requires [Non-Linear sRGB Input](#Image-Quality) or [Non-Linear PQ Input](#Image-Quality) to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting. | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | The Witcher 3 Next Gen |  ✔️  | ✅ | DLSS, FSR2, XeSS | DLSS-FG working very well also. Linux RDNA3 tested with FSR3.1, FSR4 & FG. | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c) [2](https://github.com/user-attachments/assets/dde66cbf-a54f-46d0-9a78-05908dfe7803) <br /> 🐧[1](https://github.com/user-attachments/assets/743500cd-3b92-4d3d-be8d-79415d53cf78) |
 | Time Breaker | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/802739e0-a700-4c9f-9eef-5e9555c151bc)|
-| Tiny Tina’s Wonderlands | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
+| [Tiny Tina’s Wonderlands](https://github.com/optiscaler/OptiScaler/wiki/Tiny-Tinas-Wonderlands) | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Station | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c25a8c87-ad7b-4c46-b9b9-13d921b8844e)|
 | Titan Quest II |  ✔️  |  |  DLSS, FSR3.1  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  | [1](https://github.com/user-attachments/assets/c235dc55-abed-4d7a-9195-dbcbe1af5b2b)   |
 | Tokyo Xtreme Racer |  ✔️  | |  DLSS  |   |
-| Tony Hawk's Pro Skater 3 + 4 | ✔️ |  | DLSS  | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)  |  [1](https://github.com/user-attachments/assets/bf564780-a5d7-4983-af71-107aae6cb8fc) |
+| [Tony Hawk's Pro Skater 3 + 4](https://github.com/optiscaler/OptiScaler/wiki/Tony-Hawk's-Pro-Skater-3-4)  | ✔️ |  | DLSS  | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)  |  [1](https://github.com/user-attachments/assets/bf564780-a5d7-4983-af71-107aae6cb8fc) |
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Trepang2 | ✔️ |  | DLSS | Recommended to use `-dx12` as launch command to force Dx12. Game tends to reset the preset to „Performance“ every time it is launched, despite of the preset specified in video settings (can be checked in Opti overlay). In this case, it is sufficient to switch the preset back and forth. | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e) [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
 | Turbo Sloths | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/d45faad1-f2a7-44db-a688-e4ebbc32cce4)|
@@ -503,7 +503,7 @@ TEMPLATE FOR NEW ENTRIES
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is required | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling. | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
-| Wuchang: Fallen Feathers | ✔️ |  | FSR3 | **Officially supported game**. As of v1.3 no longer allows for Native resolution, FSR is limited to 80% or less by the game. | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
+| [WUCHANG: Fallen Feathers](https://github.com/optiscaler/OptiScaler/wiki/WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1 | **Officially supported game**. | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](https://github.com/optiscaler/OptiScaler/wiki/Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 | Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use Dx12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
 | Zoochosis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
