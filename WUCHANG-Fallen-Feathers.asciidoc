@@ -25,6 +25,7 @@ a|* FSR3.1 FG source, XeFG output
 a|* Older game versions didn't allow 100% resolution scale, as of patch 1.5.1 it seems to be working.
 * Upscale ratio override does not work because of the in-game resolution slider (instead of presets like Quality, Balanced etc.).
 * Using FSR4 at 77%-99% res, force "Model 1" to avoid foliage flickering.
+* Resolution slider messes with FSR4 model selection, be sure to "reset" model (select a random one then default again) in case of flickering.
 
 |**Notes**
 |Spoofing not required for AMD GPUs.
