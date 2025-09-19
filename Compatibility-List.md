@@ -48,7 +48,8 @@
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
 [Dragon's Dogma 2](Dragons-Dogma-2)  
-[Dying Light 2](Dying-Light-2)
+[Dying Light 2](Dying-Light-2)  
+[Dying Light The Beast](Dying-Light-The-Beast)  
 
 ## E
 [Echo Point Nova](Echo-Point-Nova)  
