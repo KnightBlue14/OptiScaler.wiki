@@ -24,7 +24,7 @@ a|
 |-
 
 |**Known Issues**
-|Spoofing causes massive performance overhead, by far the biggest seen so far, hence the needed `Dxgi=false` setting for AMD/Intel
+|Spoofing causes massive performance overhead, by far the biggest seen so far, hence the needed `Dxgi=false` setting for AMD/Intel - https://github.com/user-attachments/assets/852a2a8f-a85e-4788-99a0-36df58ca0167[Pre-spoof], https://github.com/user-attachments/assets/d5b97092-0d6c-48db-9855-991116d42a33[Post-spoof]
 
 |**Notes**
 a|
