@@ -13,7 +13,7 @@
 |AMD Radeon RX 9070 XT
 
 |**Inputs**
-|FSR3.1, DLSS (untested)
+|FSR3.1
 
 |**Settings**
 |`Dxgi=false`
@@ -22,13 +22,13 @@
 a|* FSR3.1 FG source, XeFG output
 
 |**Known Issues**
-a|* Older game versions didn't allow 100% resolution scale, as of patch 1.5.1 it seems to be working.
-* Upscale ratio override does not work because of the in-game resolution slider (instead of presets like Quality, Balanced etc.).
+a|* Upscale ratio override does not work because of the in-game resolution slider (instead of presets like Quality, Balanced etc.).
 * Using FSR4 at 77%-99% res, force "Model 1" to avoid foliage flickering.
 * Resolution slider messes with FSR4 model selection, be sure to "reset" model (select a random one then default again) in case of flickering.
 
 |**Notes**
-|Spoofing not required for AMD GPUs.
+a|* Older game versions didn't allow 100% resolution scale, as of patch 1.5.1 it seems to be working.
+* Spoofing not required for AMD GPUs.
 
 |**Reported By**
 |san9
