@@ -117,7 +117,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **357**  
+> **Working** :muscle: – **358**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -269,6 +269,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gori: Cuddly Carnage | ✔️ |  | DLSS | XeSS has graphical issues | [1](https://github.com/user-attachments/assets/cbeb5ce7-f6ea-457f-b089-b498f2fcb508)|
 | [Grand Theft Auto: San Andreas – Definitive Edition](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | [Grand Theft Auto V Enhanced](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto-V-Enhanced) |  ✔️  | |  FSR, DLSS  | **Officially supported game**. To stop crashes with OptiScaler, either set `Dxgi=false` or add [Fakenvapi](Fakenvapi) (also enables DLSS inputs). | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb) [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
+| Greedland | ✔️ | | FSR3, DLSS | If DLSS input is selected then the game needs to be reloaded for Optiscaler to detect DLSS. FSR3 input works fine without restarting. | [1](https://github.com/user-attachments/assets/d1cfa45e-b5b7-446a-a3c1-b2b41e20a506) [2](https://github.com/user-attachments/assets/1e05b647-e391-490d-a66a-41d129e3c707)|
 | Grid Legends | ✔️ |  | XeSS |  Game forces TAA when XeSS is turned on -> even with FSR4 looks very blurry | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) |  
 | Gripper | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069)|
 | [Guardians of the Galaxy](https://github.com/optiscaler/OptiScaler/wiki/Guardians-of-the-Galaxy) |  ✔️  | |  DLSS | **Yes** to DLSS inputs and set `Dxgi=false` under `[Spoofing]` – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
