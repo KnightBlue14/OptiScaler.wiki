@@ -68,6 +68,7 @@
 [Frostpunk 2](Frostpunk-2)  
 
 ## G
+[Ghostrunner](Ghostrunner)  
 [Ghostrunner 2](Ghostrunner-2)  
 [God of War Ragnarok](God-of-War-Ragnarok)  
 [Gotham Knights](Gotham-Knights)   
