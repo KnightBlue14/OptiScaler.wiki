@@ -24,7 +24,8 @@
 |**Known Issues**
 a|
 * Game uses a custom FSR 3.0 interface which results in a crash when Optiscaler tries hooking the inputs. To fix crashes, set `Fsr3=false` in Optiscaler.ini and use XeSS inputs on AMD/Intel
-* Spoofing has a big performance overhead (cca 20%) and seems to break rendering (atleast in dark places) - recommended `Dxgi=false` in Optiscaler.ini
+* Spoofing has a big performance overhead (cca 20%) and seems to break rendering (atleast in dark places) - recommended `Dxgi=false` in Optiscaler.ini - 
+https://github.com/user-attachments/assets/f0df805e-4dd7-42f0-a534-8ca63310b085[Pre-spoof], https://github.com/user-attachments/assets/18a2d4b8-2cf4-48c5-90f7-07258c547c2d[Post-spoof]
 
 |**Notes**
 a|
