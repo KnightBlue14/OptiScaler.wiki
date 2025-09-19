@@ -3,7 +3,7 @@
 
 ---
 
-#### Enable `OutputScaling`
+#### Enable `OutputScaling` and `XeFG`
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
