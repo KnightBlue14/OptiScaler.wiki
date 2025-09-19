@@ -18,6 +18,7 @@
 > * _OptiFG has gone through many modifications, but due to its **experimental nature**, it will always be possibly crash-prone. But when it works, it just works™._  
 
 > [!NOTE]
+> **IMPORTANT NOTES**
 > * Due to compatibility issues, Optiscaler automatically disables overlays when OptiFG is enabled (Steam, RTSS, Ubisoft, EA App, Overwolf).  
 > * _It seems **Steam Input** may get blocked too which can mess with controller layouts. If you're having **issues with your controller**, try setting `DisableOverlays=false` in `Optiscaler.ini`._  
 > * While **RTSS** doesn't get blocked, it's **not recommended** to have it enabled as it can increase the possibility of crashes.  
