@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * After some brief testing, it appears that selecting `Optiscaler (Upscaler) -> XeFG` doesn't work. (See Notes section for a solution.)
+* After extensively playing, it appears that using `Nukem's DLSSG -> FSR-FG via Nukem` is causing Improper Frame Pacing for every other third frame. Reverting to OptiFG alleviated this problem for my rig. (Your mileage may vary, considering that some people aren't experiencing this issue.)
 
 |**Notes**
 a|
@@ -45,5 +46,5 @@ t.Streamline.Reflex.Mode=1
 r.FidelityFX.FI.Enabled=1
 
 |**Reported By**
-|btanis20
+|btanis20 & hatarist
 |=== 
