@@ -22,9 +22,9 @@
 |DLSSG via Streamline v2 -> XEFG
 
 |**Known Issues** a|
-*`Dxgi=false` is required for AMD GPUs , doesn't work without DXGI spoofing
+* `Dxgi=false` is required for AMD GPUs , doesn't work without DXGI spoofing
 * `Warning: You are running an unsupported video driver, please update your driver for optimal performance.` might show up and wouldn't get unchecked **Requires disabling Ubisoft Overlay.** Click on your profile in the Ubisoft App, than settings, interface and uncheck Enable overlay in the compatible games. 
-* FSR FG is Hudfix incompatible , recommended to use XEFG
+* FSR FG is Hudfix incompatible , recommended to use XeFG
 
 |**Notes**  a| 
 * Download https://www.nexusmods.com/assassinscreedmirage/mods/48?tab=files[DLSSG Mod by LukeFZ]  
