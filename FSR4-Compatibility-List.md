@@ -498,7 +498,7 @@ TEMPLATE FOR NEW ENTRIES
 | Wanted: Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide | ✔️ |  | FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [2](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) [3](https://github.com/user-attachments/assets/fd780d3a-8334-4efd-aba3-5faaa65c95b1) |
 | Watch Dogs: Legion |  ✔️  | ✅ |  DLSS | | [1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e) <br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
-| [Way of the Hunter](https://github.com/optiscaler/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in Dx12 |   |
+| [Way of the Hunter](https://github.com/optiscaler/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS | Run in DX12, FSR2 inputs crash the game - `EnableFsr2Inputs=false`, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/c07c4966-0dd8-451c-a840-cdc1fcb09a46) |
 | Wayfinder |  ✔️  |  |  DLSS | | [1](https://github.com/user-attachments/assets/2f65e484-dccc-481f-9311-e0810984342e) |
 | Welcome to ParadiZe | ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
 | [Wild Hearts](https://github.com/optiscaler/OptiScaler/wiki/Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux with WIP FSR4 support as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
