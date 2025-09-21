@@ -281,7 +281,7 @@ TEMPLATE FOR NEW ENTRIES
 | Hell Is Us | ✔️ | ✅ | FSR3, DLSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed) <br>🐧[1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
 | Hell Pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15)|
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
-| Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   |
+| Hi-Fi RUSH | ✔️ |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/155af122-b972-4cc0-8636-e8e3fe13784b) [2](https://github.com/user-attachments/assets/2b431be0-2079-4fad-b84a-3f9aeebc7ab2) |
 | High On Life | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/fc856856-6db4-47b9-b71c-203a11c231fa) |
 | Highrise City | ✔️ | | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/12c6c442-8381-44bc-b1e8-ffe0b8e82e1e) |
 | [Hitman: World of Assassination](https://github.com/optiscaler/OptiScaler/wiki/HITMAN-3-World-of-Assassination) | ✔️ | ✅ | DLSS, XeSS | Spoofing disables RT options, better use XeSS inputs on Intel/AMD. | [1](https://github.com/user-attachments/assets/2bfb6f4a-0eae-4603-b0e5-2cdfc6e3677f) [2](https://github.com/user-attachments/assets/f6ab9be9-1249-45f0-bd6c-2e2025f10bfa) <br>🐧[1](https://github.com/user-attachments/assets/c105461f-ddd5-47d6-9f21-8e6ba97e73a6) [2](https://github.com/user-attachments/assets/b323f5d8-f574-41f6-a4fe-996ca854ece1) |
@@ -378,7 +378,9 @@ TEMPLATE FOR NEW ENTRIES
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
 | POOLS | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
+| Project Borealis: Prologue |  ✔️  |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
 | Psycho Fear | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
+| Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
@@ -412,7 +414,7 @@ TEMPLATE FOR NEW ENTRIES
 | SCP: Secret Files | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, FSR2 input crashes when selected, Dx11 mode has low performance and severe shimmer. | [1](https://github.com/user-attachments/assets/0d34f123-744c-4b37-8fad-8a663dabbb2c) |
 | Season: A Letter to the Future | ✔️ | | DLSS | Launch with `-dx12` parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672)|
 | Sengoku Dynasty | ✔️ |  |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
-| [Senua’s Saga: Hellblade 2](https://github.com/optiscaler/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  | ✅ | DLSS, FSR3  | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing DLSS is needed to expose DLSS FG and Reflex. Spoofing Nvidia causes some minor shadow errors that would not occur otherwise. No FG in game menu with AMD & FSR, to enable FG use OptiFG. RDNA3 with FSR4 working. | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/0735d384-6182-4762-9756-42c58efcede4) <br>🐧[1](https://github.com/user-attachments/assets/0881d387-5e70-4aa2-80b5-1ac6866858c1) |
+| [Senua’s Saga: Hellblade 2](https://github.com/optiscaler/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  | ✅ | DLSS, FSR3, XeSS | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing to Nvidia causes some minor shadow errors that would not occur otherwise - use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to unlock DLSS(FG) without spoofing. RDNA3 with FSR4 working. | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/36ed1ab1-d916-44f3-af52-d3b03fb9f6af) <br>🐧[1](https://github.com/user-attachments/assets/0881d387-5e70-4aa2-80b5-1ac6866858c1) |
 | Severed Steel | ✔️ |   | DLSS | Run Dx12 (With RTX) version |  
 | Shadow Warrior 3 | ✔️ |  | DLSS | Run game with `-dx12` launch option, Dx11 mode has low performance and severe shimmer | [1](https://github.com/user-attachments/assets/8e5e86b6-a257-4c36-b022-a84b8593c373) |
 | [Shadow of the Tomb Raider](https://github.com/optiscaler/OptiScaler/wiki/Shadow-of-the-Tomb-Raider) |  ✔️  | ✅ | DLSS, XeSS | Requires [Fakenvapi](Fakenvapi) for DLSS inputs | 🐧[1](https://github.com/user-attachments/assets/c52dc0de-2a94-4098-b7e8-27f3ba1f52b0) [2](https://github.com/user-attachments/assets/2b0de2ef-068e-4fc7-a42a-ee938450a886) |
