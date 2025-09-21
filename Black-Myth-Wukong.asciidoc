@@ -13,10 +13,10 @@
 |Radeon RX 9070 XT
 
 |**Inputs**
-|FSR3.0, XeSS, DLSS
+|DLSS (w/ https://github.com/optiscaler/OptiPatcher[OptiPatcher]), FSR3.0, XeSS
 
 |**Settings**
-|`Dxgi = false`
+|`Dxgi=false`
 
 |**FG-Settings**
 a|
@@ -25,14 +25,14 @@ a|
 
 |**Known Issues**
 a|
-* Spoofing for DLSS(G) inputs (`Dxgi = true`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
+* Spoofing causes blue texture corruptions on AMD/Intel - hence `Dxgi=false`
 * Native coupled FSR 3.0 FG doesn't play well with OptiScaler when replacing the upscaler (not smooth, drunken feeling).
 * In-Game resolution scale resets after launch, i.e., 100% -> 100%, 75% -> 66% (goes to the closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.)
 * XeSS input only works for XeSS output or FSR4 output.
 
 |**Notes**
 a|
-* DLSS(G) inputs without the performance penalty require https://github.com/optiscaler/OptiPatcher[OptiPatcher].
+* DLSS(G) inputs require https://github.com/optiscaler/OptiPatcher[OptiPatcher], otherwise textures might look broken.
 
 |**Reported By**
 |san9
