@@ -20,6 +20,7 @@
 
 |**FG-Settings**
 a|
+* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher], then either:
 * nukems
 * DLSSG input -> XeFG output
 
