@@ -4,7 +4,7 @@
 |`0.9.0 pre2`, `0.7.9`
 
 |**Filename**
-|`version.dll`, `winmm.dll`
+|`dxgi.dll`, `winmm.dll`
 
 |**OS**
 |Win11 24H2,23H2
