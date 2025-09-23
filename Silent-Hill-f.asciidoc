@@ -4,7 +4,7 @@
 |0.9.0-pre4
 
 |**Filename**
-|`version.dll`
+|`dxgi.dll`, `version.dll`
 
 |**OS**
 |Windows 11 24H2
@@ -16,7 +16,7 @@
 |FSR3.1, DLSS
 
 |**Settings**
-|`Dxgi=false`
+|`Dxgi=false` if you want FSR inputs only
 
 |**FG-Settings**
 |Untested; game doesn't have native FG (yet?)
@@ -28,5 +28,5 @@ a|* Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. 
 a|* DLSS(G) inputs without the performance penalty require https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 
 |**Reported By**
-|san9
+|san9, TheRazerMD
 |=== 
