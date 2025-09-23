@@ -117,12 +117,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **365**  
+> **Working** :muscle: – **366**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 22 September 2025_
+> _Last updated – 23 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
