@@ -424,10 +424,11 @@ TEMPLATE FOR NEW ENTRIES
 | Sherlock Holmes: The Awakened | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/77a466c1-d4e9-4a82-9a97-c2f0b9183eaa) |
 | Sifu | ✔️ |  | DLSS | Force Dx12 with `-dx12` launch option, otherwise requires [Fakenvapi](Fakenvapi) to fix performance. | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
 | [Silent Hill 2 (Remake)](https://github.com/optiscaler/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | ✅ | DLSS, FSR3.1, XeSS | **Officially supported game**. [Non-Linear sRGB Input](#Image-Quality) seems to fix DLSS flickering.  Linux RDNA3 w/ FSR4 + requires UE5 [engine tweak](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks). | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5) <br />🐧[1](https://github.com/user-attachments/assets/d9e9229a-ece3-42fe-806a-4e21c1e376c4)|
-| Silent Hill f | ✔️ | | DLSS | | |
+| Silent Hill f | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/381202b7-9606-4986-ad81-3a0582c0579c) |
 | Simulakros | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
 | SlavicPunk: Oldtimer | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718)|
-| Slender: The Arrival | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
+| Slender: The Arrival | ✔️ | | DLSS | 
+| [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
 | Someday You’ll Return: Director’s Cut | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/4f4308fa-abfd-44ab-9172-4d861c85528b) |
 | Sons of the Forest |  ✔️  | ✅ | DLSS, FSR3 | **Dx11 game**, use FSR3.X/4 w/Dx12. Might have issues when opening/ closing inventory. RDNA3 with FSR4 working. | [1](https://github.com/user-attachments/assets/a8d1d8b2-f811-4f2d-acdf-d78430eab535) <br>🐧[1](https://github.com/user-attachments/assets/2d85a3db-3c6d-43b9-aeed-963c07d89528) [2](https://github.com/user-attachments/assets/47f8e4e2-4e3f-4413-9750-2c35af81b540) |
