@@ -150,6 +150,7 @@
 [Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
 [Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)  
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
+[Silent Hill f](Silent-Hill-f)   
 [STALKER "Enhanced" Editions](STALKER-Enhanced-Editions)  
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
