@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * **Balanced** and **Ultra Quality** presets seem to have the most issues - flickering and increased crashing
-* Flickering with FSR4 can be "fixed" with `FSR4 non-linear sRGB option` enabled - seems to cause more ghosting in dark areas on the other hand - recommended to just use another preset or set a custom preset ratio
+* Flickering with FSR4 can be "fixed" with `FSR4 non-linear sRGB option` enabled (cutscenes affected) - seems to cause more ghosting in dark areas on the other hand - recommended to just use another preset or set a custom preset ratio
 * Game has custom post-processing shaders and does something weird with monitor resolutions - most likely the reason for flickering on certain presets 
 
 |**Notes**
