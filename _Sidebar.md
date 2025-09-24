@@ -1,5 +1,6 @@
 * [Home](https://github.com/optiscaler/OptiScaler/wiki)
 * [Installation](Installation)
+* [Known Issues](Known-Issues)
 * [Compatibility List](Compatibility-List)
 * [Hudfix Incompatible Games](Hudfix-incompatible)
 * [Unreal Engine Tweaks](Unreal-Engine-Tweaks)
