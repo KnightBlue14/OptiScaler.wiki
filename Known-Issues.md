@@ -47,16 +47,12 @@ If possible disable spoofing and use FSR or XeSS inputs on these situations or u
 
 * And crashes, especially when raytracing is enabled.
 
-## Minecraft RTX
-XeSS 1.1 has the best compatibility with Minecraft RTX. But I've seen reports that with [various launchers](https://github.com/MCMrARM/mc-w10-version-launcher/releases) it's possible to use 1.2 and above as well.
-
 ## Shader Compilation error on Linux
 If you are using OptiScaler with Linux and you have problems with `RCAS`, `Reactive Mask Bias` or `Output Scaling`, you will probably notice this message in your logs.
 ```
 CompileShader error compiling shader : <anonymous>:83:26: E5005: Function "rcp" is not defined.
 ```
 To solve this problem you can use `Precompiled Shaders` option from menu or install `d3dcompiler_47` with `WineTricks`/`ProtonTricks`. OptiScaler uses custom shaders for these features and depends on this compiler file to compile these shaders at runtime. 
-
 
 ## DirectX 11 with DirectX 12 Upscalers
 This implementations uses a background DirectX12 device to be able to use Dirext12 only upscalers. There is %10-15 performance penalty for this method but allows much more upscaler options. 
