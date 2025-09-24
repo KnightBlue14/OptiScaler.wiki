@@ -1,3 +1,10 @@
+## In-Game Menu
+* If you are using RTSS (MSI Afterburner, CapFrameX) please enable this setting of RTSS and try updating RTSS.
+
+![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
+
+* Some games do not release mouse control, kayboard & gamepad controls should still work in these situations.
+
 ## Resource Barriers
 The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state. Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly. This problem usually manifests itself as colored areas at the bottom of the screen or dark/black blocks at top right corner of the screen.
 
@@ -57,16 +64,8 @@ To solve this problem you can use `Precompiled Shaders` option from menu or inst
 ## DirectX 11 with DirectX 12 Upscalers
 This implementations uses a background DirectX12 device to be able to use Dirext12 only upscalers. There is %10-15 performance penalty for this method but allows much more upscaler options. 
 
-## In-game Menu
-Some games do not release mouse control, kayboard & gamepad controls should still work in these situations.
-
 ## Legacy In-game Menu
-
-If you can't open in-game menu:
-1. If using legacy installation, please try opening menu while you are in-game (while 3D rendering is happening)
-2. If you are using RTSS (MSI Afterburner, CapFrameX) please enable this setting of RTSS and try updating RTSS.
-
-![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
+Please try opening menu while you are in-game (while 3D rendering is happening)
 
 * On some system and game combinations, opening the old in-game menu may cause the game to crash or cause graphical corruption (especially in Unreal Engine 5 games).
 
