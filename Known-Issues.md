@@ -1,5 +1,5 @@
 ## Resource Barriers
-The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state. Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly. This problem usually manifests itself as colored areas at the bottom of the screen.
+The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state. Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly. This problem usually manifests itself as colored areas at the bottom of the screen or dark/black blocks at top right corner of the screen.
 
 ![christmas lights](https://github.com/optiscaler/OptiScaler/blob/master/images/christmas.png)<br>*Deep Rock Galactic*
   
