@@ -2,6 +2,9 @@
 The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state. Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly. This problem usually manifests itself as colored areas at the bottom of the screen.
 
 ![christmas lights](https://github.com/optiscaler/OptiScaler/blob/master/images/christmas.png)<br>*Deep Rock Galactic*
+  
+![rdna4_fun](https://github.com/user-attachments/assets/ee1fe9f7-021d-4b22-85a8-86d52ffbf35f)<br>*Ghostrunner 2*
+
 
 Workaround is to set `ColorResourceBarrier=4` from `OptiScaler.ini` or select `RENDER_TARGET` for `Color` at `Resource Barriers (Dx12)` from the in-game menu.
 
@@ -14,6 +17,17 @@ In most cases, enabling `AutoExposure=true` in `OptiScaler.ini` or selecting `Au
 
 ## Black/Garbled Screen or Crashes with XeSS
 Some users have reported that when using XeSS upscaler backend, the result is a black/garbled screen with UI or crashes (in Guardins of the Galaxy for example). In some cases downloading the latest version of [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler/releases) and extracting `dxcompiler.dll`, `dxil.dll` from `bin\x64\` next to the game exe file resolved this issue.  
+
+Also if game crashes with XeSS please try running game with these settings from ini
+```ini
+; Building pipeline for XeSS before init
+; true or false - Default (auto) is true
+BuildPipelines=false
+
+; Creating heap objects for XeSS before init
+; true or false - Default (auto) is false
+CreateHeaps=false
+```
 
 ## Performance Issues
 * In general XeSS is heavier than FSR for GPUs so it's expected to be have lower performance even on Intel Arc GPUs.
