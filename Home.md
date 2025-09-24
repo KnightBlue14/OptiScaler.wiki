@@ -1,6 +1,7 @@
 ## Welcome to the OptiScaler Wiki!
 
 * ### [**Installation**](Installation)   
+* ### [**Known Issues**](Known-Issues)
 * ### [**Compatibility List**](Compatibility-List)  
 * ### [**OptiFG**](OptiFG)  
 * ### [**OptiFG Hudfix Incompatible Games**](Hudfix-incompatible)  
