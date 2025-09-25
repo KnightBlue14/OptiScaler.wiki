@@ -19,7 +19,7 @@
 |`Dxgi=false` if you want FSR inputs only
 
 |**FG-Settings**
-|Untested; game doesn't have native FG (yet?)
+|OptiFG (Upscaler) -> XeFG seems to work well
 
 |**Known Issues**
 a|* Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
