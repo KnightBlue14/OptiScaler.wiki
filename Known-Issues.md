@@ -3,29 +3,49 @@
 
 ![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
 
-* Some games do not release mouse control, kayboard & gamepad controls should still work in these situations.
+> [!TIP]
+> * If Opti overlay is instantly disappearing after trying Insert a few times, maybe try **`Alt + Insert`** ([reported workaround](https://github.com/optiscaler/OptiScaler/issues/484) for alternate keyboard layouts).
+> * For some games (e.g. Dying Light 2), **mouse doesn't work in the overlay**, so **keyboard navigation** is required - Arrow keys, Tab and Space  
+  
 
 ## Resource Barriers
-The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state. Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly. This problem usually manifests itself as colored areas at the bottom of the screen or dark/black blocks at top right corner of the screen.
+* The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state.  
+* Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly.  
+* This problem usually manifests itself as colored areas at the bottom of the screen or dark/black blocks at top right corner of the screen.
+
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
 
 ![christmas lights](https://github.com/optiscaler/OptiScaler/blob/master/images/christmas.png)<br>*Deep Rock Galactic*
   
 ![rdna4_fun](https://github.com/user-attachments/assets/ee1fe9f7-021d-4b22-85a8-86d52ffbf35f)<br>*Ghostrunner 2*
 
+</details>
 
-Workaround is to set `ColorResourceBarrier=4` from `OptiScaler.ini` or select `RENDER_TARGET` for `Color` at `Resource Barriers (Dx12)` from the in-game menu.
+> [!NOTE]
+> Workaround is to set `ColorResourceBarrier=4` from `OptiScaler.ini` or select `RENDER_TARGET` for `Color` at `Resource Barriers (Dx12)` from the in-game menu.
 
 ## Exposure Texture
-Sometimes games exposure texture format is not recognized by upscalers. Most of the time manifests itself as crushed colors (especially in dark areas). 
+* Sometimes games exposure texture format is not recognized by upscalers. 
+* Most of the time manifests itself as crushed colors (especially in dark areas) or white screens instead of normal rendering with XeSS (like Jedi Survivor). 
+
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
 
 ![exposure](https://github.com/optiscaler/OptiScaler/blob/master/images/exposure.png)<br>*Shadow of the Tomb Raider*
 
-In most cases, enabling `AutoExposure=true` in `OptiScaler.ini` or selecting `Auto Exposure` in `Init Parameters` from the in-game menu should fix these issues.
+</details>
 
-## Black/Garbled Screen or Crashes with XeSS
-Some users have reported that when using XeSS upscaler backend, the result is a black/garbled screen with UI or crashes (in Guardins of the Galaxy for example). In some cases downloading the latest version of [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler/releases) and extracting `dxcompiler.dll`, `dxil.dll` from `bin\x64\` next to the game exe file resolved this issue.  
+> [!NOTE]
+> In most cases, enabling `AutoExposure=true` in `OptiScaler.ini` or selecting `Auto Exposure` in `Init Parameters` from the in-game menu should fix these issues.
 
-Also if game crashes with XeSS please try running game with these settings from ini
+## XeSS - black/garbled/white screen, crashes or degraded performance over time
+* Some users have reported that when using XeSS upscaler backend, the result is a black/garbled screen with UI or crashes (in Guardians of the Galaxy e.g.). 
+
+> [!NOTE]
+> * Try **turning on Auto Exposure** if it's disabled as some games require AE enabled for XeSS to work properly.
+> * If the game crashes with XeSS, or performance degrades over time (e.g. **GTX 1600 series**, [example](https://github.com/optiscaler/OptiScaler/issues/468#issuecomment-2935149409)), please try running game with these settings from ini
+
 ```ini
 ; Building pipeline for XeSS before init
 ; true or false - Default (auto) is true
@@ -35,42 +55,66 @@ BuildPipelines=false
 ; true or false - Default (auto) is false
 CreateHeaps=false
 ```
+* OUTDATED WITH NEWER XESS - In some cases downloading the latest version of [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler/releases) and extracting `dxcompiler.dll`, `dxil.dll` from `bin\x64\` next to the game exe file resolved this issue.
 
 ## Performance Issues
-* In general XeSS is heavier than FSR for GPUs so it's expected to be have lower performance even on Intel Arc GPUs.
-* As a result of spoofing the Nvidia card to enable DLSS some games would use an Nvidia-optimized codepath which may result in lower performance on other GPUs.
+* In general XeSS is heavier than FSR for GPUs, so it's expected to be have lower performance even on Intel Arc GPUs.
+* As a result of spoofing to an Nvidia card to enable DLSS, some games would use an Nvidia-optimized codepath which may result in lower performance on other GPUs.
 
 ## Display Resolution Motion Vectors
-Sometimes games would set the wrong `DisplayResolution` init flag, resulting in excessive motion blur. Setting or resetting `DisplayResolution` would help resolve this issue.
+* Sometimes games would set the wrong `DisplayResolution` init flag, resulting in excessive motion blur. 
+* Setting or resetting `DisplayResolution` would help resolve this issue.
+
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
 
 ![mv wrong](https://github.com/user-attachments/assets/e10f3e2e-c2a8-4167-a474-8a128e8870dd)<br>*Deep Rock Galactic*
 
-## Graphichal Corruption and Crashes
-As mentioned above, spoofing an Nvidia card can cause games to use special codepaths that can cause graphichal corruptions. 
+</details>
 
-If possible disable spoofing and use FSR or XeSS inputs on these situations or use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) on supported games.
-  
+## Graphichal Corruption and Crashes
+* As mentioned above, spoofing an Nvidia card can cause games to use special codepaths that can cause graphichal corruptions. 
+* Screenshot below is from a pre-UE 5.3 game where these blue texture corruptions used to be seen - The Talos Principle 2, Black Myth Wukong, Ranch Simulator...
+> [!NOTE]
+> * If possible disable spoofing and use FSR or XeSS inputs on these situations, or use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) on supported games.
+
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
+
 ![talos principle 2](https://github.com/optiscaler/OptiScaler/blob/master/images/talos.png)<br>*Talos Principle 2*
+
+</details>
 
 * And crashes, especially when raytracing is enabled.
 
 ## Shader Compilation error on Linux
-If you are using OptiScaler with Linux and you have problems with `RCAS`, `Reactive Mask Bias` or `Output Scaling`, you will probably notice this message in your logs.
+* If you are using OptiScaler with Linux and you have problems with `RCAS`, `Reactive Mask Bias` or `Output Scaling`, you will probably notice this message in your logs.
 ```
 CompileShader error compiling shader : <anonymous>:83:26: E5005: Function "rcp" is not defined.
 ```
-To solve this problem you can use `Precompiled Shaders` option from menu or install `d3dcompiler_47` with `WineTricks`/`ProtonTricks`. OptiScaler uses custom shaders for these features and depends on this compiler file to compile these shaders at runtime. 
+> [!NOTE]
+> * To solve this problem you can use `Precompiled Shaders` option from menu or install `d3dcompiler_47` with `WineTricks`/`ProtonTricks`. OptiScaler uses custom shaders for these features and depends on this compiler file to compile these shaders at runtime. 
 
 ## DirectX 11 with DirectX 12 Upscalers
-This implementations uses a background DirectX12 device to be able to use Dirext12 only upscalers. There is %10-15 performance penalty for this method but allows much more upscaler options. 
+* These implementations use a background DirectX 12 device (D3D11on12) to be able to use DirectX 12-only upscalers. There is an up-to 10-15% performance penalty for this method, but allows many more upscaler options. 
 
 ## Legacy In-game Menu
-Please try opening menu while you are in-game (while 3D rendering is happening)
+* Please try opening menu while you are in-game (while 3D rendering is happening)
 
 * On some system and game combinations, opening the old in-game menu may cause the game to crash or cause graphical corruption (especially in Unreal Engine 5 games).
 
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
+
 ![Banishers](https://github.com/optiscaler/OptiScaler/blob/master/images/banishers.png)<br>*Banishers: Ghosts of New Eden*
 
-* In games that use Unity Engine legacy in-game menu will be upside down.
+</details>
+
+* In games that use Unity Engine, legacy in-game menu will be upside down.
+
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
 
 ![barrel roll](https://github.com/optiscaler/OptiScaler/blob/master/images/upsidedown.png)<br>*Sons of Forest*
+
+</details>
