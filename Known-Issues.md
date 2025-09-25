@@ -12,7 +12,7 @@
 * The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state.  
 * Normally OptiScaler checks engine info from NVSDK and automatically enables necessary fixes for Unreal Engine games, but some games do not report engine info correctly.  
 * This problem usually manifests itself as colored areas at the bottom of the screen or dark/black blocks at top right corner of the screen.
-
+---
 <details>
 <summary><b> Click here for screenshot examples </b></summary>
 
@@ -22,13 +22,14 @@
 
 </details>
 
+---
 > [!NOTE]
 > Workaround is to set `ColorResourceBarrier=4` from `OptiScaler.ini` or select `RENDER_TARGET` for `Color` at `Resource Barriers (Dx12)` from the in-game menu.
 
 ## Exposure Texture
 * Sometimes games exposure texture format is not recognized by upscalers. 
 * Most of the time manifests itself as crushed colors (especially in dark areas) or white screens instead of normal rendering with XeSS (like Jedi Survivor). 
-
+---
 <details>
 <summary><b> Click here for screenshot examples </b></summary>
 
@@ -36,6 +37,7 @@
 
 </details>
 
+---
 > [!NOTE]
 > In most cases, enabling `AutoExposure=true` in `OptiScaler.ini` or selecting `Auto Exposure` in `Init Parameters` from the in-game menu should fix these issues.
 
@@ -64,7 +66,7 @@ CreateHeaps=false
 ## Display Resolution Motion Vectors
 * Sometimes games would set the wrong `DisplayResolution` init flag, resulting in excessive motion blur. 
 * Setting or resetting `DisplayResolution` would help resolve this issue.
-
+---
 <details>
 <summary><b> Click here for screenshot examples </b></summary>
 
@@ -72,12 +74,14 @@ CreateHeaps=false
 
 </details>
 
+---
+
 ## Graphichal Corruption and Crashes
 * As mentioned above, spoofing an Nvidia card can cause games to use special codepaths that can cause graphichal corruptions. 
 * Screenshot below is from a pre-UE 5.3 game where these blue texture corruptions used to be seen - The Talos Principle 2, Black Myth Wukong, Ranch Simulator...
 > [!NOTE]
 > * If possible disable spoofing and use FSR or XeSS inputs on these situations, or use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) on supported games.
-
+---
 <details>
 <summary><b> Click here for screenshot examples </b></summary>
 
@@ -85,6 +89,7 @@ CreateHeaps=false
 
 </details>
 
+---
 * And crashes, especially when raytracing is enabled.
 
 ## Shader Compilation error on Linux
