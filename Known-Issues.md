@@ -76,7 +76,7 @@ CreateHeaps=false
 
 ---
 
-## Graphichal Corruption and Crashes
+## Graphical Corruption and Crashes
 * As mentioned above, spoofing an Nvidia card can cause games to use special codepaths that can cause graphichal corruptions. 
 * Screenshot below is from a pre-UE 5.3 game where these blue texture corruptions used to be seen - The Talos Principle 2, Black Myth Wukong, Ranch Simulator...
 > [!NOTE]
