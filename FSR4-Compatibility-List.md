@@ -116,12 +116,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **368**  
+> **Working** :muscle: – **369**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 25 September 2025_
+> _Last updated – 26 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -514,6 +514,7 @@ TEMPLATE FOR NEW ENTRIES
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is required | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling. | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
+| Wrench | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4acd382f-bd2f-4269-bcbf-3981c030ed04)|
 | [WUCHANG: Fallen Feathers](https://github.com/optiscaler/OptiScaler/wiki/WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1 | **Officially supported game**. | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
 | [Wuthering Waves](https://github.com/optiscaler/OptiScaler/wiki/Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 | Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use Dx12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
