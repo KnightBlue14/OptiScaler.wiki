@@ -116,7 +116,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **367**  
+> **Working** :muscle: – **368**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -443,6 +443,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Star Wars Jedi: Survivor](https://github.com/optiscaler/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | ✅ | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) <br>🐧[1](https://github.com/user-attachments/assets/ea7e8b65-be85-4323-b284-2a19adce66aa)|
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |  | FSR, DLSS  | **Officially supported game**. Also works for GamePass version with `dxgi.dll`. | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | [Star Wars Outlaws](https://github.com/optiscaler/OptiScaler/wiki/Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game** (Whitelist not supported in the not updated demo due to FSR3.0 still). | 🐧[1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
+| Stay in the Light | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/340d12d0-d5f9-40fc-a938-4b48486a7cb0)|
 | Steel Seed | ✔️ |  | DLSS, FSR3, XeSS | **Officially supported game**. Use DLSS input for best results. | [1](https://github.com/user-attachments/assets/700408f4-2c5b-432b-a4ee-23b6f5c09e90)|
 | Steelrising | ✔️ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS. [Non-Linear sRGB Input](#Image-Quality) required to avoid ghosting. | [1](https://github.com/user-attachments/assets/fc1eb79e-dd09-487d-b0b6-d1374777f78c) <br>🐧[1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | [Stellar Blade](https://github.com/optiscaler/OptiScaler/wiki/Stellar-Blade) | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Demo also worked fine with Opti FSR4. | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8) [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3) [3](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) |
