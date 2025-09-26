@@ -24,7 +24,7 @@
 |**Known Issues**
 a|
 * Native coupled FSR 3.0 FG doesn't play well when replacing FSR upscaler with Optiscaler (not smooth, drunken feeling)
-* Spoofing on Intel Arc GPUs seems to cause rainbow artifacts - use `Dxgi=false` in Optiscaler.ini and stick to FSR3 or XeSS inputs
+* Spoofing on Intel Arc GPUs seems to cause rainbow artifacts - use `Dxgi=false` in Optiscaler.ini and stick to FSR3 or XeSS inputs - https://github.com/optiscaler/OptiScaler/issues/443[link]
 
 |**Notes**
 |FSR3 hooking works
