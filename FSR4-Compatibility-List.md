@@ -386,7 +386,7 @@ TEMPLATE FOR NEW ENTRIES
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
-| [Red Dead Redemption](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  | ✅ | DLSS  |  Use [Fakenvapi](Fakenvapi) | 🐧[1](https://github.com/user-attachments/assets/202dc8e7-7033-453f-9a36-e796a6f1c5ac) |
+| [Red Dead Redemption](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  | ✅ | DLSS  |  Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/fdec99dc-5341-4174-9006-f210ac1a4c15) <br>🐧[1](https://github.com/user-attachments/assets/202dc8e7-7033-453f-9a36-e796a6f1c5ac) |
 | [Red Dead Redemption 2](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  | ✅  | DLSS |  Use Dx12 & [Fakenvapi](Fakenvapi).Recommended turning off NV Reflex as it causes stutters.<br>Linux: use Proton, latest vkd3d-proton-git & Dx12 ingame API. | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3) <br>🐧[1](https://github.com/user-attachments/assets/60e2a3f9-0e09-4446-ab23-98f2d23772fe) |
 | Redfall |  | ✅ | DLSS | Use OptiScaler as `winmm.dll` | 🐧[1](https://github.com/user-attachments/assets/3e8ae45f-b817-4189-b5a6-c558b4f86de8) |
 | Redout: Space Assault | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c390fe6-f8e3-416c-9e45-12b654c70ca8) |
