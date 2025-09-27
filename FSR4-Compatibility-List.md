@@ -116,12 +116,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **369**  
+> **Working** :muscle: – **370**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 26 September 2025_
+> _Last updated – 27 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -496,6 +496,7 @@ TEMPLATE FOR NEW ENTRIES
 | Turbo Sloths | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/d45faad1-f2a7-44db-a688-e4ebbc32cce4)|
 | Twin Stones: The Journey of Bukka | ✔️ | | DLSS | Launch with `-dx12` paramter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
 | [UNCHARTED: Legacy of Thieves Collection](https://github.com/optiscaler/OptiScaler/wiki/UNCHARTED-Legacy-of-Thieves-Collection) |  ✔️  | |  DLSS, FSR2  |  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) [2](https://github.com/user-attachments/assets/f62ba970-44e3-42d1-b6a3-24da14a18541) |
+| Unholy | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/db10b55f-c66d-4034-ab0d-de4a07d08a38)  [2](https://github.com/user-attachments/assets/ca5127ff-aa46-4c65-ae84-ac358d221af6)|
 | Until Dawn | ✔️ | | DLSS | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless `Fsr3=false` is set in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Vindictus: Defying Fate | ✔️ |  | DLSS | Choosing FSR in game will crash the game (Windows 11) |[1](https://github.com/user-attachments/assets/5c6193db-7c22-4672-b657-5b55008c3787) | 
