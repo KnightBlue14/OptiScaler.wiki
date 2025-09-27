@@ -306,7 +306,7 @@ TEMPLATE FOR NEW ENTRIES
 | Jagged Alliance 3 | ✔️ | |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/7f082810-9f49-4bf2-956a-db825ef6d551), [2](https://github.com/user-attachments/assets/b7fa0722-5095-4d9d-afe3-517a123d0c27)   |
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Jotunnslayer - Hordes of Hel | ✔️ | | DLSS | Unity game. FSR3.1 and XeSS inputs are not detected by Optiscaler | [1](https://github.com/user-attachments/assets/56163ffb-683d-4a2e-bf2c-5d63753cceda)|
-| Judgement | ✔️ | | DLSS | Use DLSS input. FSR2.1 and XeSS do not work. | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
+| Judgment | ✔️ | | DLSS | Use DLSS input. FSR2.1 and XeSS do not work. | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
 | Jump Ship | | ✅ |  DLSS  | **Dx11 game**, use FSR3.X/4 w/Dx12. | 🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
 | Jurassic World Evolution 2 | ✔️ | |  DLSS | Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
 | Jusant |  ✔️  | |  DLSS  | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker |
