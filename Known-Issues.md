@@ -59,6 +59,24 @@ CreateHeaps=false
 ```
 * OUTDATED WITH NEWER XESS - In some cases downloading the latest version of [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler/releases) and extracting `dxcompiler.dll`, `dxil.dll` from `bin\x64\` next to the game exe file resolved this issue.
 
+## Intel Arc spoofing issues
+* Intel Arc GPUs seem to present weird colour "rainbow" artifacts in some games when spoofing to Nvidia (e.g. Robocop Rogue City, STALKER 2). 
+* Also check [below](#graphical-corruption-and-crashes) for more UE5 issues
+---
+<details>
+<summary><b> Click here for screenshot examples </b></summary>
+
+![Intel Arc spoofing issue](https://github.com/user-attachments/assets/aa7e5660-14ae-488f-9dde-eb711908648f)
+
+
+</details>
+
+---
+> [!NOTE]
+> **Solution** 
+> * Either disable spoofing with `Dxgi=false` in OptiScaler.ini and use FSR or XeSS inputs
+> * Or use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) if that game is supported
+
 ## Performance Issues
 * In general XeSS is heavier than FSR for GPUs, so it's expected to be have lower performance even on Intel Arc GPUs.
 * As a result of spoofing to an Nvidia card to enable DLSS, some games would use an Nvidia-optimized codepath which may result in lower performance on other GPUs.
