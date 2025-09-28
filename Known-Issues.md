@@ -5,7 +5,8 @@
 
 > [!TIP]
 > * If Opti overlay is instantly disappearing after trying Insert a few times, maybe try **`Alt + Insert`** ([reported workaround](https://github.com/optiscaler/OptiScaler/issues/484) for alternate keyboard layouts).
-> * For some games (e.g. Dying Light 2), **mouse doesn't work in the overlay**, so **keyboard navigation** is required - Arrow keys, Tab and Space  
+> * For some games (e.g. Dying Light 2), **mouse doesn't work in the overlay**, so **keyboard navigation** is required - Arrow keys, Tab and Space
+> * Sometimes pressing **Esc** to pause the game unlocks the mouse input in the overlay  
   
 
 ## Resource Barriers
