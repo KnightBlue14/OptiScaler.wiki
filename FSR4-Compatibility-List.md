@@ -116,7 +116,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **375**  
+> **Working** :muscle: – **376**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -378,6 +378,7 @@ TEMPLATE FOR NEW ENTRIES
 | Panicore | ✔️ | | DLSS, FSR2.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/0f6bb504-9719-43c0-8567-1a31372e9148)|
 | Party Animals |  ❌  | ✅ | DLSS  |   | 🐧[1](https://github.com/user-attachments/assets/4ad74da9-8901-4557-93dc-8f9af10b6779)  |
 | [Path of Exile 2](https://github.com/optiscaler/OptiScaler/wiki/Path-of-Exile-2) |  ✔️  |  | DLSS  |  | [1](https://github.com/user-attachments/assets/c43620f1-c960-4031-8841-3b0b9a2ba12a) |
+| PC Building Simulator 2 | ✔️ | | DLSS | Unity Dx11 Game, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/840f998b-ddfd-4508-979c-4fd5d13f8876) [2](https://github.com/user-attachments/assets/eee30251-87fa-4c2d-8c1c-9501f0d914b2)|
 | Pizzapocalypse | ✔️  | | DLSS | | [1](https://github.com/user-attachments/assets/ac592156-cf50-416b-b3ca-ce8cda344ccb)|
 | Postal 4 |  ✔️  |  | DLSS |   |
 | POOLS | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
