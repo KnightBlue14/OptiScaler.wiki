@@ -16,7 +16,7 @@
 |FSR3.1, DLSS
 
 |**Settings**
-|`Dxgi=false` if you want only FSR3.1 input
+|`Dxgi=false` recommended on AMD/Intel (FSR3.1 input only)
 
 |**FG-Settings**
 a|* FSR3.1 FG / DLSSG via Streamline source -> XeFG output
