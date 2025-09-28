@@ -58,6 +58,7 @@
 [Escape from Tarkov (SPT)](Escape-from-Tarkov-(SPT))  
 
 ## F
+[F1 Manager 2024](F1-Manager-2024)  
 [FINAL FANTASY VII REBIRTH](FINAL-FANTASY-VII-REBIRTH)  
 [Final Fantasy XIV: Dawntrail](Final-Fantasy-XIV-Dawntrail)  
 [FINAL FANTASY XVI](FINAL-FANTASY-XVI)   
