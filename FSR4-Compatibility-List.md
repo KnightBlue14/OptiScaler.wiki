@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> FSR4 supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
+> FSR4 officially supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
 >
 > * FSR4 **doesn’t support Vulkan** yet!
 > * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
@@ -7,7 +7,7 @@
 > ---
 > * Please check the [general compatibility list](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
-> * **Linux** devs managed to get FSR4 working on RDNA3 – performance overhead explains why no official support (yet?) 
+> * **Linux** devs managed to get FSR4 FP8 working on RDNA3 – performance overhead explains why no official support (yet?) 
 
 ### TEST EXPERIMENTAL BUILDS
 > [!TIP]
