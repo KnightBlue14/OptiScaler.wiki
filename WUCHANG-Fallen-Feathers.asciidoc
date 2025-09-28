@@ -22,8 +22,7 @@
 a|* FSR3.1 FG / DLSSG via Streamline source -> XeFG output
 
 |**Known Issues**
-a|* Upscale ratio override does not work because of the in-game resolution slider (instead of presets like Quality, Balanced etc.).
-* Using FSR4 at 77%-99% res, force "Model 1" to avoid foliage flickering.
+a|* Using FSR4 at 77%-99% res, force "Model 1" to avoid foliage flickering.
 * Resolution slider messes with FSR4 model selection, be sure to "reset" model (select a random one then default again) in case of flickering.
 * When using DLSS input & FSR4 output, upon restarting, the resolution slider doesn't set the resolution % correctly, and resets to the nearest preset instead. Not an issue with FSR3.1 input.
 * Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs instead with `Dxgi=false` or see the notes section for a workaround.
