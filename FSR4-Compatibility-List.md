@@ -117,7 +117,7 @@
 
 > [!TIP]  
 > **Working** :muscle: – **377**  
-> **Not working** :skull: – **12**  
+> **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
@@ -398,7 +398,8 @@ TEMPLATE FOR NEW ENTRIES
 | Remnant II |  ✔️  |  | DLSS, FSR3, XeSS  | **Officially supported game** | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
 | [Resident Evil 2](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-2) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-2)  | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c) [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630) [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2) [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
 | [Resident Evil 3](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-3) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-3)  |  | 
-| [Resident Evil 4](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-4-Remake) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
+| [Resident Evil 4](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-8-Village) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-4-Remake)  | [1](https://github.com/user-attachments/assets/4dcdb34e-d85d-4eed-90c1-434a4e4a06e1) [2](https://github.com/user-attachments/assets/bc2f0109-7f5a-4b0e-8a15-7845c3ace7d5) |
+| [Resident Evil 8 Village](https://github.com/optiscaler/OptiScaler/wiki/Resident-Evil-4-Remake) |  ❌  |  |   | Black screen when switching to FSR4, cause unknown  | |
 | [Returnal](https://github.com/optiscaler/OptiScaler/wiki/Returnal) |  ✔️  | |  XeSS, DLSS  | [Non-Linear sRGB Input](#Image-Quality) seems to work best | [1](https://github.com/user-attachments/assets/1e98d7f9-f181-4e26-b4ba-5dab62591533) |
 | Revenge of the Savage Planet | ✔️ | | DLSS, XeSS, FSR | FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini | [1](https://github.com/user-attachments/assets/fc816f64-856d-463f-8316-ee31cfd38790) |
 | Ripout | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f9170478-767c-4067-98d6-ab2c5bd11f48) |
