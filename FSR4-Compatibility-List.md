@@ -116,12 +116,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **372**  
+> **Working** :muscle: – **373**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 27 September 2025_
+> _Last updated – 28 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -490,6 +490,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Tiny Tina’s Wonderlands](https://github.com/optiscaler/OptiScaler/wiki/Tiny-Tinas-Wonderlands) | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Station | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c25a8c87-ad7b-4c46-b9b9-13d921b8844e)|
 | Titan Quest II |  ✔️  |  |  DLSS, FSR3.1  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  | [1](https://github.com/user-attachments/assets/c235dc55-abed-4d7a-9195-dbcbe1af5b2b)   |
+| Togges | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1301e2c9-20cd-459d-9a47-b5ac4b1d2dd9)|
 | Tokyo Xtreme Racer |  ✔️  | |  DLSS  |   |
 | [Tony Hawk's Pro Skater 3 + 4](https://github.com/optiscaler/OptiScaler/wiki/Tony-Hawk's-Pro-Skater-3-4)  | ✔️ |  | DLSS  | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)  |  [1](https://github.com/user-attachments/assets/bf564780-a5d7-4983-af71-107aae6cb8fc) |
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
