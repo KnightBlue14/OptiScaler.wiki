@@ -13,7 +13,7 @@
 |every GPU
 
 |**Inputs**
-|XeSS 1 & 2
+|XeSS
 
 |**Settings**
 |-
@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|Only black screen, no solution or setting works. There's no fix for Redout 2 sadly. It's an Unreal Engine game which has only XeSS, and XeSS UE plugin doesn't provide depth, which breaks all other upscalers. 
+|Only black screen, no solution or setting works. There's no fix for Redout 2 sadly. It's an Unreal Engine game which has only XeSS, and XeSS UE plugin doesn't provide depth, which breaks all other upscalers (except FSR4). 
 
 |**Notes**
 |https://github.com/optiscaler/OptiScaler/issues/304
