@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **377**  
+> **Working** :muscle: – **378**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 28 September 2025_
+> _Last updated – 29 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -192,6 +192,7 @@ TEMPLATE FOR NEW ENTRIES
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd)|
 | Company of Heroes 3 | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf)|
 | [Control](https://github.com/optiscaler/OptiScaler/wiki/Control-Ultimate-Edition)  |  ✔️  | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
+| Creatures of Ava | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/38bab100-3496-460d-9bbc-49cfc7b6215f) [2](https://github.com/user-attachments/assets/3e11e934-4029-4ad3-a3e1-f610c84214d1) [3](https://github.com/user-attachments/assets/17c69984-941c-49fa-9166-84bff691b31f)|
 | Crime Boss : Rockay City | ✔️ | | DLSS, XESS | Online co-op game, does not use anticheat | [1](https://github.com/user-attachments/assets/4594e508-21d5-469d-b86c-039d1914e7b9) [2](https://github.com/user-attachments/assets/e1b81a4a-6fe3-453b-bdf4-a14f90516d64) |
 | Crisol: Theater of Idols (Demo) | ✔️ |  | DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/beab5c55-52ad-4d1b-8efd-d99b9aaae73f) |
 | [Cronos: The New Dawn](https://github.com/optiscaler/OptiScaler/wiki/Cronos-The-New-Dawn) | ✔️ |  | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/56b5af85-8db0-4ac1-86bb-54656aeced10)|
