@@ -3,6 +3,7 @@
 >
 > * FSR4 **doesn’t support Vulkan** yet!
 > * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
+> * FSR4 doesn't seem to like **Ultra Quality** preset in general, best to avoid it
 > * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10) 
 > ---
 > * Please check the [general compatibility list](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
@@ -63,7 +64,9 @@
 ### Image Quality
 > [!NOTE]  
 > **If you have image quality issues, please try changing `Non-linear sRGB`& `Non-linear PQ` settings**  
->
+> * FSR4 doesn't officially support **Ultra Quality (UQ)** preset - some games exhibit either broken rendering or white screen flashes
+>   * Solution - either try the `Non-Linear colour space` toggle, or stick to **Quality/Native AA**
+> 
 > ![image](https://github.com/user-attachments/assets/6328dd19-274f-4be1-a2b5-acaea8cba102)
 > * **RDNA3 on Linux** will have broken visuals unless this command is set: `DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`
 
