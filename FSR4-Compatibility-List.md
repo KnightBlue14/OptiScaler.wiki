@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **378**  
+> **Working** :muscle: – **379**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -187,6 +187,7 @@ TEMPLATE FOR NEW ENTRIES
 | Chronicles of Sagrea | ✔️ | | FSR2, DLSS| |[1](https://github.com/user-attachments/assets/9b8d5331-4caa-4c60-947a-3508cb4fb997) |
 | Cions of Vega | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has shimmer | [1](https://github.com/user-attachments/assets/2b5ff056-f8ad-4fd0-b2a9-692d1d13e299)|
 | Cities: Skylines II |  ✔️  |  | DLSS  |  Crashes with default Dx11. Launch with `-force-d3d12` parameter. Due to the Unity engine, it is necessary to check whether everything is rendered correctly. |  
+| City of Springs | ✔️ | | DLSS, XESS | | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7)|
 | [Clair Obscur: Expedition 33](https://github.com/optiscaler/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS, XeSS | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using `Non-Linear or sRGB option`. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd)|
