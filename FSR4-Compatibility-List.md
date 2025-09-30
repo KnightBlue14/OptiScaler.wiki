@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **379**  
+> **Working** :muscle: – **380**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 29 September 2025_
+> _Last updated – 30 September 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -204,6 +204,7 @@ TEMPLATE FOR NEW ENTRIES
 | Daemon x Machina Titanic Scion | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker if present | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe), [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
 | Daydream: Forgotten Sorrow | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c)|
+| Daymare - 1994 Sandcastle | ✔️ | | DLSS, XESS | | [1](https://github.com/user-attachments/assets/f1928ce9-0e74-42a1-a47c-9bc2a8ddf391) [2](https://github.com/user-attachments/assets/82765d0f-1195-4b05-b809-a9d1691ab2b8)|
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
 | [Dead Island 2](https://github.com/optiscaler/OptiScaler/wiki/Dead-Island-2) |  ✔️  | |  FSR2  |   | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
