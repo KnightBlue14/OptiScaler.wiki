@@ -136,7 +136,7 @@ TEMPLATE FOR NEW ENTRIES
 | [7 Days To Die](https://github.com/optiscaler/OptiScaler/wiki/7-Days-to-Die) | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, also make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | Achilles: Legends Untold | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
-| AI Limit | ✔️ | | DLSS | Select DLAA in game settings. There is no ingame option to change upscaling factor but can be changed in OptiScaler. | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
+| [AI Limit](https://github.com/optiscaler/OptiScaler/wiki/AI-Limit) | ✔️ | | DLSS | Select DLAA in game settings. There is no ingame option to change upscaling factor but can be changed in OptiScaler. | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
 | AirportSim | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f1f42cda-38e3-46ba-98bc-aa04d9a1a5ca)|
 | Akimbot | ✔️ |  | DLSS | Both TAA and DLSS must be enabled in game settings | [1](https://github.com/user-attachments/assets/66920e67-7064-49f1-9254-0c7d2c67e1d1)|
 | Alan Wake Remastered | ✔️ | ✅ | DLSS | Game suffers from blacks screens and vertex explosions on AMD Zen3 and newer CPUs, it’s fine on Intel. IT IS NOT an OptiScaler problem. | [1](https://github.com/user-attachments/assets/bbb496ec-fcee-494e-b9b9-68b053495696) |
