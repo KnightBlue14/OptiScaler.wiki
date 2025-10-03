@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-a|* Native XeFG: only works with XeSS inputs `Dxgi=false`.
+a|* Native XeFG: only works with XeSS inputs and `Dxgi=false`.
 * Otherwise, DLSSG via Streamline as source, XeFG / FSRFG as output.
 
 |**Known Issues**
