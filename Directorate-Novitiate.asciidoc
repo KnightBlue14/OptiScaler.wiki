@@ -25,6 +25,7 @@ a|* Native XeFG: only works with XeSS inputs `Dxgi=false`.
 |**Known Issues**
 a|* XeSS inputs are stuck at 1.0 (native) ratio, override doesn't work.
 * XeSS inputs only work for XeSS or FSR4 output.
+* DLSS input, FSR4 output - flickering on Balanced preset.
 
 |**Notes**
 |Tested on demo version
