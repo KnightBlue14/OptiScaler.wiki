@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **384**  
+> **Working** :muscle: – **385**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -420,6 +420,7 @@ TEMPLATE FOR NEW ENTRIES
 | RoboCop: Rogue City – Unfinished Business |  ✔️  |  | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
 | Romancelvania | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has low performance. | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
 | Rune Factory: Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
+| Runescape: Dragonwilds | ✔️ | | DLSS, FSR3.1 | Early Access game - online co-op or offline singleplayer  | [1](https://github.com/user-attachments/assets/ddd88bf9-298c-4217-94e2-0c5b9b463f16) [2](https://github.com/user-attachments/assets/23fa56d6-bd9e-498d-8864-e5b0f5b2127c)|
 | Sackboy: A Big Adventure | ✔️ | ✅ |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) [2](https://github.com/user-attachments/assets/f02d48fc-97d0-442b-97b6-6b618c40cabb) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to enable [Non-Linear sRGB Input](#Image-Quality). Works but not worth it because of bad image quality (ghosting). | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Sands of Aura | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/edafadf5-f805-4b46-9975-d5e299c35ae7) |
