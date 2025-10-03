@@ -47,6 +47,7 @@
 [Dead Space Remastered](Dead-Space-Remastered)  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
 [Diablo 4](Diablo-4)  
+[Directorate Novitiate](Directorate-Novitiate)   
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
 [Dragon's Dogma 2](Dragons-Dogma-2)  
