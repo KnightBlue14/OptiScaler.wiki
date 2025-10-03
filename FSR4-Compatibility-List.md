@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **382**  
+> **Working** :muscle: – **383**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 1 October 2025_
+> _Last updated – 3 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -222,6 +222,7 @@ TEMPLATE FOR NEW ENTRIES
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
 | Diablo II: Resurrected |  ✔️  | |  DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
 | [Diablo IV](https://github.com/optiscaler/OptiScaler/wiki/Diablo-4) | ✔️ | |  DLSS | Use Dx12 |
+| [Directorate Novitiate (Demo)](https://github.com/optiscaler/OptiScaler/wiki/Directorate-Novitiate) | ✔️ | |  DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/246d68e8-cef7-42f7-aeef-27d10b69a403)
 | Dolmen | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/4df9f4af-fbac-4d2f-b366-26314ac25945)|
 | [Doom Eternal](https://github.com/optiscaler/OptiScaler/wiki/DOOM-Eternal) |  ❌  | |  DLSS  | Vulkan  | |
 | [Doom: The Dark Ages](https://github.com/optiscaler/OptiScaler/wiki/Doom-The-Dark-Ages) |  ❌  | |  DLSS, FSR, XeSS  | Vulkan  | |
