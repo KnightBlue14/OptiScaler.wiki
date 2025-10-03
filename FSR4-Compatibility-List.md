@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **383**  
+> **Working** :muscle: – **384**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -451,6 +451,7 @@ TEMPLATE FOR NEW ENTRIES
 | Soulstice | ✔️ |  |  DLSS | Run from shortcut with `-dx12` launch parameter, reduce antialiasing to get better quality. Graphics turn white with XeSS (may need rechecking). | [1](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea)|
 | South of Midnight |  ✔️ | |   DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) [2](https://github.com/user-attachments/assets/d226f10e-f4f6-4e9a-9952-75b8403ebf2a) |
 | Spirit of the North 2 | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9)|
+| Spirit X Strike | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/d0990699-e33d-4d1d-9fe9-32ea9a13239a) [2](https://github.com/user-attachments/assets/a3845681-ea10-4f97-ae2e-b41d34c29c40)|
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
 | Starfield |  ✔️  | ✅ | DLSS  | | [1](https://github.com/user-attachments/assets/cb33af99-56a6-4c18-991a-ed5a6ff3564d) <br>🐧[1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
