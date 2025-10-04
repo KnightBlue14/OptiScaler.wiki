@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **389**  
+> **Working** :muscle: – **390**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -264,6 +264,7 @@ TEMPLATE FOR NEW ENTRIES
 | Firefighting Simulator: Ignite | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182)|
 | F.I.S.T.: Forged In Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
+| Flipscapes | ✔️ | | FSR3.1 | FSR setting must be changed for Optisclaer to detect it FSR3.1 input. DLSS input is only detected if games is restarted after choosing DLSS | [1](https://github.com/user-attachments/assets/498f01b9-072f-4604-ba20-2f8f9ad16158)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues. | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fobia – St. Dinfna Hotel | ✔️| | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/c8aca27b-7d30-4acc-b47e-5e94500e5a83) |
 | Forgive Me Father 2 | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, enable [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker. | [1](https://github.com/user-attachments/assets/db2d8b31-3a9b-446e-a16e-8418875d76fd)|
