@@ -1,4 +1,1 @@
-1. Delete/rename `dlss-enabler-upscaler.dll` in game folder
-2. Extract `OptiScaler.dll` (for old versions, it's `nvngx.dll`) file from OptiScaler 7zip file to a temp folder
-3. Rename `OptiScaler.dll` (for old versions, it's `nvngx.dll`) to `dlss-enabler-upscaler.dll`
-4. Copy `dlss-enabler-upscaler.dll` from temp folder to the game folder
+<img width="992" height="1362" alt="image" src="https://github.com/user-attachments/assets/683b5570-a676-42d2-a123-7f2a770f0760" />
