@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **385**  
+> **Working** :muscle: – **386**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 3 October 2025_
+> _Last updated – 4 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -147,7 +147,7 @@ TEMPLATE FOR NEW ENTRIES
 | Amid Evil | ✔️ | ✅ | DLSS | Linux: use `dxgi.dll`, hudfix=true. | 🐧[1](https://github.com/user-attachments/assets/e24dd648-a7bd-4449-b488-95b8bd8b891c) |
 | [A Plague Tale: Requiem](https://github.com/optiscaler/OptiScaler/wiki/A-Plague-Tale-Requiem) | ✔️ | ✅ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | Apocalypse 2.0 | ✔️ | | DLSS | Disable Display Res.MV to fix shimmer issues| [1](https://github.com/user-attachments/assets/42efc3aa-d0eb-445d-860f-8c6114b1f995)|
-| A Quiet Place: The Road Ahead |  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll`. | 🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
+| A Quiet Place: The Road Ahead | ✔️  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll`. | [1](https://github.com/user-attachments/assets/565ba961-fbf5-4542-8787-76b8b0e9823b) 🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
 | Ark: Survival Ascended |  ✔️  |  | DLSS | **Officially supported game**. FG doesn’t work. | [1](https://github.com/user-attachments/assets/4bd67cd4-9559-400e-b67d-6be8a32a9c1d) |  
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
 | ASKA | ✔️ | ✅ | DLSS, FSR |  **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/374bfd3d-c5e9-4d2c-9d06-2ad327160aa4) <br>🐧[1](https://github.com/user-attachments/assets/5865a7a3-cd82-4ea8-8f66-fb3dfbcf3eae) |
