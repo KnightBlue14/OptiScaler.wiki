@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **388**  
+> **Working** :muscle: – **389**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -243,6 +243,7 @@ TEMPLATE FOR NEW ENTRIES
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog. |
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game, Dx11 only. | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
+| Ertugrul of Ulukayin | ✔️ | | DLSS, XeSS, FSR3.1 | FSR3.1 crashes without [Unreal Engine Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only | [1](https://github.com/user-attachments/assets/ac444025-6ca2-4364-92b3-38294457004d) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
 | [Escape from Tarkov – SPT](https://github.com/optiscaler/OptiScaler/wiki/Escape-from-Tarkov-(SPT)) | ✔️ | |  DLSS | Works only for Singleplayer Tarkov (SPT) mod without EAC. Unity game, Dx11, use FSR3.X/4 w/Dx12. |[1](https://github.com/user-attachments/assets/ee327080-60e0-4cf8-98b2-9d9e729b3f56)|
 | Escape Simulator 2 | ✔️ | ✅ | DLSS | (Demo) forced Ultra Performance preset. Needs scale override, DLSS option is found in the dynamic resolution setting. | [1](https://github.com/user-attachments/assets/66116ee9-e432-4724-8843-45794e74bc21) <br>🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
