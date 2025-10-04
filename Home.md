@@ -1,1 +1,9 @@
-<img width="352" height="198" alt="image" src="https://github.com/user-attachments/assets/88a46cb8-8b9c-4fd7-b2a9-8f56e77cd946" />
+## Welcome to the OptiScaler Wiki!
+
+* ### [**Installation**](Installation)   
+* ### [**Known Issues**](Known-Issues)
+* ### [**Compatibility List**](Compatibility-List)  
+* ### [**OptiFG**](OptiFG)  
+* ### [**OptiFG Hudfix Incompatible Games**](Hudfix-incompatible)  
+* ### [**Unreal Engine Tweaks**](Unreal-Engine-Tweaks)  
+* ### [**FSR4 Compatibility List**](FSR4-Compatibility-List)
