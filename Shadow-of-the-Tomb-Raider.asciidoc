@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|Optiscaler 0.7.7-pre1, 0.7.7-pre12
+|0.9.0-pre4
 
 |**Filename**
 |`dxgi.dll`
@@ -10,28 +10,27 @@
 |Win 11 24H2
 
 |**GPU**
-|6950XT
+|AMD
 
 |**Inputs**
 |XeSS, DLSS
 
 |**Settings**
-|Can use `Dxgi=false` if using AMD/Intel since XeSS inputs work fine, no spoofing needed. Check notes for DLSS inputs
+|`Dxgi=false` for AMD/Intel, XeSS inputs only. For DLSS inputs, check notes.
 
 |**FG-Settings**
-|-
+|OptiFG -> XeFG, Resource Blocking enabled
 
 |**Known Issues**
 |As previous game, might be recommended to disable in-game Depth of Field, Film Grain if present
 
 |**Notes**
 a|
-* XeSS inputs work fine. 
 * For DLSS inputs, requires https://github.com/FakeMichau/fakenvapi[FakeNVapi] for properly exposing DLSS. 
 * If you get weird Xmas artifacts, try disabling in-game Screen Effects.
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, san9
 |=== 
 
 
