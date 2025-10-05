@@ -26,7 +26,7 @@ a|* OptiFG -> XeFG: HUDFix enabled with limit 1, Resource Blocking enabled
 |-
 
 |**Notes**
-|-
+|Run in DirectX 12 mode.
 
 |**Reported By**
 |san9
