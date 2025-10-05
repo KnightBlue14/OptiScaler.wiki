@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **396**  
+> **Working** :muscle: – **400**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -355,6 +355,7 @@ TEMPLATE FOR NEW ENTRIES
 | Manor Lords | ✔️  |  | DLSS, XeSS  | DLSS inputs use custom ratios, Quality 1.3, Balanced 2.0, Performance 3.0 and are hardcoded - Balanced seems to work fine, but others require `Non-Linear (sRGB)` to work properly. XeSS inputs also require `Non-Linear sRGB` to work, and have hardcoded XeSS 1.3+ ratios | [1](https://github.com/user-attachments/assets/1571be41-c8de-4d90-a82a-04462815eba1), [2](https://github.com/user-attachments/assets/f228f75a-d0aa-49a8-85fb-17a8ded51a5e) |
 | Martha is Dead | ✔️ |  | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
 | Marvel’s Avengers | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/92f91b44-6f80-4f38-8530-81bbdaeaefeb) | 
+| Marvel's Midnight Suns | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/982d72f8-a3dc-462c-a253-b8d79fd58d04)  [2](https://github.com/user-attachments/assets/29dfa1ab-ccc2-48e0-b23c-7e99dec6d9c0)|
 | MechWarrior 5: Mercenaries |  ✔️  |  | DLSS |  Run game with `-dx12` commandline, requires [Fakenvapi](Fakenvapi) for DLSS inputs. | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc) [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |
 | Medieval Dynasty | ✔️ |  | XeSS |  | [1](https://github.com/user-attachments/assets/f072086b-bd14-4a06-bf84-f557304a6589) |
 | Memory’s Reach (Demo) | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. In-game FSR is just FSR1 | [1](https://github.com/user-attachments/assets/f624ef20-403e-4111-8e37-0eda6f0e2526) <br>🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
