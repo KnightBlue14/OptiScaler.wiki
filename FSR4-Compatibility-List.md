@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **391**  
+> **Working** :muscle: – **392**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 4 October 2025_
+> _Last updated – 5 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -322,7 +322,7 @@ TEMPLATE FOR NEW ENTRIES
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Jotunnslayer - Hordes of Hel | ✔️ | | DLSS | Unity game. FSR3.1 and XeSS inputs are not detected by Optiscaler | [1](https://github.com/user-attachments/assets/56163ffb-683d-4a2e-bf2c-5d63753cceda)|
 | Judgment | ✔️ | | DLSS | Use DLSS input. FSR2.1 and XeSS do not work. | [1](https://github.com/user-attachments/assets/1beb9236-5834-4e5f-b5f9-cd8f1a2e41bf) |
-| Jump Ship | | ✅ |  DLSS  | **Dx11 game**, use FSR3.X/4 w/Dx12. | 🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
+| Jump Ship | ✔️ | ✅ |  DLSS  | *Dx11* Online co-op Unity game (no anti-cheat), create shortcut with -force-d3d12 launch paramater to enable DX12 mode | [1](https://github.com/user-attachments/assets/7f3a7aa0-def6-4470-9144-8dd4b68b4ad9) [2](https://github.com/user-attachments/assets/8dc7f278-3bfb-4c01-b15a-7922983e1ae3) 🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
 | Jurassic World Evolution 2 | ✔️ | |  DLSS | Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
 | Jusant |  ✔️  | |  DLSS  | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker |
 | KARMA: The Dark World | ✔️ | ✅ |  FSR3, DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  🐧[2](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
