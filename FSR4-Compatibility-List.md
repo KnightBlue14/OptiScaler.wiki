@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **400**  
+> **Working** :muscle: – **401**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -187,6 +187,7 @@ TEMPLATE FOR NEW ENTRIES
 | Car Dealer Simulator | ✔️ | | FSR, DLSS | Create a shortcut and add a `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/5daaf8b5-a20e-4395-b8a3-91051984971d)|
 | Caravan SandWitch | ✔️ | ✅ | FSR3.1 | Crashes without [Unreal Engine Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) for FSR3.1 | 🐧[1](https://github.com/user-attachments/assets/5228d065-4ce0-4772-a95c-6f2eb60d1031) |
 | Chernobylite | ✔️ |  | DLSS | Run with `-dx12` launch option | [1](https://github.com/user-attachments/assets/a7c54e74-3f68-4280-87d6-0f9646490efc)|
+| Chernobylite 2: Exclusion Zone | ✔️ | | DLSS, FSR3.1, XESS | Cinematic Reflections can cause sparkling artifacts on some surfaces, reduce to Ultra or lower setting | [1](https://github.com/user-attachments/assets/2b549a77-337c-4c96-978c-5faab88b72ac) [2](https://github.com/user-attachments/assets/fd69f319-b79d-4165-8ec1-5dc13405798c)|
 | Choo Choo Charles | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/267ebae4-16bb-426b-8096-ceafe51d90af)|
 | Chorus | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/8a21a54e-ee8a-457c-8e01-4411e48c357b) |
 | Chronicles of Sagrea | ✔️ | | FSR2, DLSS| |[1](https://github.com/user-attachments/assets/9b8d5331-4caa-4c60-947a-3508cb4fb997) |
