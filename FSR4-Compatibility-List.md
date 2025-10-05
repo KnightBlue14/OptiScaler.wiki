@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **393**  
+> **Working** :muscle: – **394**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -356,6 +356,7 @@ TEMPLATE FOR NEW ENTRIES
 | MechWarrior 5: Mercenaries |  ✔️  |  | DLSS |  Run game with `-dx12` commandline, requires [Fakenvapi](Fakenvapi) for DLSS inputs. | [1](https://github.com/user-attachments/assets/5a3a5497-f216-4257-97d6-69421cfd59fc) [2](https://github.com/user-attachments/assets/2eb3313f-e1f7-4aec-87a7-42c8169317d6) |
 | Medieval Dynasty | ✔️ |  | XeSS |  | [1](https://github.com/user-attachments/assets/f072086b-bd14-4a06-bf84-f557304a6589) |
 | Memory’s Reach (Demo) | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. In-game FSR is just FSR1 | [1](https://github.com/user-attachments/assets/f624ef20-403e-4111-8e37-0eda6f0e2526) <br>🐧[1](https://github.com/user-attachments/assets/19c25c1c-2ab3-45ac-91d0-7143e15d820b) |
+| Menace |  ✔️  |   |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/f560e5a0-70c3-456f-90d0-20bc3ba29c86) |  
 | METAL EDEN |  ✔️  |  | DLSS, FSR, XeSS |  FSR3.1 inputs require `Engine.ini` commands from [Wiki link](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) [3](https://github.com/user-attachments/assets/c5e46ea3-77b0-4c5c-b879-8e5d58ec5951)|  
 | [Metal Gear Solid Delta: Snake Eater](https://github.com/OptiScaler/OptiScaler/wiki/Metal-Gear-Solid-%CE%94-Snake-Eater) |  ✔️  |  | DLSS | Be aware that the DLSS presets Quality (75%) and Balanced (67%) use higher internal resolutions than expected. Check OptiPatcher to see how to force FG, albeit it might not be implemented yet with reason, as it crashes at certain scenes. | [1](https://github.com/user-attachments/assets/f4c218e6-74f9-448e-8db8-2f9040e538ec) |
 | [Metro Exodus: Enhanced Edition](https://github.com/optiscaler/OptiScaler/wiki/Metro-Exodus-Enhanced-Edition) |  ❌  |  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard. | [1](https://private-user-images.githubusercontent.com/29551044/490954939-ec28835c-4dc3-4462-9e93-246ca2321a5f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTgxOTA0NjYsIm5iZiI6MTc1ODE5MDE2NiwicGF0aCI6Ii8yOTU1MTA0NC80OTA5NTQ5MzktZWMyODgzNWMtNGRjMy00NDYyLTllOTMtMjQ2Y2EyMzIxYTVmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA5MTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwOTE4VDEwMDkyNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkY2YxODY4OWZkNDAzNDk5M2U3ZTczZjU5MGFjYjhmNGE4ZGVhM2M4MzRkMzExNDZjNDZhODAwNjVmMDQwY2UmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.c0yDbjDyW5VR5pRaB-mqZZJMucuTttFdxkSFRvFc0lI) |
