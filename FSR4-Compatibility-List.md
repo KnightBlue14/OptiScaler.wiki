@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **403**  
+> **Working** :muscle: – **404**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -169,6 +169,7 @@ TEMPLATE FOR NEW ENTRIES
 | BEAST: False Prophet | ✔️ || DLSS || [1](https://github.com/user-attachments/assets/9b713ba1-c655-4a06-a1a5-b7a248624c2a) |
 | Beyond Hanwell | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/1fc55ad4-7ff7-4823-a6cf-67affd8d9a02) [2](https://github.com/user-attachments/assets/ff5568e9-6a76-4674-8969-c4959034dc94)|
 | [Black Myth: Wukong](https://github.com/optiscaler/OptiScaler/wiki/Black-Myth-Wukong) |  ✔️  |  | FSR3, XeSS  | | [1](https://github.com/user-attachments/assets/834b3d00-0e06-40be-bea0-df924ead47c9)
+| Black One: Blood Brothers | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/98d134c8-0e35-4e5b-a852-6a1712d22211) [2](https://github.com/user-attachments/assets/7f1bfa8d-562b-49bb-8c04-b00b14ae0f75)|
 | Blacktail |  ✔️  |  | DLSS | Run Dx12 version, use [Fakenvapi](Fakenvapi), also requires a copy of `nvngx_dlss.dll` in<br>`.\BLACKTAIL\BLACKTAIL\Binaries\Win64`. | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
 | Blades of Fire |  ✔️  |  | DLSS | **Officially supported game**. Use keyboard to navigate through Opti overlay, mouse doesn’t work. | [1](https://github.com/user-attachments/assets/b34f676a-b32b-40eb-8fb3-de8d148f258c) |
 | Bleak Faith: Forsaken |  ✔️  |  | DLSS  | Launch game with `-dx12` parameter  | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
