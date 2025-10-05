@@ -23,6 +23,7 @@
 [A Plague Tale: Requiem](A-Plague-Tale-Requiem)  
 [AI Limit](AI-Limit)   
 [Alan Wake II](Alan-Wake-II)    
+[Alien: Rogue Incursion Evolved Edition](Alien-Rogue-Incursion-Evolved-Edition)   
 [Assassin’s Creed Mirage](Assassin’s-Creed-Mirage)    
 [Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)  
