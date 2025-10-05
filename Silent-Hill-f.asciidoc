@@ -19,7 +19,7 @@
 |`Dxgi=false` if you want FSR inputs only
 
 |**FG-Settings**
-|OptiFG (Upscaler) -> XeFG seems to work well
+|OptiFG (Upscaler) -> XeFG seems to work well. If crashing on startup, change screen mode borderless -> fullscreen -> borderless.
 
 |**Known Issues**
 a|* Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs or see the notes section for a workaround.
