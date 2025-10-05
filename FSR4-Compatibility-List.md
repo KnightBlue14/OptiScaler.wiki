@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **401**  
+> **Working** :muscle: – **403**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -286,6 +286,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Ghostrunner 2](https://github.com/optiscaler/OptiScaler/wiki/Ghostrunner-2) | ✔️ | ✅ | FSR2, XeSS, DLSS | Game must run in Dx12 (`-dx12`), spoofing seems to cause a big performance overhead, so recommended to use FSR or XeSS inputs. | [1](https://github.com/user-attachments/assets/c23d2906-3504-4277-b59c-e588b7bc1a4e) <br>🐧[1](https://github.com/user-attachments/assets/631052a3-c49c-45e2-a09d-4af1731d45e1) [2](https://github.com/user-attachments/assets/29ec94b0-d02f-4a92-888c-4b910d2e9c4c) [3](https://github.com/user-attachments/assets/205e7c8f-d55d-43b0-903a-6311aced513e) |
 | Ghostwire: Tokyo |  ✔️  | |  DLSS, FSR2  |   | [1](https://github.com/user-attachments/assets/292486eb-a0ab-4b49-af6d-90c9170f6f1b) |
 | God of War |  ✔️  | ✅ |  DLSS  | **Dx11 game**, use FSR3.X/4 w/Dx12, [Non-Linear sRGB Input](#Image-Quality) seems to look the best; use [Fakenvapi](Fakenvapi) to fix performance.  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) <br>🐧[1](https://github.com/user-attachments/assets/5b4eb08b-cdae-404f-b21f-4d5c2feb0e0a) |
+| (God of War Ragnarök](https://github.com/optiscaler/OptiScaler/wiki/God-of-War-Ragnarok) |  ✔️  |  |  DLSS, FSR3.1, XeSS  | **Officially supported game**.  | |
 | [Gotham Knights](https://github.com/optiscaler/OptiScaler/wiki/Gotham-Knights) | ✔️ |  | DLSS |   | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) |
 | Gori: Cuddly Carnage | ✔️ |  | DLSS | XeSS has graphical issues | [1](https://github.com/user-attachments/assets/cbeb5ce7-f6ea-457f-b089-b498f2fcb508)|
 | [Grand Theft Auto: San Andreas – Definitive Edition](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
@@ -500,7 +501,8 @@ TEMPLATE FOR NEW ENTRIES
 | The Elder Scrolls IV: Oblivion Remastered | ✔️ | ✅ | DLSS, FSR3, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) <br>🐧[1](https://github.com/user-attachments/assets/e68b5965-a459-4215-bd3a-877b636123be) [2](https://github.com/user-attachments/assets/c3d0cafb-6804-4139-be79-3b0bbd18bdb7) [3](https://github.com/user-attachments/assets/a262eae7-d999-434c-878b-64558c515f48) |
 | The First Berserker: Khazan |  ✔️  |  | DLSS | **Officially supported game**. Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
-| The Last of Us Part I | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
+| The Last of Us Part I | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
+| The Last of Us Part II | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. | |
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
 | The Lord of the Rings: Gollum | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
 | The Medium | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
