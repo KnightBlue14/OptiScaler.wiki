@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **392**  
+> **Working** :muscle: – **393**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -470,6 +470,7 @@ TEMPLATE FOR NEW ENTRIES
 | Steelrising | ✔️ | ✅ | FSR, DLSS | [Fakenvapi](Fakenvapi) is needed for game to set DLSS. [Non-Linear sRGB Input](#Image-Quality) required to avoid ghosting. | [1](https://github.com/user-attachments/assets/fc1eb79e-dd09-487d-b0b6-d1374777f78c) <br>🐧[1](https://github.com/user-attachments/assets/58491a48-37e3-4c5a-bb80-1ec160ecb5aa) |
 | [Stellar Blade](https://github.com/optiscaler/OptiScaler/wiki/Stellar-Blade) | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Demo also worked fine with Opti FSR4. | [1](https://github.com/user-attachments/assets/1cbfa769-433b-4d1d-b16b-13299676fef8) [2](https://github.com/user-attachments/assets/736e9997-a8d8-484d-b3cc-5215eb45d9b3) [3](https://github.com/user-attachments/assets/927b954a-6fca-4e6a-ab25-cc72a6a04a37) |
 | Still Wakes the Deep | ✔️ | ✅ | FSR3, DLSS, XeSS | | [1](https://github.com/user-attachments/assets/17b3788d-726d-4cca-8b7f-8b5ff3f023ff) <br>🐧[1](https://github.com/user-attachments/assets/0a2379cd-c491-42b1-96cc-69b6fa7744f9) |
+| Storage Hunter Simulator | ✔️ | | DLSS, FSR3.1 | FSR3.1 crashes without [Unreal Engine Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks). Engine.ini must be created and made read-only  | [1](https://github.com/user-attachments/assets/44356f63-7f0c-4a59-beac-3382228e200e) [2](https://github.com/user-attachments/assets/c47eeb85-cb15-4c4f-b97a-22c2da2cc912)|
 | Stranger of Paradise: Final Fantasy Origin | ✔️ | | DLSS | Use `Dx11Upscaler=fsr31_12` in OptiScaler.ini to prevent crashes on startup. | [1](https://github.com/user-attachments/assets/80b91588-6a13-49b5-aa54-c5397e17b97d)|
 | Stranded: Alien Dawn | ✔️ | | DLSS | FSR2 inputs doesn’t seem to work | [1](https://github.com/user-attachments/assets/0967d562-333b-4d41-9ea1-175f1cfbb11f)|
 | Strayed Lights | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/0f35df46-6824-49fc-9ac6-e659d30b286b) |
