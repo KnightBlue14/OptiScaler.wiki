@@ -168,6 +168,7 @@
 [The Callisto Protocol](The-Callisto-Protocol)  
 [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition)  
 [The Talos Principle 2](The-Talos-Principle-2)  
+[The Witcher 3: Wild Hunt](The-Witcher-3-Wild-Hunt)
 [Thymesia](Thymesia)  
 [Tiny Tina's Wonderlands](Tiny-Tinas-Wonderlands)  
 [Tony Hawk's Pro Skater 3+4](Tony-Hawk's-Pro-Skater-3-4)   
