@@ -19,7 +19,7 @@
 |-
 
 |**FG-Settings**
-a|* OptiFG -> XeFG: HUDFix enabled with limit 1, Resource Blocking enabled
+a|* OptiFG -> XeFG: Resource Blocking enabled
 * FSR FG via Nukems
 
 |**Known Issues**
