@@ -26,7 +26,8 @@ a|* OptiFG -> XeFG: Resource Blocking enabled
 |-
 
 |**Notes**
-|Run in DirectX 12 mode.
+a|* Run in DirectX 12 mode.
+* Install OptiScaler in the folder `The Witcher 3\bin\x64_dx12`.
 
 |**Reported By**
 |san9
