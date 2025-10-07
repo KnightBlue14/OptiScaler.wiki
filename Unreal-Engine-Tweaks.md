@@ -33,7 +33,7 @@ r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
 ```
 
-### DLSS & Streamline
+#### Enable DLSS & Streamline & DLSS-G
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
@@ -43,7 +43,7 @@ r.Streamline.DLSSG.Enable=1 ; Enable DLSS-G
 t.Streamline.Reflex.Enable=1 ; Enable Reflex
 ```
 
-### Upscaler selection
+#### Upscaler selection
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
