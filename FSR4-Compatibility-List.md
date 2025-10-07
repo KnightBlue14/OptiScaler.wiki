@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **404**  
+> **Working** :muscle: – **405**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 5 October 2025_
+> _Last updated – 7 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -133,6 +133,7 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
+| 63 Days | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/54fdc2bc-1839-4e72-9963-25b1f0ddf289) [2](https://github.com/user-attachments/assets/9f35beac-c5c4-4d8f-af8d-3ddd8a9c4cdf)|
 | [7 Days To Die](https://github.com/optiscaler/OptiScaler/wiki/7-Days-to-Die) | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, also make sure **EAC** is disabled. | [1](https://github.com/user-attachments/assets/da4e6e92-cb3b-47cb-b6fd-ffd0748ee0f5) <br>🐧[1](https://github.com/user-attachments/assets/40f725dc-81e2-472b-96ae-821fc7c32384) |
 | Achilles: Legends Untold | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
