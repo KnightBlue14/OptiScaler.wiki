@@ -49,9 +49,10 @@ r.Streamline.DLSSG.Enable=1 ; Enable DLSS-G
 t.Streamline.Reflex.Enable=1 ; Enable Reflex
 ```
 
-#### Upscaler selection
+#### Enable upscaler plugin
 Edit `Engine.ini` and add
 ```ini
 [SystemSettings]
-r.AntiAliasingMethod=4 ; Possible values are changes depending on the games upscaler support
+r.AntiAliasingMethod=4 ; TSR
+r.TemporalAA.Upscaler=1 ; Enable upscaler plugin
 ```
