@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **407**  
+> **Working** :muscle: – **409**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -510,6 +510,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
 | The Lord of the Rings: Gollum | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
 | The Medium | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
+| [The Midnight Walk](https://github.com/optiscaler/OptiScaler/wiki/The-Midnight-Walk) |  ✔️  |  | DLSS, FSR3.1 | Requires checking the [Wiki entry](https://github.com/optiscaler/OptiScaler/wiki/The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51), [2](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Outer Worlds Spacer Choice Edition | ✔️ | ✅  | FSR2 |   | 🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Rift | | ✅ | DLSS | (Demo) | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
