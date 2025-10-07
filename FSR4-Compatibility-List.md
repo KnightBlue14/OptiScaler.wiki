@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **405**  
+> **Working** :muscle: – **406**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -161,6 +161,7 @@ TEMPLATE FOR NEW ENTRIES
 | Atelier Yumia | ✔️ | | XESS | | [1](https://github.com/user-attachments/assets/888d2b59-b950-4450-9a5c-377edce8be0a) [2](https://github.com/user-attachments/assets/95294b65-a9ff-4d6d-a31a-fbae1d69f840) [3](https://github.com/user-attachments/assets/58e92ae9-6f15-4e5b-b020-1e3201052cce)|
 | Atomic Heart |  ✔️  | ✅ | DLSS, FSR2 | Use `Fsr2Pattern=true` in the .ini for FSR2 inputs, if you cant turn FSR2 inputs on make sure ray tracing is off. | [1](https://github.com/user-attachments/assets/124b31af-8079-4397-abb0-b966772f729e) <br>🐧[1](https://github.com/user-attachments/assets/e59e1bf9-6c01-4160-89cb-f68142ae89d3) [2](https://github.com/user-attachments/assets/47974f31-b2fb-4aba-b171-1aece02c08f5) |
 | Automate It : Factory Puzzle | ✔️  | | FSR3 | FSR needs setting to be changed for it to be detected, DLSS is not detected by Optiscaler | [1](https://github.com/user-attachments/assets/5ed624ee-2f7a-4abe-b7a0-d659e0ff35b5) |
+| Automation:The Car Company Tycoon Game | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/caf7c104-0be0-4d2a-8242-7b2e5dc1b777)|
 | [Avatar: Frontiers of Pandora](https://github.com/optiscaler/OptiScaler/wiki/Avatar-Frontiers-of-Pandora) | ✔️ | | XeSS, DLSS | Disable spoofing (select „No“ during setup) and use XeSS inputs, spoofing seems to break interior ray tracing (too dark). | [1](https://github.com/user-attachments/assets/7f5468df-4ba7-4c36-a28d-100382997d17) [2](https://github.com/user-attachments/assets/8631587d-16ee-47df-97d4-2668747a35ec) |
 | [Avowed](https://github.com/optiscaler/OptiScaler/wiki/Avowed) |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
 | Baldur’s Gate 3 |  ✔️  | ✅ |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) <br>🐧[1](https://github.com/user-attachments/assets/02f349fa-f3ea-450b-80e4-a8605f5cad22) |
