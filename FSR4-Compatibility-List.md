@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **410**  
+> **Working** :muscle: – **411**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -199,7 +199,7 @@ TEMPLATE FOR NEW ENTRIES
 | Cities: Skylines II |  ✔️  |  | DLSS  |  Crashes with default Dx11. Launch with `-force-d3d12` parameter. Due to the Unity engine, it is necessary to check whether everything is rendered correctly. |  
 | City of Springs | ✔️ | | DLSS, XESS | | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7)|
 | [Clair Obscur: Expedition 33](https://github.com/optiscaler/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS, XeSS | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using `Non-Linear or sRGB option`. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
-| Clash: Artifacts of Chaos | ✔️  |  | FSR | Run with `-dx12` launch option   |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
+| Clash: Artifacts of Chaos | ✔️  |  | FSR | Create shortcut with `-dx12` launch parameter |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd)|
 | Company of Heroes 3 | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf)|
 | [Control](https://github.com/optiscaler/OptiScaler/wiki/Control-Ultimate-Edition)  |  ✔️  | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/949e99eb-974b-4ee2-b2d8-f38381667bdb) [2](https://github.com/user-attachments/assets/6b5f0c32-e6a8-47f6-b47f-3c945cfed73e) <br>🐧[1](https://github.com/user-attachments/assets/88703be5-6f25-4527-9fb1-7804cd88d846)  |
@@ -222,6 +222,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dead Signal | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/df6f9c42-79cf-473e-a5fc-4552db7b94d1) [2](https://github.com/user-attachments/assets/8ad4fee5-f0cf-447e-afd7-faa9ba09e3a3)|
 | [Dead Space (2023)](https://github.com/optiscaler/OptiScaler/wiki/Dead-Space-Remastered) | ✔️ | ✅ |  FSR2, DLSS |  For DLSS inputs [Fakenvapi](Fakenvapi) is needed. Disable Motion Blur to fix ghosting around Isaac’s head. | [1](https://github.com/user-attachments/assets/f08c5e9f-64b6-492e-a90c-ce47f7ea9bc6) <br>🐧[1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deadzone Rogue | ✔️ | |  DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/eea3fbdb-15d3-4cda-9063-7a2bb74df2be)|
+| Deathbound | ✔️ | | DLSS, FSR3 | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/73339e38-9f34-46f1-9b1c-4c0e20736f07) [2](https://github.com/user-attachments/assets/04a99059-132c-4dc9-80fc-707f1c8e7503)|
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up-to-date versions  |
 | [Death Stranding: Director’s Cut](https://github.com/optiscaler/OptiScaler/wiki/Death-Stranding-Director's-Cut)|  ✔️  | ✅ | XeSS, DLSS | Try [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715) <br>🐧[1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
 | Deconstruction Simulator | ✔️ | | DLSS, XeSS | enable Non-Linear sRGB input to fix flashing graphics | [1](https://github.com/user-attachments/assets/18b41415-9760-4475-abee-2df9a9fe205e)|
