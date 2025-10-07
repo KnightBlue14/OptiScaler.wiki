@@ -13,7 +13,7 @@
 |Radeon RX 7900 XTX
 
 |**Inputs**
-|DLSS 4, FSR 4, XeSS 2
+|DLSS, FSR3.1, XeSS
 
 |**Settings**
 |-
@@ -22,12 +22,10 @@
 |Nukem's DLSSG
 
 |**Known Issues**
-a|
-* Using OptiFG causes HUD elements to garble and/or ghost, even when toggling on `FG HUD Fix`. (Please see the Notes section for a workaround.)
+|OptiFG HUDFix incompatible
 
 |**Notes**
-a|
-* After August 2025 Patch, in-game DLSS Frame Gen is working so you'll be able to use Nukems' DLSS-to-FSRG.
+|-
 
 |**Reported By**
 |btanis20
