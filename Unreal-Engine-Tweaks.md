@@ -31,3 +31,21 @@ Edit `Engine.ini` and add
 [SystemSettings]
 r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
+```
+
+### DLSS & Streamline
+Edit `Engine.ini` and add
+```ini
+[SystemSettings]
+r.ngx.dlss.enable=1 ; Enable DLSS
+r.Streamline.InitializePlugin=1 ; Init Streamline
+r.Streamline.DLSSG.Enable=1 ; Enable DLSS-G
+t.Streamline.Reflex.Enable=1 ; Enable Reflex
+```
+
+### Upscaler selection
+Edit `Engine.ini` and add
+```ini
+[SystemSettings]
+r.AntiAliasingMethod=4 ; Possible values are changes depending on the games upscaler support
+```
