@@ -32,6 +32,12 @@ Edit `Engine.ini` and add
 r.FidelityFX.FSR3.UseNativeDX12=1
 r.FidelityFX.FSR3.UseRHI=0
 ```
+#### Force FSR-FG Swapchain instead of RHI one
+Edit `Engine.ini` and add
+```ini
+[SystemSettings]
+r.FidelityFX.FI.OverrideSwapChainDX12=1
+```
 
 #### Enable DLSS & Streamline & DLSS-G
 Edit `Engine.ini` and add
