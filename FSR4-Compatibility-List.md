@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **409**  
+> **Working** :muscle: – **410**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -219,6 +219,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Dead Island 2](https://github.com/optiscaler/OptiScaler/wiki/Dead-Island-2) |  ✔️  | |  FSR2  | ✅ | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
 | Dead Rising Deluxe Remaster | ✔️ | | FSR3, XeSS, DLSS | Enable Restore Compute Root Signature to fix DLSS input graphical issues | [1](https://github.com/user-attachments/assets/c580b55c-ceb9-4f9f-81db-7558656c8fa0) |
+| Dead Signal | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/df6f9c42-79cf-473e-a5fc-4552db7b94d1) [2](https://github.com/user-attachments/assets/8ad4fee5-f0cf-447e-afd7-faa9ba09e3a3)|
 | [Dead Space (2023)](https://github.com/optiscaler/OptiScaler/wiki/Dead-Space-Remastered) | ✔️ | ✅ |  FSR2, DLSS |  For DLSS inputs [Fakenvapi](Fakenvapi) is needed. Disable Motion Blur to fix ghosting around Isaac’s head. | [1](https://github.com/user-attachments/assets/f08c5e9f-64b6-492e-a90c-ce47f7ea9bc6) <br>🐧[1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
 | Deadzone Rogue | ✔️ | |  DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/eea3fbdb-15d3-4cda-9063-7a2bb74df2be)|
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up-to-date versions  |
