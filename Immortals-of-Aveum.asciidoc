@@ -25,6 +25,7 @@
 a|
 * Game has some signature verification checks which block OptiScaler from loading successfully
 * **Workaround** - use OptiScaler as `d3d12.dll`
+* Nukem might cause crashes in Chapter 12 during a specific, unskippable cutscene, regardless of the settings - remove Opti to progress, or use 0.9 with DLSSG SL inputs (might work better)
 
 |**Notes**
 |-
