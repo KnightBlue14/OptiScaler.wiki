@@ -24,7 +24,6 @@
 |**Known Issues**
 a|
 * Game's default settings break upscalers and DLSS-FG and won't let them initialize/work - requires adding below commands to `Engine.ini` in `%LocalAppData%\TheMidnightWalk\Saved\Config\Windows`
-* *_Upscalers and FG require retoggling on every game boot in Settings_*
 
 ```ini
 [SystemSettings]
