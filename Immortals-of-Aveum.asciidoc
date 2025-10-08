@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.7.9
+
+|**Filename**
+|`d3d12.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS, FSR3
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* Game has some signature verification checks which block OptiScaler from loading successfully
+* **Workaround** - use OptiScaler as `d3d12.dll`
+
+|**Notes**
+|-
+
+|**Reported By**
+|-
+|=== 
