@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre4
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS, FSR3.1, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|Probably best to use DLSSG SL -> XeFG
+
+|**Known Issues**
+a|
+* Streamline/DLSS-FG doesn't provide a HUDless resource - Nukems and DLSSG SL -> FSR-FG will have ghosting issues, but DLSSG SL -> XeFG should deal with it more or less well
+
+|**Notes**
+|-
+
+|**Reported By**
+|Bayu
+|=== 
