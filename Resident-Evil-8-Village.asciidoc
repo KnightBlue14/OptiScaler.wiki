@@ -22,7 +22,7 @@
 |
 
 |**Known Issues**
-|
+|FSR4 doesn't work, image corrupted
 
 |**Notes**
 a|
