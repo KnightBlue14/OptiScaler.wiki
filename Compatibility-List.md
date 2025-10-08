@@ -54,6 +54,7 @@
 [Dragon's Dogma 2](Dragons-Dogma-2)  
 [Dying Light 2](Dying-Light-2)  
 [Dying Light The Beast](Dying-Light-The-Beast)  
+[DYNASTY WARRIORS: ORIGINS](DYNASTY-WARRIORS-ORIGINS)  
 
 ## E
 [Echo Point Nova](Echo-Point-Nova)  
@@ -94,7 +95,8 @@
 [Horizon Zero Dawn Remastered](Horizon-Zero-Dawn-Remastered)  
 
 ## I
-[Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle)
+[Immortals of Aveum](Immortals-of-Aveum)  
+[Indiana Jones and the Great Circle](Indiana-Jones-and-the-Great-Circle)  
 
 ## J
 
