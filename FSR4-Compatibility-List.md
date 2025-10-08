@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **411**  
+> **Working** :muscle: – **412**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 7 October 2025_
+> _Last updated – 8 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -359,6 +359,7 @@ TEMPLATE FOR NEW ENTRIES
 | Lost Soul Aside | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/0afff9ae-b1f9-4ddf-8397-66a42732bffe)|
 | [Lords of the Fallen (2023)](https://github.com/optiscaler/OptiScaler/wiki/Lords-of-the-Fallen) | ✔️ | ✅ | FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/863ee484-3082-4a93-b558-160a912c711a) [2](https://github.com/user-attachments/assets/74adcbf8-ec38-43d4-ab0c-4db6f38dd18a) <br>🐧[1](https://github.com/user-attachments/assets/6ab84dc1-11a0-4022-9a37-191ad8da6fef) [2](https://github.com/user-attachments/assets/bb91b9d1-a72f-45a9-8cc8-fe6fb05e46c1) [3](https://github.com/user-attachments/assets/7d04a92f-d8eb-4947-b5af-f76d4cadf48e) |
 | Lunacy : Saint Rhodes | ✔️| | DLSS | Create a shortcut with `-dx12` launch parameter |[1](https://github.com/user-attachments/assets/456c9857-6e53-4938-bdd2-4752faa2d219) |
+| [Mafia: The Old Country](https://github.com/optiscaler/OptiScaler/wiki/Mafia-%E2%80%90-The-Old-Country) | ✔️| | DLSS, FSR3.1, XeSS | **Officially supported game**. | |
 | Mandragora: Whispers of the Witch Tree | ✔️ |  | DLSS, XeSS | Tested on DLSS input, but XeSS should also be working. | [1](https://github.com/user-attachments/assets/a917fb83-f8c4-47cd-8ca3-3eea792cbdfd) [2](https://github.com/user-attachments/assets/bc9e1bc5-b0cb-4fa6-915a-910c1ab7d566) |
 | Manor Lords | ✔️  |  | DLSS, XeSS  | DLSS inputs use custom ratios, Quality 1.3, Balanced 2.0, Performance 3.0 and are hardcoded - Balanced seems to work fine, but others require `Non-Linear (sRGB)` to work properly. XeSS inputs also require `Non-Linear sRGB` to work, and have hardcoded XeSS 1.3+ ratios | [1](https://github.com/user-attachments/assets/1571be41-c8de-4d90-a82a-04462815eba1) [2](https://github.com/user-attachments/assets/f228f75a-d0aa-49a8-85fb-17a8ded51a5e) |
 | Martha is Dead | ✔️ |  | DLSS | Window in the screenshot is very pixelated depending on your angle, might need [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/b9a4d0cb-a097-4213-a985-206e95ec198a) [2](https://github.com/user-attachments/assets/6a72ef67-9278-4064-bd5e-29e09dabda99) |
