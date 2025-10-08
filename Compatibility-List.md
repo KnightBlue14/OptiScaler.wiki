@@ -85,8 +85,8 @@
 [Guardians of the Galaxy](Guardians-of-the-Galaxy)  
 
 ## H
+[Hell is Us](Hell-is-Us)  
 [Hellblade: Senua's Sacrifice](Hellblade-Senua's-Sacrifice)  
-[Hell is Us](Hell-is-Us)   
 [High on Life](High-on-Life)  
 [HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
 [Hogwarts Legacy](Hogwarts-Legacy)  
