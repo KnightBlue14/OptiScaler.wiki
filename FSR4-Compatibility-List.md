@@ -267,7 +267,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 2022 |  | ✅ | DLSS | Disable FSR2 inputs in OptiScaler.ini as they crash game, requires [Fakenvapi](Fakenvapi) and Keep DLSS at Quality as trying to switch crashes game, use optis upscale ratio override instead (works in real time) | 🐧[1](https://github.com/user-attachments/assets/238f1c4c-207f-4e4d-98bc-4ec2e5d68575) |
 | F1 2024 | ✔️ | | FSR, XeSS | It works, but spoofing DLSS on an AMD card doesn’t work.  | [1](https://github.com/user-attachments/assets/7a7d1614-f0f9-45c5-b328-909ca8e2fd82) |
 | [F1 Manager 2024](https://github.com/optiscaler/OptiScaler/wiki/F1-Manager-2024) | ✔️ | |  DLSS |   |  |
-| Fairy Tail 2 | | XESS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [1](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
+| Fairy Tail 2 | ✔️ | | XESS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [1](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
 | Faraday Protocol | ✔️ || DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
 | Farming Simulator 22  | ✔️ | ✅ |  DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️  | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
