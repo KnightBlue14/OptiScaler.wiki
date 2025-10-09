@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **417**  
+> **Working** :muscle: – **419**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -253,6 +253,7 @@ TEMPLATE FOR NEW ENTRIES
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog. |
 | Enotria: The Last Song | ✔️ | |  DLSS, FSR3, XeSS | **Officially supported game**. Run game with `-dx12` launch parameter. | [1](https://github.com/user-attachments/assets/ad70015d-da59-4873-b77b-e366b88f54cb)|
+| Epic Mickey Rebrushed | ✔️ | | XESS | | [1](https://github.com/user-attachments/assets/2af55237-bfb4-4f62-a07a-7dfa9fc7d41b) [2](https://github.com/user-attachments/assets/b042bbbf-9b8b-45ae-8a55-9c08659a816d)|
 | Ereban: Shadow Legacy | ✔️ | | DLSS | Unity game, Dx11 only. | [1](https://github.com/user-attachments/assets/4e055654-6362-4c2a-ae07-35e044dd04e1) |
 | Ertugrul of Ulukayin | ✔️ | | DLSS, XeSS, FSR3.1 | FSR3.1 crashes without [Unreal Engine Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only | [1](https://github.com/user-attachments/assets/ac444025-6ca2-4364-92b3-38294457004d) |
 | Escape from Naraka | ✔️ | |  DLSS | |[1](https://github.com/user-attachments/assets/26340fdd-105b-45b8-b49c-f93a5ed8595f)|
@@ -266,6 +267,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 2022 |  | ✅ | DLSS | Disable FSR2 inputs in OptiScaler.ini as they crash game, requires [Fakenvapi](Fakenvapi) and Keep DLSS at Quality as trying to switch crashes game, use optis upscale ratio override instead (works in real time) | 🐧[1](https://github.com/user-attachments/assets/238f1c4c-207f-4e4d-98bc-4ec2e5d68575) |
 | F1 2024 | ✔️ | | FSR, XeSS | It works, but spoofing DLSS on an AMD card doesn’t work.  | [1](https://github.com/user-attachments/assets/7a7d1614-f0f9-45c5-b328-909ca8e2fd82) |
 | [F1 Manager 2024](https://github.com/optiscaler/OptiScaler/wiki/F1-Manager-2024) | ✔️ | |  DLSS |   |  |
+| Fairy Tail 2 | | XESS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [1](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
 | Faraday Protocol | ✔️ || DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
 | Farming Simulator 22  | ✔️ | ✅ |  DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️  | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
