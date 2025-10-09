@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **416**  
+> **Working** :muscle: – **417**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 8 October 2025_
+> _Last updated – 9 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -461,6 +461,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Silent Hill 2 (Remake)](https://github.com/optiscaler/OptiScaler/wiki/Silent-Hill-2-Remake) |  ✔️  | ✅ | DLSS, FSR3.1, XeSS | **Officially supported game**. DLSS -> FSR4 on balanced flickers. Either change upscaling preset or inputs.  May require UE5 [engine tweak](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks). | [1](https://github.com/user-attachments/assets/045643c6-0cff-4d48-8fd9-3709bb2db3bb) [2](https://github.com/user-attachments/assets/a6b46be4-d9b1-497f-993e-0b8a3648fae5) <br />🐧[1](https://github.com/user-attachments/assets/d9e9229a-ece3-42fe-806a-4e21c1e376c4)|
 | [Silent Hill f](https://github.com/optiscaler/OptiScaler/wiki/Silent-Hill-f) | ✔️ | | FSR | DLSS input flickers on some presets (e.g. Balanced), stick to FSR inputs. | [1](https://github.com/user-attachments/assets/381202b7-9606-4986-ad81-3a0582c0579c) [2](https://github.com/user-attachments/assets/c232c8ac-2242-433e-993e-b5589e670140) |
 | Simulakros | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b5bcfbd2-a43a-4c21-986f-a1404228d9d4) |
+| [Skyrim Special Edition](https://github.com/optiscaler/OptiScaler/wiki/Skyrim-SE) | ✔️ | ✅ | DLSS | |
 | SlavicPunk: Oldtimer | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/8539759e-311e-41bb-9c90-52b271f52718)|
 | Slender: The Arrival | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1a7c8195-bb1d-427c-85b8-57967ba441c8)|
 | Smalland: Survive the Wilds | ✔️ |   | DLSS, FSR2 |  |  [1](https://github.com/user-attachments/assets/989f529f-0bdb-4506-89dd-3e411135dfac) |  
