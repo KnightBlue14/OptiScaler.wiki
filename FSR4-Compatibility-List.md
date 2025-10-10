@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **419**  
+> **Working** :muscle: – **420**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 9 October 2025_
+> _Last updated – 10 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -243,6 +243,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dream Cycle | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d921de6d-7fff-4388-a7df-596d5064cfd1)|
 | [Dying Light 2](https://github.com/optiscaler/OptiScaler/wiki/Dying-Light-2)  |  ✔️  | ✅ |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f6fbbba6-7917-4799-a141-c98fe0ee2112) <br>🐧[1](https://github.com/user-attachments/assets/91ac73ea-0e37-41c5-8192-1e4152e72c24) |
 | [Dying Light The Beast](https://github.com/optiscaler/OptiScaler/wiki/Dying-Light-The-Beast)  |  ✔️  |  |  DLSS, XeSS, FSR | | [1](https://github.com/user-attachments/assets/ee1cc337-ecea-4690-8302-5988652af483) [2](https://github.com/user-attachments/assets/d9f996fa-3ff5-4d0e-a3ab-e7d122d478f8) [3](https://github.com/user-attachments/assets/da207f5e-6368-4fd8-beda-de6ef83ab2eb) |
+| DYNASTY WARRIORS : ORIGINS | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/da1badfb-5ba7-43c3-9d0b-847f2d5df6e1) [2](https://github.com/user-attachments/assets/c20fa435-831d-41bf-8df6-c09ac3f8b5dd) [3](https://github.com/user-attachments/assets/e95af4a0-b2c6-438a-9fb6-45db0cee4e2a)|
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown `.dlls` |
 | Echoes of the End | ✔️ | | DLSS, FSR3.1 | Use [Non-Linear sRGB Input](https://github.com/optiscaler/OptiScaler/wiki/FSR4-Compatibility-List#Image-Quality) to fix screen flickering. Selecting FSR3.1 input causes a crash. To fix this, create an `Engine.ini` file in<br>`.\AppData\Local\TheDarken\Saved\Config\Windows\` and add the FSR3.1 commands from the [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) page. NOTE: Set `Engine.ini` to read-only to prevent the game from deleting it on startup. | [1](https://github.com/user-attachments/assets/cbdcb032-cf75-445a-9477-8ba0cbe21165)|
 | Echoes of Yi: Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
