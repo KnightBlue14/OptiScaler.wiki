@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **422**  
+> **Working** :muscle: – **423**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -300,6 +300,7 @@ TEMPLATE FOR NEW ENTRIES
 | God of War |  ✔️  | ✅ |  DLSS  | **Dx11 game**, use FSR3.X/4 w/Dx12, [Non-Linear sRGB Input](#Image-Quality) seems to look the best; use [Fakenvapi](Fakenvapi) to fix performance.  | [1](https://github.com/user-attachments/assets/c1abc93c-2727-4985-a2b7-25ed230c20bc) <br>🐧[1](https://github.com/user-attachments/assets/5b4eb08b-cdae-404f-b21f-4d5c2feb0e0a) |
 | [God of War Ragnarök](https://github.com/optiscaler/OptiScaler/wiki/God-of-War-Ragnarok) |  ✔️  |  |  DLSS, FSR3.1, XeSS  | **Officially supported game**.  | |
 | [Gotham Knights](https://github.com/optiscaler/OptiScaler/wiki/Gotham-Knights) | ✔️ |  | DLSS |   | [1](https://github.com/user-attachments/assets/613f2bdd-23ea-404a-94fd-375d5ce0af2e) |
+| Gord | ✔️ | | DLSS, FSR2, XESS | | [1](https://github.com/user-attachments/assets/4a990c8f-ecb4-48a0-9efe-d9b59b993fba) |
 | Gori: Cuddly Carnage | ✔️ |  | DLSS | XeSS has graphical issues | [1](https://github.com/user-attachments/assets/cbeb5ce7-f6ea-457f-b089-b498f2fcb508)|
 | [Grand Theft Auto: San Andreas – Definitive Edition](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto:-San-Andreas-%E2%80%90-Definitive-Edition) | ✔️ |  | DLSS | Use [Fakenvapi](Fakenvapi) to fix performance under Dx11 as game crashes with `-dx12`. Image is jittery. | [1](https://github.com/user-attachments/assets/d408bbd9-da19-4d15-ac4c-47a8c110e492) |  
 | [Grand Theft Auto V Enhanced](https://github.com/optiscaler/OptiScaler/wiki/Grand-Theft-Auto-V-Enhanced) |  ✔️  | |  FSR, DLSS  | **Officially supported game**. To stop crashes with OptiScaler, either set `Dxgi=false` or add [Fakenvapi](Fakenvapi) (also enables DLSS inputs). | [1](https://github.com/user-attachments/assets/72224e43-9c2b-41c2-9040-69feec7e96bb) [2](https://github.com/user-attachments/assets/3419d7da-feca-45d7-80f9-74a481bdd304) |
