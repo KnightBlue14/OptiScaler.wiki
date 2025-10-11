@@ -119,7 +119,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **420**  
+> **Working** :muscle: – **422**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -278,6 +278,7 @@ TEMPLATE FOR NEW ENTRIES
 | Firefighting Simulator: Ignite | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182)|
 | F.I.S.T.: Forged In Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
+| Fishing : North Atlantic Edition | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/c913990b-4990-46ec-8710-7cc995681fda) [2](https://github.com/user-attachments/assets/80aa719d-30ef-4cd7-9116-daa33ed9b79d)|
 | Flipscapes | ✔️ | | FSR3.1 | FSR setting must be changed for Optisclaer to detect it FSR3.1 input. DLSS input is only detected if games is restarted after choosing DLSS | [1](https://github.com/user-attachments/assets/498f01b9-072f-4604-ba20-2f8f9ad16158)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS | Please Refer To [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks), XeSS has graphical issues. | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
 | Fobia – St. Dinfna Hotel | ✔️| | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/c8aca27b-7d30-4acc-b47e-5e94500e5a83) |
@@ -291,6 +292,7 @@ TEMPLATE FOR NEW ENTRIES
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | **Officially supported game**. Use FSR input for best result. Enable [Non-Linear sRGB Input](#Image-Quality) if screen flickers with DLSS Balanced. | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
 | Gears of War: Reloaded |  ❌  | | | EAC. Game has FSR3.1, but no FSR dll. | |  
+| Ghostbusters : Spirits Unleashed | ✔️ | | DLSS, XESS | online co-op, no anticheat | [1](https://github.com/user-attachments/assets/4e71db7f-4c91-4785-a27a-507e8697a20e) [2](https://github.com/user-attachments/assets/d67c0eeb-e96e-4acb-817d-d485e94216bc)|
 | Ghost of Tsushima |  ✔️  | |  FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) |  
 | [Ghostrunner](https://github.com/optiscaler/OptiScaler/wiki/Ghostrunner) |  ✔️  | ✅ |  DLSS  | Game must run in Dx12 (`-dx12`) | [1](https://github.com/user-attachments/assets/82c68aa0-4586-4612-a9fe-3b33f6886f58) |  
 | [Ghostrunner 2](https://github.com/optiscaler/OptiScaler/wiki/Ghostrunner-2) | ✔️ | ✅ | FSR2, XeSS, DLSS | Game must run in Dx12 (`-dx12`), spoofing seems to cause a big performance overhead, so recommended to use FSR or XeSS inputs. | [1](https://github.com/user-attachments/assets/c23d2906-3504-4277-b59c-e588b7bc1a4e) <br>🐧[1](https://github.com/user-attachments/assets/631052a3-c49c-45e2-a09d-4af1731d45e1) [2](https://github.com/user-attachments/assets/29ec94b0-d02f-4a92-888c-4b910d2e9c4c) [3](https://github.com/user-attachments/assets/205e7c8f-d55d-43b0-903a-6311aced513e) |
