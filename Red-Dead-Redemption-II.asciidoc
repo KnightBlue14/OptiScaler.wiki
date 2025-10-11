@@ -40,6 +40,8 @@ a|
 |nitec, TheRazerMD
 |=== 
 
+---
+
 [cols="1,1"]
 |===
 |**Version**
