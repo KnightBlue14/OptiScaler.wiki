@@ -548,7 +548,7 @@ TEMPLATE FOR NEW ENTRIES
 | Twin Stones: The Journey of Bukka | ✔️ | | DLSS | Launch with `-dx12` paramter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
 | [UNCHARTED: Legacy of Thieves Collection](https://github.com/optiscaler/OptiScaler/wiki/UNCHARTED-Legacy-of-Thieves-Collection) |  ✔️  | |  DLSS, FSR2  |  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) [2](https://github.com/user-attachments/assets/f62ba970-44e3-42d1-b6a3-24da14a18541) |
 | Unholy | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/db10b55f-c66d-4034-ab0d-de4a07d08a38)  [2](https://github.com/user-attachments/assets/ca5127ff-aa46-4c65-ae84-ac358d221af6)|
-| Unknown 9 | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/01bc0198-9c3f-410b-9f07-b8db0722a6c7)|
+| Unknown 9: Awakening | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/01bc0198-9c3f-410b-9f07-b8db0722a6c7)|
 | Until Dawn | ✔️ | | DLSS | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless `Fsr3=false` is set in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Valor Mortis (playtest) | ✔️ |  | DLSS, FSR 3.1, XeSS | | [1](https://github.com/user-attachments/assets/e8d71995-2f28-45b4-9901-46b7ee77d187) [2](https://github.com/user-attachments/assets/e9f5cb16-9ee4-43fd-8f0d-dd607d83cc66)|
