@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.7-pre7, pre13
+|v0.7.9
 
 |**Filename**
 |`winmm.dll`, `version.dll`
