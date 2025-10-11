@@ -1,3 +1,19 @@
+## Table of Contents
+
+* [**In-Game Menu**](#in-game-menu)  
+* [**Resource Barriers**](#resource-barriers)  
+* [**Exposure Texture**](#exposure-texture)  
+* [**XeSS issues**](#xess-issues)  
+* [**Intel Arc spoofing issues**](#intel-arc-spoofing-issues)  
+* [**Performance Issues**](#performance-issues)  
+* [**Display Resolution Motion Vectors**](#display-resolution-motion-vectors)
+* [**Graphical Corruption and Crashes**](#graphical-corruption-and-crashes)
+* [**Shader Compilation error on Linux**](#shader-compilation-error-on-linux)
+* [**DirectX 11 with DirectX 12 Upscalers**](#directx-11-with-directx-12-upscalers)
+* [**Legacy In-game Menu**](#legacy-in-game-menu)
+
+---
+
 ## In-Game Menu
 * If you are using RTSS (MSI Afterburner, CapFrameX), please try enabling this setting in Setup/Settings and/or try updating RTSS if not working.
 
@@ -42,12 +58,13 @@
 > [!NOTE]
 > In most cases, enabling `AutoExposure=true` in `OptiScaler.ini` or selecting `Auto Exposure` in `Init Parameters` from the in-game menu should fix these issues.
 
-## XeSS - black/garbled/white screen, crashes or degraded performance over time
+## XeSS issues
+### Black/garbled/white screen, crashes or degraded performance over time
 * Some users have reported that when using XeSS upscaler backend, the result is a black/garbled screen with UI or crashes (in Guardians of the Galaxy e.g.). 
 
 > [!NOTE]
 > * Try **turning on Auto Exposure** if it's disabled as some games require AE enabled for XeSS to work properly.
-> * If the game crashes with XeSS, or performance degrades over time (e.g. **GTX 1600 series**, [example](https://github.com/optiscaler/OptiScaler/issues/468#issuecomment-2935149409)), please try running game with these settings from ini
+> * If the game crashes with XeSS, or performance degrades over time (e.g. **GTX 1600 series**, [example](https://github.com/optiscaler/OptiScaler/issues/468#issuecomment-2935149409)), please try setting these options in `OptiScaler.ini`
 
 ```ini
 ; Building pipeline for XeSS before init
@@ -81,6 +98,7 @@ CreateHeaps=false
 ## Performance Issues
 * In general XeSS is heavier than FSR for GPUs, so it's expected to be have lower performance even on Intel Arc GPUs.
 * As a result of spoofing to an Nvidia card to enable DLSS, some games would use an Nvidia-optimized codepath which may result in lower performance on other GPUs.
+  * **AMD/Intel users** can always take a look at [OptiPatcher](https://github.com/optiscaler/OptiPatcher) - an **ASI Plugin for OptiScaler** for exposing DLSS/DLSS-FG inputs without spoofing in **supported games**.
 
 ## Display Resolution Motion Vectors
 * Sometimes games would set the wrong `DisplayResolution` init flag, resulting in excessive motion blur. 
