@@ -16,7 +16,7 @@
 |XeSS, DLSS
 
 |**Settings**
-|`Dxgi=false` for AMD/Intel, XeSS inputs only. For DLSS inputs, check notes.
+|`Dxgi=false` for AMD/Intel, XeSS inputs only.
 
 |**FG-Settings**
 |OptiFG -> XeFG, Resource Blocking enabled
@@ -26,7 +26,6 @@
 
 |**Notes**
 a|
-* For DLSS inputs, requires https://github.com/FakeMichau/fakenvapi[FakeNVapi] for properly exposing DLSS. 
 * If you get weird Xmas artifacts, try disabling in-game Screen Effects.
 
 |**Reported By**
