@@ -119,12 +119,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **424**  
+> **Working** :muscle: – **425**  
 > **Not working** :skull: – **13**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 10 October 2025_
+> _Last updated – 12 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -291,6 +291,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Frostpunk 2](https://github.com/optiscaler/OptiScaler/wiki/Frostpunk-2) |  ✔️  | |  DLSS, XeSS, FSR  | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | **Officially supported game**. Use FSR input for best result. Enable [Non-Linear sRGB Input](#Image-Quality) if screen flickers with DLSS Balanced. | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
+| Gangs of Sherwood | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, online co-op, no anticheat | [1](https://github.com/user-attachments/assets/8190667d-6f4a-47fe-9407-58b625b50dc9) [2](https://github.com/user-attachments/assets/64b72ed5-8bbc-418b-b13d-09fb72ab6080) |
 | Gears of War: Reloaded |  ❌  | | | EAC. Game has FSR3.1, but no FSR dll. | |  
 | Ghostbusters : Spirits Unleashed | ✔️ | | DLSS, XESS | online co-op, no anticheat | [1](https://github.com/user-attachments/assets/4e71db7f-4c91-4785-a27a-507e8697a20e) [2](https://github.com/user-attachments/assets/d67c0eeb-e96e-4acb-817d-d485e94216bc)|
 | Ghost of Tsushima |  ✔️  | |  FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/a7575128-2bc3-4016-933d-3946bace222e) [2](https://github.com/user-attachments/assets/1f646192-4a56-4390-91ae-a0f032271294) [3](https://github.com/user-attachments/assets/539b63ba-b566-408b-9d01-057155d742f5) |  
