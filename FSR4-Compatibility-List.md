@@ -2,8 +2,9 @@
 > FSR4 officially supported on **RDNA4 GPUs only** (9060, 9060 XT, 9070 GRE, 9070 and 9070 XT)
 >
 > * FSR4 **doesn’t support Vulkan** yet!
+> * Since driver **25.9.1** added the **Global FSR4 Override** toggle and got rid of the whitelist, _**technically every FSR 3.1 game (with a signed DLL) should be supported**_
 > * FSR4 should work on **DX11** when using **FSR3.X/4 w/Dx12** - [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)
-> * FSR4 doesn't seem to like **Ultra Quality** preset in general, best to avoid it
+> * FSR4 doesn't seem to like DLSS/XeSS **Ultra Quality** preset in general, best to avoid it if flickering/artifacting
 > * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10) 
 > ---
 > * Please check the [general compatibility list](https://github.com/optiscaler/OptiScaler/wiki/Compatibility-List) first for already documented fixes and workarounds  
@@ -228,7 +229,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Death Stranding: Director’s Cut](https://github.com/optiscaler/OptiScaler/wiki/Death-Stranding-Director's-Cut)|  ✔️  | ✅ | XeSS, DLSS | Try [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715) <br>🐧[1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
 | Deconstruction Simulator | ✔️ | | DLSS, XeSS | enable Non-Linear sRGB input to fix flashing graphics | [1](https://github.com/user-attachments/assets/18b41415-9760-4475-abee-2df9a9fe205e)|
 | Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
-| Deliver Us Mars | ✔️ | | FSR | Use Dx12 mode | [1](https://github.com/user-attachments/assets/2d714874-e9eb-430d-83d8-475ac5bf51ef)|
+| Deliver Us Mars | ✔️ | | FSR3, DLSS | Use Dx12 mode, check [FSR3 UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) if FSR3 inputs crashing | [1](https://github.com/user-attachments/assets/2d714874-e9eb-430d-83d8-475ac5bf51ef)|
 | Deliver Us the Moon | ✔️ | ✅ | DLSS| Use DX12 |  |
 | Desordre | ✔️ | |  DLSS | XeSS may have graphical issues with some Opti versions, FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
@@ -485,7 +486,7 @@ TEMPLATE FOR NEW ENTRIES
 | Spirit of the North 2 | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9)|
 | Spirit X Strike | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/d0990699-e33d-4d1d-9fe9-32ea9a13239a) [2](https://github.com/user-attachments/assets/a3845681-ea10-4f97-ae2e-b41d34c29c40)|
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
-| SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
+| SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter, DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) |
 | Starfield |  ✔️  | ✅ | DLSS  | | [1](https://github.com/user-attachments/assets/cb33af99-56a6-4c18-991a-ed5a6ff3564d) <br>🐧[1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | Star Overdrive | ✔️ | ✅ | FSR3,DLSS | | [1](https://github.com/user-attachments/assets/fdb8ef53-7277-4ac2-b634-749d8b4483cd) <br>🐧[1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
 | [Star Wars Jedi: Survivor](https://github.com/optiscaler/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | ✅ | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) <br>🐧[1](https://github.com/user-attachments/assets/ea7e8b65-be85-4323-b284-2a19adce66aa)|
@@ -537,7 +538,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Sinking City Remastered | ✔️ | ✅ | DLSS, FSR |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b) [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784) [3](https://github.com/user-attachments/assets/a2fe9f50-39e2-4aed-ac5e-66729c7e7976) <br>🐧[1](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | The Talos Principle: Reawakened |  ✔️  |  | FSR3, DLSS, XeSS  | **Officially supported game** | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
 | [The Talos Principle 2](https://github.com/optiscaler/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  |  | FSR3  | XeSS & DLSS cause graphics problems  |
-| The Thaumaturge |  ✔️  |  | DLSS, XeSS | FSR input cause crashing. Requires [Non-Linear sRGB Input](#Image-Quality) or [Non-Linear PQ Input](#Image-Quality) to fix gray screen during dialogue. [Non-Linear sRGB Input](#Image-Quality) provides better IQ and less ghosting. | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
+| The Thaumaturge |  ✔️  |  | DLSS, XeSS, FSR3 | FSR3 inputs require [FSR3 UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) to stop crashing. Requires [Non-Linear or sRGB Input](#Image-Quality) to fix flickering screen during dialogue. | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) |
 | [The Witcher 3: Wild Hunt](https://github.com/optiscaler/OptiScaler/wiki/The-Witcher-3-Wild-Hunt) |  ✔️  | ✅ | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c) [2](https://github.com/user-attachments/assets/dde66cbf-a54f-46d0-9a78-05908dfe7803) <br /> 🐧[1](https://github.com/user-attachments/assets/743500cd-3b92-4d3d-be8d-79415d53cf78) |
 | Time Breaker | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/802739e0-a700-4c9f-9eef-5e9555c151bc)|
 | [Tiny Tina’s Wonderlands](https://github.com/optiscaler/OptiScaler/wiki/Tiny-Tinas-Wonderlands) | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
