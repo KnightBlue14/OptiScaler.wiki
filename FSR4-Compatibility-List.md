@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **431**  
+> **Working** :muscle: – **432**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 13 October 2025_
+> _Last updated – 15 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -462,6 +462,7 @@ TEMPLATE FOR NEW ENTRIES
 | Scorn | ✔️ | ✅ | FSR2 | Linux: RDNA3 with FSR4 + FG |[1](https://github.com/user-attachments/assets/2549e4f1-afec-4ff5-be99-1ab90e389727) <br /> 🐧[1](https://github.com/user-attachments/assets/19fd883a-1ba1-4ef6-a550-39437a0463d2) |
 | SCP: Secret Files | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, FSR2 input crashes when selected, Dx11 mode has low performance and severe shimmer. | [1](https://github.com/user-attachments/assets/0d34f123-744c-4b37-8fad-8a663dabbb2c) |
 | Season: A Letter to the Future | ✔️ | | DLSS | Launch with `-dx12` parameter | [1](https://github.com/user-attachments/assets/be754126-b90d-4a19-bd71-4df6519ea672)|
+| Sekiro: Shadows Die Twice | ✔️ |  | DLSS | Requires using SekiroTSR mod as basis for DLSS inputs | [1](https://github.com/user-attachments/assets/a3b668d9-d33f-4c77-acbe-6211d18d85ab) [2](https://github.com/user-attachments/assets/b825b6ff-f54c-4d50-b0a7-901d5bbba20e)|
 | Sengoku Dynasty | ✔️ |  |  DLSS |   |  [1](https://github.com/user-attachments/assets/6d055151-a0c4-4eb3-93e3-b337e8127895) |  
 | [Senua’s Saga: Hellblade 2](https://github.com/optiscaler/OptiScaler/wiki/Senua's-Saga-Hellblade-II) |  ✔️  | ✅ | DLSS, FSR3, XeSS | Use [Nukem’s](Nukem's-dlssg‐to‐fsr3) for less crashing. Spoofing to Nvidia causes some minor shadow errors that would not occur otherwise - use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) to unlock DLSS(FG) without spoofing. RDNA3 with FSR4 working. | [1](https://github.com/user-attachments/assets/033aeb83-4602-4a52-855a-2cc3d8a7f544) [2](https://github.com/user-attachments/assets/36ed1ab1-d916-44f3-af52-d3b03fb9f6af) <br>🐧[1](https://github.com/user-attachments/assets/0881d387-5e70-4aa2-80b5-1ac6866858c1) |
 | Severed Steel | ✔️ |   | DLSS | Run Dx12 (With RTX) version |  
