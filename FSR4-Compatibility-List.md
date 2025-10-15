@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **435**  
+> **Working** :muscle: – **436**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -224,6 +224,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dead Rising Deluxe Remaster | ✔️ | | FSR3, XeSS, DLSS | Enable Restore Compute Root Signature to fix DLSS input graphical issues | [1](https://github.com/user-attachments/assets/c580b55c-ceb9-4f9f-81db-7558656c8fa0) |
 | Dead Signal | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/df6f9c42-79cf-473e-a5fc-4552db7b94d1) [2](https://github.com/user-attachments/assets/8ad4fee5-f0cf-447e-afd7-faa9ba09e3a3)|
 | [Dead Space (2023)](https://github.com/optiscaler/OptiScaler/wiki/Dead-Space-Remastered) | ✔️ | ✅ |  FSR2, DLSS |  For DLSS inputs [Fakenvapi](Fakenvapi) is needed. Disable Motion Blur to fix ghosting around Isaac’s head. | [1](https://github.com/user-attachments/assets/f08c5e9f-64b6-492e-a90c-ce47f7ea9bc6) <br>🐧[1](https://github.com/user-attachments/assets/6a0fe85d-9d4c-45d1-a047-d7273f61b7f7) |
+| Dead Take | ✔️ | | DLSS, XESS | enable Non-Linear sRGB input to fix flashing graphics | [1](https://github.com/user-attachments/assets/2eddc8e7-0594-4113-9fcf-416434c40e8c) [2](https://github.com/user-attachments/assets/fb833b76-80af-4ea3-a568-c83ba09d6b3d)|
 | Deadzone Rogue | ✔️ | |  DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/eea3fbdb-15d3-4cda-9063-7a2bb74df2be)|
 | Deathbound | ✔️ | | DLSS, FSR3 | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/73339e38-9f34-46f1-9b1c-4c0e20736f07) [2](https://github.com/user-attachments/assets/04a99059-132c-4dc9-80fc-707f1c8e7503)|
 | Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up-to-date versions  |
@@ -431,7 +432,7 @@ TEMPLATE FOR NEW ENTRIES
 | Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
-| Ratchet & Clank : Rift Apart | ✔️ | | FSR3.1, XESS | Disable dxgi spoofing to prevent crash after loading screen | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6)[2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a)|
+| Ratchet & Clank : Rift Apart | ✔️ | | FSR3.1, XESS | Disable dxgi spoofing to prevent crash after loading screen | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6) [2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a)|
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
 | [Red Dead Redemption](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  | ✅ | DLSS  |  Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/fdec99dc-5341-4174-9006-f210ac1a4c15) <br>🐧[1](https://github.com/user-attachments/assets/202dc8e7-7033-453f-9a36-e796a6f1c5ac) |
 | [Red Dead Redemption 2](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  | ✅  | DLSS |  Use Dx12 & [Fakenvapi](Fakenvapi).Recommended turning off NV Reflex as it causes stutters.<br>Linux: use Proton, latest vkd3d-proton-git & Dx12 ingame API. | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3) <br>🐧[1](https://github.com/user-attachments/assets/60e2a3f9-0e09-4446-ab23-98f2d23772fe) |
