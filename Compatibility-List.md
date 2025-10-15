@@ -38,6 +38,7 @@
 
 ## C
 [CAPCOM RE Engine games](Capcom-RE-engine-games)  
+[Caravan Sandwitch](Caravan-Sandwitch)  
 [Clair Obscur Expedition 33](Clair-Obscur-Expedition-33)  
 [Control Ultimate Edition](Control-Ultimate-Edition)  
 [Cronos: The New Dawn](Cronos-The-New-Dawn)  
@@ -132,6 +133,7 @@
 [Path of Exile 2](Path-of-Exile-2)  
 [POOLS](POOLS)  
 [Portal Prelude RTX](Portal-Prelude-RTX)  
+[POSTAL 4 No Regerts](POSTAL-4-No-Regerts)  
 [Prey 2017 Luma Remastered](Prey-Luma-Remastered-mod)  
 
 ## Q
@@ -161,6 +163,7 @@
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
 [Silent Hill f](Silent-Hill-f)   
 [Skyrim Special Edition](Skyrim-SE)   
+[Spirit of the North 2](Spirit-of-the-North-2)  
 [STALKER "Enhanced" Editions](STALKER-Enhanced-Editions)  
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
@@ -174,6 +177,7 @@
 [The Midnight Walk](The-Midnight-Walk)  
 [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition)  
 [The Talos Principle 2](The-Talos-Principle-2)  
+[The Thaumaturge](The-Thaumaturge)  
 [The Witcher 3: Wild Hunt](The-Witcher-3-Wild-Hunt)   
 [Thymesia](Thymesia)  
 [Tiny Tina's Wonderlands](Tiny-Tinas-Wonderlands)  
