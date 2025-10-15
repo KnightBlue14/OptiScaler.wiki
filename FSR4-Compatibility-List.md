@@ -366,6 +366,7 @@ TEMPLATE FOR NEW ENTRIES
 | Like A Dragon: Infinite Wealth |  ✔️  |  | DLSS  |   |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/e12d4159-c65c-48d0-b57f-6349fda85ffc) |
 | Liminalcore | ✔️ | | DLSS, FSR3 | FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini  | [1](https://github.com/user-attachments/assets/ee1cd8f9-d829-40bf-bb16-01fc871b7e5f)|
+| Little Nightmares I Enhanced |  ❌  |  |  | FSR in-game is FSR 1.0. Game is UE 4.27, just force TAAU from ini. TSR from ini is **BROKEN** |   |
 | Little Nightmares III |  ✔️  |  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/45e87563-2af0-4262-b854-605dd2ef78d7) [2](https://github.com/user-attachments/assets/da4b018f-ff41-4649-b317-4eff106f0c96) |
 | Loopmancer | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/01626879-c542-4608-87f6-38199a7d23b4)|
 | Lost Judgment |  ✔️  |  | DLSS  |   |
