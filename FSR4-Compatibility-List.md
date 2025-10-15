@@ -200,7 +200,7 @@ TEMPLATE FOR NEW ENTRIES
 | Cions of Vega | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has shimmer | [1](https://github.com/user-attachments/assets/2b5ff056-f8ad-4fd0-b2a9-692d1d13e299)|
 | Cities: Skylines II |  ✔️  |  | DLSS  |  Crashes with default Dx11. Launch with `-force-d3d12` parameter. Due to the Unity engine, it is necessary to check whether everything is rendered correctly. |  
 | City of Springs | ✔️ | | DLSS, XESS | | [1](https://github.com/user-attachments/assets/ea81801f-7824-425c-acc4-5a4b7e2d0ca7)|
-| [Clair Obscur: Expedition 33](https://github.com/optiscaler/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS, XeSS | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using `Non-Linear or sRGB option`. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
+| [Clair Obscur: Expedition 33](https://github.com/optiscaler/OptiScaler/wiki/Clair-Obscur-Expedition-33) |  ✔️  | ✅ | DLSS, XeSS | Avoid using Ultra Quality preset, broken rendering. Running in full-screen instead of borderless windowed mode may also help prevent crashes. If cutscenes flicker with FSR4, try using `Non-Linear or sRGB option`. | [1](https://github.com/user-attachments/assets/28f9f8cf-562c-4e84-8031-df6b0eccfdcc) [2](https://github.com/user-attachments/assets/73f9bde0-45b2-47ac-9617-10142f2bafbe) [3](https://github.com/user-attachments/assets/22f36bc4-e77a-4cf4-97c6-79fac3a7e1c9) <br>🐧[1](https://github.com/user-attachments/assets/0ab7d0a4-b389-4196-a9a1-269ff0290f37)|
 | Clash: Artifacts of Chaos | ✔️  |  | FSR | Create shortcut with `-dx12` launch parameter |  [1](https://github.com/user-attachments/assets/0d4f87ad-e28f-46e5-9977-3e6e089b2fe4) |
 | Commandos: Origins | ✔️ | | FSR, DLSS | | [1](https://github.com/user-attachments/assets/1a1de561-5b97-4de8-9a27-958e96484661) [2](https://github.com/user-attachments/assets/ac2e13f9-ec7d-4ae0-9787-0576aa59e8dd)|
 | Company of Heroes 3 | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/a98b1dd0-1792-47d1-949a-f53c593771cf)|
@@ -249,7 +249,7 @@ TEMPLATE FOR NEW ENTRIES
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown `.dlls` |
 | Echoes of the End | ✔️ | | DLSS, FSR3.1 | Use [Non-Linear sRGB Input](https://github.com/optiscaler/OptiScaler/wiki/FSR4-Compatibility-List#Image-Quality) to fix screen flickering. Selecting FSR3.1 input causes a crash. To fix this, create an `Engine.ini` file in<br>`.\AppData\Local\TheDarken\Saved\Config\Windows\` and add the FSR3.1 commands from the [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) page. NOTE: Set `Engine.ini` to read-only to prevent the game from deleting it on startup. | [1](https://github.com/user-attachments/assets/cbdcb032-cf75-445a-9477-8ba0cbe21165)|
 | Echoes of Yi: Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
-| Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) |
+| Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) [2](https://github.com/user-attachments/assets/4ff9edfb-6c1b-449e-b3dd-72d1bcd6629d) |
 | Edge of Eternity | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c0059e05-f134-46af-8b85-aa00234ca702)|
 | Elden Ring | ✔️ | | FSR3 | Use ERSS-FG mod as basis for Upscaling and FG  | [1](https://github.com/user-attachments/assets/deaab6a1-376f-4655-af10-9a111e3afd4e) |
 | Empire of the Ants|  ✔️  | |   DLSS |  Copy files into<br>`.\Empire of the Ants\Empire\Binaries\Win64\` |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
@@ -336,6 +336,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Indiana Jones and the Great Circle](https://github.com/optiscaler/OptiScaler/wiki/Indiana-Jones-and-the-Great-Circle) |  ❌  |  |  | Vulkan |
 | Indika | ✔️ | | DLSS | |[1](https://github.com/user-attachments/assets/5158b129-3696-49b2-b0d1-e669d9d6e1e3) |
 | Industria | ✔️ | ✅ | DLSS | | [1](https://github.com/user-attachments/assets/995bffa5-c62b-4f98-a987-4ab9028cffe8) |
+| Industria 2 Demo | ✔️ |  | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/b8aea828-723a-49ae-ab5d-1c99186c5c25) |
 | Industry Giant 4 | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/ee1eda42-29bb-48c0-a42f-00fb1de49776) |
 | Infinity Nikki | ✔️ | | DLSS | May occasionally crash during intro videos. You can fix it by removing „Login...“ files from<br>`.\Infinity Nikki\X6Game\Content\Movies\`. | [1](https://github.com/user-attachments/assets/67e44d99-3305-4298-b04f-dc5d38020480) |
 | Influx Redux | ✔️| | DLSS, FSR3.1 | FSR3 Quality mode has flashing lights on water, use Balanced/Performance modes or DLSS. | [1](https://github.com/user-attachments/assets/9ec4242d-a4d0-475b-b329-b04b7faa3379)|
@@ -484,7 +485,7 @@ TEMPLATE FOR NEW ENTRIES
 | Soulslinger: Envoy of Death | ✔️ | | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker issues | [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6)|
 | Soulstice | ✔️ |  |  DLSS | Run from shortcut with `-dx12` launch parameter, reduce antialiasing to get better quality. Graphics turn white with XeSS (may need rechecking). | [1](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea)|
 | South of Midnight |  ✔️ | |   DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) [2](https://github.com/user-attachments/assets/d226f10e-f4f6-4e9a-9952-75b8403ebf2a) |
-| Spirit of the North 2 | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9)|
+| Spirit of the North 2 | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9) [2](https://github.com/user-attachments/assets/44565865-50d3-4a14-b3f1-14d09b8ca841) [3](https://github.com/user-attachments/assets/8d03b785-ad6f-4dc5-843c-e5baa1d33e96) |
 | Spirit X Strike | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/d0990699-e33d-4d1d-9fe9-32ea9a13239a) [2](https://github.com/user-attachments/assets/a3845681-ea10-4f97-ae2e-b41d34c29c40)|
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
 | SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter, DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) [2](https://github.com/user-attachments/assets/67ab8000-0cd4-4a3a-8332-ab867a5b9d1f) [3](https://github.com/user-attachments/assets/1bb8c700-ffa0-485f-ad37-4c04ce9eb058) |
@@ -546,7 +547,7 @@ TEMPLATE FOR NEW ENTRIES
 | Titan Station | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c25a8c87-ad7b-4c46-b9b9-13d921b8844e)|
 | Titan Quest II |  ✔️  |  |  DLSS, FSR3.1  |  FSR FG can be activated with [Nukem’s](Nukem's-dlssg‐to‐fsr3)  | [1](https://github.com/user-attachments/assets/c235dc55-abed-4d7a-9195-dbcbe1af5b2b)   |
 | Togges | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1301e2c9-20cd-459d-9a47-b5ac4b1d2dd9)|
-| Tokyo Xtreme Racer |  ✔️  | |  DLSS  |   |
+| Tokyo Xtreme Racer | ✔️ | | DLSS | [1](https://github.com/user-attachments/assets/bfceebae-1de8-49f1-ae70-8a593a7be6db) |
 | [Tony Hawk's Pro Skater 3 + 4](https://github.com/optiscaler/OptiScaler/wiki/Tony-Hawk's-Pro-Skater-3-4)  | ✔️ |  | DLSS  | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)  |  [1](https://github.com/user-attachments/assets/bf564780-a5d7-4983-af71-107aae6cb8fc) |
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Trepang2 | ✔️ |  | DLSS | Recommended to use `-dx12` as launch command to force Dx12. Game tends to reset the preset to „Performance“ every time it is launched, despite of the preset specified in video settings (can be checked in Opti overlay). In this case, it is sufficient to switch the preset back and forth. | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e) [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
