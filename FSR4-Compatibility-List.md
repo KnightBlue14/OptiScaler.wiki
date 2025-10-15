@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **434**  
+> **Working** :muscle: – **435**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -431,6 +431,7 @@ TEMPLATE FOR NEW ENTRIES
 | Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
 | Raji: An Ancient Epic | ✔️ | | DLSS | Use DLSS, FSR input isn’t detected. | [1](https://github.com/user-attachments/assets/34f4278f-8a82-454d-9cfe-ee59d4bb72b6) |
+| Ratchet & Clank : Rift Apart | ✔️ | | FSR3.1, XESS | Disable dxgi spoofing to prevent crash after loading screen | [1](https://github.com/user-attachments/assets/6bbf136a-9323-4b0e-8d49-399de2f0b0c6)[2](https://github.com/user-attachments/assets/d0f648d5-e022-4848-ac54-df2aecda177a)|
 | Ready or Not |  ✔️  |  | FSR  |    | [1](https://github.com/user-attachments/assets/78782d7b-859e-430e-b0bb-c76fbeb074c9)  |
 | [Red Dead Redemption](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption) |  ✔️  | ✅ | DLSS  |  Use [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/fdec99dc-5341-4174-9006-f210ac1a4c15) <br>🐧[1](https://github.com/user-attachments/assets/202dc8e7-7033-453f-9a36-e796a6f1c5ac) |
 | [Red Dead Redemption 2](https://github.com/optiscaler/OptiScaler/wiki/Red-Dead-Redemption-II) |  ✔️  | ✅  | DLSS |  Use Dx12 & [Fakenvapi](Fakenvapi).Recommended turning off NV Reflex as it causes stutters.<br>Linux: use Proton, latest vkd3d-proton-git & Dx12 ingame API. | [1](https://github.com/user-attachments/assets/2175d656-29fd-4263-b235-eb96145414b3) <br>🐧[1](https://github.com/user-attachments/assets/60e2a3f9-0e09-4446-ab23-98f2d23772fe) |
