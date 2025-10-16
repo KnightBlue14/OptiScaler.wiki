@@ -539,7 +539,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
 | The Legend of Heroes: Trails through Daybreak II |  ✔️  |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0699ca00-d6f9-4ce3-9c5e-ad59900d9d33) |
 | The Lord of the Rings: Gollum | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
-| The Medium | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
+| [The Medium](The-Medium) | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | [The Midnight Walk](https://github.com/optiscaler/OptiScaler/wiki/The-Midnight-Walk) |  ✔️  |  | DLSS, FSR3.1 | Requires checking the [Wiki entry](https://github.com/optiscaler/OptiScaler/wiki/The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51) [2](https://github.com/user-attachments/assets/65b3f21a-8daf-4e91-8d58-06967764bada) [3](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
 | The Outer Worlds Spacer Choice Edition | ✔️ | ✅  | FSR2 |   | 🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
