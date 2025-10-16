@@ -176,6 +176,7 @@
 ## T
 [The Callisto Protocol](The-Callisto-Protocol)  
 [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered)  
+[The Medium](The-Medium)   
 [The Midnight Walk](The-Midnight-Walk)  
 [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition)  
 [The Talos Principle 2](The-Talos-Principle-2)  
