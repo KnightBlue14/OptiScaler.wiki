@@ -158,6 +158,7 @@
 
 ## S
 [Sackboy: A Big Adventure](Sackboy-‐-A-Big-Adventure)  
+[Sekiro: Shadows Die Twice mod](SekiroTSR)  
 [Senua's Saga Hellblade II](Senua's-Saga-Hellblade-II)  
 [Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider)  
 [Silent Hill 2 Remake](Silent-Hill-2-Remake)   
@@ -174,6 +175,7 @@
 
 ## T
 [The Callisto Protocol](The-Callisto-Protocol)  
+[The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered)  
 [The Midnight Walk](The-Midnight-Walk)  
 [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition)  
 [The Talos Principle 2](The-Talos-Principle-2)  
