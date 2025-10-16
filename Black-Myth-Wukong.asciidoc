@@ -29,7 +29,7 @@ a|
 a|
 * Spoofing causes blue texture corruptions on AMD/Intel - hence `Dxgi=false`. For DLSS(G) inputs use https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 * Native coupled FSR 3.0 FG doesn't play well with OptiScaler when replacing the upscaler (not smooth, drunken feeling).
-* In-Game resolution scale resets after launch, i.e., 100% -> 100%, 75% -> 66% (goes to the closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.)
+* Using XeSS/DLSS/FSR3.0 inputs, in-game resolution scale resets after launch, i.e., 100% -> 100%, 75% -> 66% (goes to the closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.). FSR4 inputs do not have that issue
 
 |**Notes**
 a|* The game contains the FSR3.1 .dll, but only uses it for the FSR4 driver upgrade. FSR3.1 itself is not available to be used as an input for cards that don't support FSR4.
