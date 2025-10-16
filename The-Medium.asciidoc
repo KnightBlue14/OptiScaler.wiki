@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9.0-pre4
+
+|**Filename**
+|`dxgi.dll`, `d3d12.dll`
+
+|**OS**
+|Windows 11
+
+|**GPU**
+|AMD
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+a|* OptiFG -> XeFG
+* OptiFG -> FSR FG, HUDfix = 1
+
+|**Known Issues**
+a|* Game crashes on launch when overriding upscale ratio to 1.0. Set to 1.01 instead.
+
+|**Notes**
+a|* Run the game in DirectX 12 mode (launch option `-dx12`).
+
+|**Reported By**
+|san9
+|=== 
