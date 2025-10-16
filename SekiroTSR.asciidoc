@@ -1,0 +1,50 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre4
+
+|**Filename**
+|`OptiScaler.asi` recommended
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|-
+
+|**Notes**
+a|
+* Requires **SekiroTSR mod** to get DLSS inputs which are required for OptiScaler to work _(tested with 1.0 version)_
+* Recommended to use **both TSR mod and OptiScaler** as **ASIs** with **Ultimate ASI Loader** for **best compatibility**
+
+---
+
+1. Extract **SekiroTSR** mod files into the root game folder (where sekiro.exe is located)
+2. Install **ReShade 6.3.3 with addon support** which is required by the mod
+3. **Rename** ReShade's `dxgi.dll` to **`ReShade.asi`**
+4. Install **OptiScaler** as **`OptiScaler.asi`** _(**No** to spoofing)_ or just rename `+OptiScaler.dll+`
+5. Download https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[*Ultimate ASI Loader x64*] and extract it to game folder, leave as default **`dinput8.dll`**
+6. Boot the game, press `Home` and enable DLAA/DLSS through the mod's overlay
+7. Use wanted upscaler through Opti's Overlay
+
+* https://github.com/user-attachments/assets/fbea815d-1dd0-4311-9aa8-004ff352b19f[Folder screenshot], https://github.com/user-attachments/assets/aed19ee2-4ca8-4a63-9c46-6f5c94188586[Game screenshot 1], https://github.com/user-attachments/assets/0604f795-35f4-4ce3-9203-32382f765506[Game screenshot 2]
+
+---
+* For FPS Unlocker mod, use https://github.com/cathyjf/SekiroFpsUnlockDll[SekiroFpsUnlockDll]
+* Readme and usage - https://github.com/cathyjf-forks/SekiroFpsUnlockAndMore/tree/bd80d2f1fc97be67611ccdc69b94ddc9fe618608?tab=readme-ov-file#usage[link]
+
+|**Reported By**
+|TheRazerMD
+|=== 
