@@ -13,14 +13,15 @@
 |Radeon RX 9070 XT
 
 |**Inputs**
-|DLSS (w/ https://github.com/optiscaler/OptiPatcher[OptiPatcher]), FSR3.0, XeSS
+|DLSS (w/ https://github.com/optiscaler/OptiPatcher[OptiPatcher]), FSR3.0, FSR4, XeSS
 
 |**Settings**
 |`Dxgi=false`
 
 |**FG-Settings**
 a|
-* Use https://github.com/optiscaler/OptiPatcher[OptiPatcher], then either:
+* If FSR4 is available in game settings, then FSR 3.1 FG -> XeFG
+* Otherwise, use https://github.com/optiscaler/OptiPatcher[OptiPatcher], then either:
 * nukems
 * DLSSG input -> XeFG output
 
@@ -29,10 +30,10 @@ a|
 * Spoofing causes blue texture corruptions on AMD/Intel - hence `Dxgi=false`. For DLSS(G) inputs use https://github.com/optiscaler/OptiPatcher[OptiPatcher].
 * Native coupled FSR 3.0 FG doesn't play well with OptiScaler when replacing the upscaler (not smooth, drunken feeling).
 * In-Game resolution scale resets after launch, i.e., 100% -> 100%, 75% -> 66% (goes to the closest hardcoded preset), ratio override doesn't work. Applying the scale setting once again fixes it until the next launch. Stick to normal ratios otherwise (100%, 66%, 50% etc.)
-* XeSS input only works for XeSS output or FSR4 output.
 
 |**Notes**
-a|
+a|* The game contains the FSR3.1 .dll, but only uses it for the FSR4 driver upgrade. FSR3.1 itself is not available to be used as an input for cards that don't support FSR4.
+* XeSS input only works for XeSS output or FSR4 output.
 
 |**Reported By**
 |san9
