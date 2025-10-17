@@ -273,7 +273,7 @@ TEMPLATE FOR NEW ENTRIES
 | F1 2020 | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/95f17dc5-fd23-4f1c-a85d-d8c95ee01b7f) |
 | F1 22 |  | ✅ | DLSS | Disable FSR2 inputs in OptiScaler.ini as they crash game, requires [Fakenvapi](Fakenvapi) and Keep DLSS at Quality as trying to switch crashes game, use optis upscale ratio override instead (works in real time) | 🐧[1](https://github.com/user-attachments/assets/238f1c4c-207f-4e4d-98bc-4ec2e5d68575) |
 | F1 24 | ✔️ | | FSR3.1, XeSS | **Offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/7a7d1614-f0f9-45c5-b328-909ca8e2fd82) |
-| F1 25 | ✔️ | | FSR3.1, XeSS | **Offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/b27c6cb6-0e8b-481f-a1d1-f7bed3ab0c14) |
+| F1 25 | ✔️ | | FSR3.1, XeSS | **Officially supported game**. Use OptiScaler in **offline mode ONLY!** Spoofing for DLSS inputs doesn't work, set `Dxgi=false`. | [1](https://github.com/user-attachments/assets/b27c6cb6-0e8b-481f-a1d1-f7bed3ab0c14) |
 | [F1 Manager 2024](https://github.com/optiscaler/OptiScaler/wiki/F1-Manager-2024) | ✔️ | |  DLSS |   |  |
 | Fairy Tail 2 | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/8de919dd-b582-4fb0-ba9e-c3bab581f16c) [1](https://github.com/user-attachments/assets/a5602d24-2308-40ec-9bee-e654cb138019)|
 | Faraday Protocol | ✔️ || DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
