@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **443**  
+> **Working** :muscle: – **444**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 17 October 2025_
+> _Last updated – 18 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -322,6 +322,7 @@ TEMPLATE FOR NEW ENTRIES
 | Gun Jam | ✔️ | | DLSS || [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd)|
 | Haste | ✔️ |  |  DLSS, FSR2 | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072)|
 | [Hellblade: Senua’s Sacrifice](https://github.com/optiscaler/OptiScaler/wiki/Hellblade:-Senua's-Sacrifice) |  ✔️  | ✅ | DLSS | Use `dxgi.dll`, OptiFG, hudfix=true. | [1](https://github.com/user-attachments/assets/030309d2-1c6f-47d8-96fa-0b81635dc245) <br> 🐧[1](https://github.com/user-attachments/assets/d8181e47-fb07-4ed6-a4fb-23f29209c26b) |
+| Hellbreak | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b69fa37f-a831-4e54-9006-851b3e366446)|
 | [Hell is Us](https://github.com/optiscaler/OptiScaler/wiki/Hell-is-Us) | ✔️ | ✅ | DLSS, FSR3.1, XeSS | **Officially supported game**. DLSS -> FSR4 on balanced flickers. Either change upscaling preset or inputs. | [1](https://github.com/user-attachments/assets/a5014781-671f-4719-838f-c62c6b5475ed) <br>🐧[1](https://github.com/user-attachments/assets/80162f92-ef76-43d4-b16d-379ae770e82f) |
 | Hell Pie | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/62d35020-21c3-49c3-9d7e-72d6e4cedd15) [2](https://github.com/user-attachments/assets/899219e8-1552-4488-b338-a8ddf19d339c)|
 | Hello Neighbor 2 | ✔️ | | DLSS | No DLSS option visible in game settings but DLSS input is working in Opti menu | [1](https://github.com/user-attachments/assets/2e433c3c-49ae-4bd4-bdde-2205986dffc5) |
