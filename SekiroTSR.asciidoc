@@ -32,7 +32,7 @@ a|
 ---
 
 1. Extract **SekiroTSR** mod files into the root game folder (where sekiro.exe is located)
-2. Install **ReShade 6.3.3** or newer **with addon support**, which is required by the mod
+2. Install **ReShade 6.3.3** or newer **with addon support**, which is required by the mod (Mod version 1.1.0 fixed ReShade 6.4+ support)
 3. **Rename** ReShade's `dxgi.dll` to **`ReShade.asi`**
 4. Install **OptiScaler** as **`OptiScaler.asi`** _(**No** to spoofing)_ or just rename `+OptiScaler.dll+`
 5. Download https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[*Ultimate ASI Loader x64*] and extract it to game folder, leave as default **`dinput8.dll`**
