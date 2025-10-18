@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|-
+|0.7.9, 0.9-pre4
 
 |**Filename**
 |`dxgi.dll`
@@ -29,8 +29,12 @@ a|
 
 
 |**Notes**
-|Game itself doesn't have DLSS, but to hook FSR2 inputs requires following the `Manual` installation steps, or select **No** to DLSS inputs on **AMD/Intel** (**Nvidia users** need to also provide the usual `nvngx_dlss.dll` to use DLSS). 
+a|
+* Select **No** to DLSS inputs on **AMD/Intel** since only FSR2 inputs
+* Game itself doesn't have DLSS - **Nvidia users** need to also provide the usual `nvngx_dlss.dll` to use DLSS
+* **Best combination for Opti + ReShade + RenoDX** - keep *Opti* as `dxgi.dll` and rename *ReShade* to `d3d12.dll`
+
 
 |**Reported By**
-|TheRazerMD
+|TheRazerMD, phen0mX
 |=== 
