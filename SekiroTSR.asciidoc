@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|-
+|May be incompatible with non-Steam versions of the game
 
 |**Notes**
 a|
