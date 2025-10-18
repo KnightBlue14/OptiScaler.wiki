@@ -1,0 +1,32 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9.0-pre4
+
+|**Filename**
+|`dxgi.dll`, `version.dll`
+
+|**OS**
+|Windows 11 24H2
+
+|**GPU**
+|AMD
+
+|**Inputs**
+|DLSS, FSR3.1, XeSS
+
+|**Settings**
+|`Dxgi = false` for Intel/AMD; Spoofing not required for DLSSG. For upscaling, use FSR/XeSS inputs.
+
+|**FG-Settings**
+|DLSSG via Streamline -> XeFG
+
+|**Known Issues**
+|-
+
+|**Notes**
+|Requires **ERSS-FG mod** to get upscaler/FG inputs required for OptiScaler to work _(tested with https://www.patreon.com/posts/125972766[v4.10.4] version)_.
+
+|**Reported By**
+|san9
+|=== 
