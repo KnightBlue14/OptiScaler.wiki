@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **445**  
+> **Working** :muscle: – **447**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -298,6 +298,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Frostpunk 2](https://github.com/optiscaler/OptiScaler/wiki/Frostpunk-2) |  ✔️  | |  DLSS, XeSS, FSR  | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) for better image quality, FSR Inputs require [FSR3.1 inputs crash fix](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/8c8e73af-0f92-48ba-a183-8c70f4492076) |  
 | Frozenheim | ✔️ | |  DLSS | Use Dx12 mode | [1](https://github.com/user-attachments/assets/cb5d6401-31d9-4f67-b5a5-21dd61f80ce3)|
 | Funko Fusion | ✔️ | | FSR3, DLSS, XeSS | **Officially supported game**. Use FSR input for best result. Enable [Non-Linear sRGB Input](#Image-Quality) if screen flickers with DLSS Balanced. | [1](https://github.com/user-attachments/assets/35a6dbe8-0d8a-4de6-ad02-106393aa1a2c)|
+| Gaming Cafe Simulator | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/75b59e2f-eeca-4a33-9a01-771738b01d11) [2](https://github.com/user-attachments/assets/ea3ce703-8208-4ed3-b2f7-19b42e2b7258)|
 | Gangs of Sherwood | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, online co-op, no anticheat | [1](https://github.com/user-attachments/assets/8190667d-6f4a-47fe-9407-58b625b50dc9) [2](https://github.com/user-attachments/assets/64b72ed5-8bbc-418b-b13d-09fb72ab6080) |
 | Gears of War: Reloaded |  ❌  | | | EAC. Game has FSR3.1, but no FSR dll. | |  
 | Ghostbusters : Spirits Unleashed | ✔️ | | DLSS, XeSS | online co-op, no anticheat | [1](https://github.com/user-attachments/assets/4e71db7f-4c91-4785-a27a-507e8697a20e) [2](https://github.com/user-attachments/assets/d67c0eeb-e96e-4acb-817d-d485e94216bc)|
