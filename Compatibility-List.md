@@ -60,6 +60,7 @@
 ## E
 [Echo Point Nova](Echo-Point-Nova)  
 [Echoes of the End](Echoes-of-the-End)  
+[Elden Ring](Elden-Ring-(ERSS‐FG))
 [Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed)  
 [Escape from Tarkov (SPT)](Escape-from-Tarkov-(SPT))  
 
