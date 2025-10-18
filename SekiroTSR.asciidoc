@@ -26,13 +26,13 @@
 
 |**Notes**
 a|
-* Requires **SekiroTSR mod** to get DLSS inputs which are required for OptiScaler to work _(tested with 1.0 version)_
+* Requires **SekiroTSR mod** to get DLSS inputs which are required for OptiScaler to work _(tested with 1.1.0 version)_
 * Recommended to use **both TSR mod and OptiScaler** as **ASIs** with **Ultimate ASI Loader** for **best compatibility**
 
 ---
 
 1. Extract **SekiroTSR** mod files into the root game folder (where sekiro.exe is located)
-2. Install **ReShade 6.3.3 with addon support** which is required by the mod
+2. Install **ReShade 6.3.3** or newer **with addon support**, which is required by the mod
 3. **Rename** ReShade's `dxgi.dll` to **`ReShade.asi`**
 4. Install **OptiScaler** as **`OptiScaler.asi`** _(**No** to spoofing)_ or just rename `+OptiScaler.dll+`
 5. Download https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[*Ultimate ASI Loader x64*] and extract it to game folder, leave as default **`dinput8.dll`**
