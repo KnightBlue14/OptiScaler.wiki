@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre4
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|-
+
+|**GPU**
+|-
+
+|**Inputs**
+|DLSS, FSR 3.1, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* Spoofing + RT combo seems to crash - avoid using RT when spoofing or disable spoofing (`Dxgi=false`)
+
+|**Notes**
+|-
+
+|**Reported By**
+|-
+|=== 
