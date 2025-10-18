@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **447**  
+> **Working** :muscle: – **449**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 18 October 2025_
+> _Last updated – 19 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -464,6 +464,7 @@ TEMPLATE FOR NEW ENTRIES
 | [RoboCop: Rogue City](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  | ✅ | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | [RoboCop: Rogue City – Unfinished Business](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City-%E2%80%90-Unfinished-Business) |  ✔️  |  | DLSS, FSR3.1, XeSS | DLSS inputs may flicker on balanced preset, use different inputs if so. Can also enable [Non-Linear sRGB Input](#Image-Quality) instead, but it may introduce ghosting in dark areas. | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
 | Romancelvania | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has low performance. | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
+| Roundtrip | ✔️ | | DLSS | Unity game (DX12) | [1](https://github.com/user-attachments/assets/e3b504c7-6df3-4e62-af7d-57e5fc0f53db) |
 | Rune Factory: Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Runescape: Dragonwilds | ✔️ | | DLSS, FSR3.1 | Early Access game - online co-op or offline singleplayer  | [1](https://github.com/user-attachments/assets/ddd88bf9-298c-4217-94e2-0c5b9b463f16) [2](https://github.com/user-attachments/assets/23fa56d6-bd9e-498d-8864-e5b0f5b2127c)|
 | Sackboy: A Big Adventure | ✔️ | ✅ |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) [2](https://github.com/user-attachments/assets/f02d48fc-97d0-442b-97b6-6b618c40cabb) |
@@ -567,7 +568,7 @@ TEMPLATE FOR NEW ENTRIES
 | Trine 5 | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. NO IN-GAME OPTION FOR DLSS, just from INI. **NEEDS SETTING FIRST**: Open %APPDATA%\Trine5\ -> options.txt -> "setOption(rendererModule, "DlssMode", x)" -> where X to be set from: 0 to 4 = Performance, Balanced, Quality, Ultra Performance, Ultra Quality | [1](https://github.com/user-attachments/assets/27cb8786-000c-464e-8a08-ca2c98e60751) |
 | Troublemaker 2 - Beyond Dream | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/6b2751ac-7257-4df7-8967-3703133fe3e1) |
 | Turbo Sloths | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/d45faad1-f2a7-44db-a688-e4ebbc32cce4)|
-| Twin Stones: The Journey of Bukka | ✔️ | | DLSS | Launch with `-dx12` paramter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
+| Twin Stones: The Journey of Bukka | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/c044b1db-babc-4450-98b7-1d01b8a3e2bd)|
 | [UNCHARTED: Legacy of Thieves Collection](https://github.com/optiscaler/OptiScaler/wiki/UNCHARTED-Legacy-of-Thieves-Collection) |  ✔️  | |  DLSS, FSR2  |  | [1](https://github.com/user-attachments/assets/d13cd1ae-9e40-4557-8f89-e6d87b668e07) [2](https://github.com/user-attachments/assets/f62ba970-44e3-42d1-b6a3-24da14a18541) |
 | Unholy | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/db10b55f-c66d-4034-ab0d-de4a07d08a38)  [2](https://github.com/user-attachments/assets/ca5127ff-aa46-4c65-ae84-ac358d221af6)|
 | Unknown 9: Awakening | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/01bc0198-9c3f-410b-9f07-b8db0722a6c7)|
@@ -588,6 +589,7 @@ TEMPLATE FOR NEW ENTRIES
 | Witchfire |  ✔️  |  | DLSS |   |   |
 | Wo Long: Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | Wolfenstein: Youngblood |  ❌  |  | DLSS | Vulkan – Optiscaler Nvidia GPU spoofing can’t expose ray tracing option on AMD/Intel – game uses early draft Nvidia Vulkan RT extensions |  |
+| Wonderball | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/f736353d-05aa-4c79-b3c0-f775127a41c9) |
 | World War Z |  ❌  |  | FSR2 | Vulkan |   |
 | WRC Generations | ✔️ |  | DLSS | [Fakenvapi](Fakenvapi) is required | [1](https://github.com/user-attachments/assets/3629b43e-f056-4292-975e-732e67110523) |
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling. | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
