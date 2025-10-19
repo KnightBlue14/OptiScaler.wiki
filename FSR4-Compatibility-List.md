@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **452**  
+> **Working** :muscle: – **453**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -582,6 +582,7 @@ TEMPLATE FOR NEW ENTRIES
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in OptiScaler.ini |   |
 | VLADiK BRUTAL|  ✔️  | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/384d9f3c-c17f-4d85-a79d-b566f5d8deea) |
 | VOID/BREAKER | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/318fdee5-4ca3-4f7b-a234-763698da0ff2) <br>🐧[1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
+| VOIN | ✔️ | | DLSS, XESS | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/9a78ca81-44e5-49dd-8b26-8461403d8e30) [2](https://github.com/user-attachments/assets/c90b93e0-db13-44e3-9fa6-b5d9806b4e29)|
 | Wanted: Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide | ✔️ |  | FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [2](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) [3](https://github.com/user-attachments/assets/fd780d3a-8334-4efd-aba3-5faaa65c95b1) |
 | Watch Dogs: Legion |  ✔️  | ✅ |  DLSS | | [1](https://github.com/user-attachments/assets/461d2267-50f7-4483-919f-cdec2a93865e) <br>🐧[1](https://github.com/user-attachments/assets/2bada1be-2dd3-425b-ad7d-15a05140afaf) |
