@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **453**  
+> **Working** :muscle: – **454**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 19 October 2025_
+> _Last updated – 20 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -221,6 +221,7 @@ TEMPLATE FOR NEW ENTRIES
 | Daydream: Forgotten Sorrow | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c)|
 | Daymare - 1994 Sandcastle | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f1928ce9-0e74-42a1-a47c-9bc2a8ddf391) [2](https://github.com/user-attachments/assets/82765d0f-1195-4b05-b809-a9d1691ab2b8)|
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
+| Dead as Disco (demo)| ✔️ | | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/762a9b8f-0409-4eaf-b692-efbd7a84ca17) [2](https://github.com/user-attachments/assets/2a307487-55e6-41c2-89b1-4c05a27b6e4d) |
 | [Dead Island 2](https://github.com/optiscaler/OptiScaler/wiki/Dead-Island-2) |  ✔️  | |  FSR2  | ✅ | [1](https://github.com/user-attachments/assets/3018f01d-d73d-4206-9169-8fc3179c9b03) |
 | Deadlink | ✔️ | |  DLSS, XeSS | DLSS or XeSS settings must be changed everytime game is loaded for Opti to work | [1](https://github.com/user-attachments/assets/a9284b2f-2f56-4188-973d-7465345f3161)|
 | Dead Rising Deluxe Remaster | ✔️ | | FSR3, XeSS, DLSS | Enable Restore Compute Root Signature to fix DLSS input graphical issues | [1](https://github.com/user-attachments/assets/c580b55c-ceb9-4f9f-81db-7558656c8fa0) |
