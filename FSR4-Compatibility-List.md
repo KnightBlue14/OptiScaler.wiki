@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **455**  
+> **Working** :muscle: – **456**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -168,6 +168,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Avowed](https://github.com/optiscaler/OptiScaler/wiki/Avowed) |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/8fd1e3f0-ede0-4590-8a06-bbe261b0786a) |
 | Baldur’s Gate 3 |  ✔️  | ✅ |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/a4d12eb9-b1d5-4cd0-be19-10ebd10d4e9d) <br>🐧[1](https://github.com/user-attachments/assets/02f349fa-f3ea-450b-80e4-a8605f5cad22) |
 | Ballads of Hongye | ✔️ | | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/5d898149-0ab8-4464-9f4a-52eee5719a33) [2](https://github.com/user-attachments/assets/8d0d638f-8b16-409a-810d-59ebcad5804c)|
+| Ballex 2 : The Hanging Gardens| ✔️ | | DLSS | Unity DX12 game | [1](https://github.com/user-attachments/assets/4e33bcbe-e327-49b6-a3c9-e1f2510afd18)|
 | [Banishers: Ghosts of New Eden](https://github.com/optiscaler/OptiScaler/wiki/Banishers-Ghosts-of-New-Eden) |  ✔️  |  | DLSS, FSR2 | For FSR2 inputs please check [UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks) page | [1](https://github.com/user-attachments/assets/d008abc2-9efe-46aa-9612-c1cf151c6a7d) |
 | Batora : Lost Haven |  ✔️  |  |  DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/e694e6a2-49ab-490b-aadc-e334010d0aab) |
 | Bears in Space | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/94ff3251-b5f6-401e-9cce-c215af92e3d9)|
