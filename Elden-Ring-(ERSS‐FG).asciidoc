@@ -16,8 +16,8 @@
 |DLSS, FSR3.1, XeSS
 
 |**Settings**
-a|`Dxgi = false` for Intel/AMD:
-Spoofing unlocks DLSSG, but not DLSS. Stick to FSR/XeSS upscaling inputs.
+a|* `Dxgi = false` for Intel/AMD:
+* Spoofing unlocks DLSSG, but not DLSS. Stick to FSR/XeSS upscaling inputs.
 
 |**FG-Settings**
 |DLSSG via Streamline -> XeFG
