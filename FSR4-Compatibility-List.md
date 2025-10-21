@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **456**  
+> **Working** :muscle: – **457**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 20 October 2025_
+> _Last updated – 21 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -417,6 +417,7 @@ TEMPLATE FOR NEW ENTRIES
 | Neverness to Everness | ✔️ | | DLSS | Use OptiScaler as `winmm.dll`, requires Fakenvapi | [1](https://github.com/user-attachments/assets/75ef5d3c-addf-40e2-b292-7bc2000667ac) |
 | Nightingale | ✔️ | | DLSS, FSR3.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/22d70a57-bac5-47bf-89f8-106afa67cfad)|
 | [NINJA GAIDEN 2 Black](https://github.com/optiscaler/OptiScaler/wiki/NINJA-GAIDEN-2-Black) | ✔️  |  | DLSS, XeSS  | **Officially supported game**. Played Gamepass version with XeSS: place OptiScaler next to `NINJAGAIDEN2BLACK.exe`, not the `wingdk.exe`. Observed flickering in cutscenes, checking [Non-Linear sRGB Input](#Image-Quality) fixed this. | [1](https://github.com/user-attachments/assets/f7e45723-70a1-4f46-b384-e92e17654ed3) [2](https://github.com/user-attachments/assets/840062a2-1856-42fd-9742-a651c57be5d5) |
+| NINJA GAIDEN 4 | ✔️ |  | DLSS, FSR2 |  | [1](https://github.com/user-attachments/assets/aea2bb4a-7c96-489b-8327-8d5e573635fc) [2](https://github.com/user-attachments/assets/7cfa448a-7b40-4b92-a2ac-ea482d7a5c4a) |
 | [Nioh 2](https://github.com/optiscaler/OptiScaler/wiki/Nioh-2-The-Complete-Edition) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, needs AutoExposure. | [1](https://github.com/user-attachments/assets/6f840a68-6de5-4ee2-919d-22363e50985e) |
 | Nobody Wants To Die | ✔️ | ✅ | DLSS, FSR3, XeSS | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43) [2](https://github.com/user-attachments/assets/73a2d6d4-f68d-445c-b175-29f5b6149d07)  |
 | [No Man’s Sky](https://github.com/optiscaler/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
