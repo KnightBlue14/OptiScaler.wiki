@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **458**  
+> **Working** :muscle: – **459**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -582,6 +582,7 @@ TEMPLATE FOR NEW ENTRIES
 | Until Dawn | ✔️ | | DLSS | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless `Fsr3=false` is set in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
 | Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Valor Mortis (playtest) | ✔️ |  | DLSS, FSR 3.1, XeSS | | [1](https://github.com/user-attachments/assets/e8d71995-2f28-45b4-9901-46b7ee77d187) [2](https://github.com/user-attachments/assets/e9f5cb16-9ee4-43fd-8f0d-dd607d83cc66)|
+| Vampire: The Masquerade - Bloodlines 2 | ✔️ | | DLSS, FSR3.1 |     | [1](https://github.com/user-attachments/assets/b2210118-80d3-4453-8e01-4aeed9dadf3d) [2](https://github.com/user-attachments/assets/6444d5d8-5821-423b-9d66-cd5ba30c7f45) |
 | Vindictus: Defying Fate | ✔️ |  | DLSS | Choosing FSR in game will crash the game (Windows 11) |[1](https://github.com/user-attachments/assets/5c6193db-7c22-4672-b657-5b55008c3787) | 
 | Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in OptiScaler.ini |   |
 | VLADiK BRUTAL|  ✔️  | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/384d9f3c-c17f-4d85-a79d-b566f5d8deea) |
