@@ -363,7 +363,7 @@ TEMPLATE FOR NEW ENTRIES
 | Jurassic World Evolution 2 | ✔️ | |  DLSS | Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
 | Jusant |  ✔️  | |  DLSS  | May requiring [Non-Linear sRGB Input](#Image-Quality) to fix flicker if present | [1](https://github.com/user-attachments/assets/f3b6c41b-f11a-4435-b7b3-1f94c4652f4b) |
 | KARMA: The Dark World | ✔️ | ✅ |  FSR3, DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  🐧[2](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
-| Keeper |  ✔️  | |  DLSS  |  | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
+| [Keeper](https://github.com/optiscaler/OptiScaler/wiki/Keeper) |  ✔️  | |  DLSS, XeSS, FSR3.1  | If you want FSR3.1 inputs, check the [Wiki entry](https://github.com/optiscaler/OptiScaler/wiki/Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
 | Kena: Bridge of Spirits |  ✔️  | ✅ |  DLSS |   |
 | Kiborg | ✔️ | |  DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
 | Kingdom Come: Deliverance II |  ✔️  | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). |
