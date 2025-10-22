@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **459**  
+> **Working** :muscle: – **460**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 21 October 2025_
+> _Last updated – 22 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -469,6 +469,7 @@ TEMPLATE FOR NEW ENTRIES
 | Roadcraft | ✔️ | ✅ | DLSS, FSR3 | **Officially supported game** | [1](https://github.com/user-attachments/assets/a012c78c-faed-4ff0-8fab-d01f7c40a4c2) <br>🐧[1](https://github.com/user-attachments/assets/ed099602-3c75-46d0-8ab9-7b5fb52a5072) |  
 | [RoboCop: Rogue City](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City) |  ✔️  | ✅ | FSR3  |   | [1](https://github.com/user-attachments/assets/0f4f5399-7162-48ee-a86f-eb3582fd76dc) |  
 | [RoboCop: Rogue City – Unfinished Business](https://github.com/optiscaler/OptiScaler/wiki/Robocop-Rogue-City-%E2%80%90-Unfinished-Business) |  ✔️  |  | DLSS, FSR3.1, XeSS | DLSS inputs may flicker on balanced preset, use different inputs if so. Can also enable [Non-Linear sRGB Input](#Image-Quality) instead, but it may introduce ghosting in dark areas. | [1](https://github.com/user-attachments/assets/2bdaaa12-cd13-4478-be46-f220e958adcc) |
+| Robots at Midnight | ✔️ | | DLSS | DLSS is enabled by default | [1](https://github.com/user-attachments/assets/5e37bbde-20e5-4354-a56f-93739fea5f05)|
 | Romancelvania | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter, Dx11 mode has low performance. | [1](https://github.com/user-attachments/assets/edebc6e5-208f-493a-ad40-d50b8e6f602d) |
 | Roundtrip | ✔️ | | DLSS | Unity game (DX12) | [1](https://github.com/user-attachments/assets/e3b504c7-6df3-4e62-af7d-57e5fc0f53db) |
 | Rune Factory: Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
