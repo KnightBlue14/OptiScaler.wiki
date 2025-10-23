@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **460**  
+> **Working** :muscle: – **462**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 22 October 2025_
+> _Last updated – 23 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -237,6 +237,7 @@ TEMPLATE FOR NEW ENTRIES
 | Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
 | Deliver Us Mars | ✔️ | | FSR3, DLSS | Use Dx12 mode, check [FSR3 UE Tweaks](https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) if FSR3 inputs crashing | [1](https://github.com/user-attachments/assets/2d714874-e9eb-430d-83d8-475ac5bf51ef) [2](https://github.com/user-attachments/assets/2eb29dc3-9cee-41f9-a860-7426053e0217)|
 | Deliver Us the Moon | ✔️ | ✅ | DLSS | Use DX12 | [1](https://github.com/user-attachments/assets/cc8f629a-35bf-4c72-b6d8-6a1feb38f581) |
+| Demon Tides | ✔️ | | DLSS | Unity **DX11** (demo) | [1](https://github.com/user-attachments/assets/75dae2ce-608b-4081-88da-c0e5e69fc264) |
 | Desordre | ✔️ | |  DLSS | FSR is not detected | [1](https://github.com/user-attachments/assets/454fbfec-17f5-4b16-88c4-4e025bd7e789)|
 | Destroy All Humans! 2 – Reprobed | ✔️ | |  DLSS | Use Dx12 |
 | Diablo II: Resurrected |  ✔️  | |  DLSS |   | [1](https://github.com/user-attachments/assets/5c9f43a9-4bf3-4022-ac01-52af8854fd2e) |
@@ -558,6 +559,7 @@ TEMPLATE FOR NEW ENTRIES
 | The Outer Worlds Spacer Choice Edition | ✔️ | ✅  | FSR2 |   | 🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Rift | | ✅ | DLSS | (Demo) | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Riftbreaker | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b)|
+| The RPG | ✔️ | | FSR | Unity **DX11**, DLSS/XESS/FSR is shown in one menu option but cannot choose between them so enabled input depends on gpu manufacturer | [1](https://github.com/user-attachments/assets/09b687db-e2de-452a-8b95-c4006c246f06)|
 | The Sinking City Remastered | ✔️ | ✅ | DLSS, FSR |  | [1](https://github.com/user-attachments/assets/26fbacb4-236d-422d-9b81-b383b432209b) [2](https://github.com/user-attachments/assets/11a84923-5bb0-4003-a1bc-1c4a33816784) [3](https://github.com/user-attachments/assets/a2fe9f50-39e2-4aed-ac5e-66729c7e7976) <br>🐧[1](https://github.com/user-attachments/assets/770d05ed-8e55-4cc2-8132-217336391a5e) |
 | The Talos Principle: Reawakened |  ✔️  |  | FSR3, DLSS, XeSS  | **Officially supported game** | [1](https://github.com/user-attachments/assets/c54eba82-05c8-4570-b84d-7b14314be8fc)|
 | [The Talos Principle 2](https://github.com/optiscaler/OptiScaler/wiki/The-Talos-Principle-2) |  ✔️  |  | FSR3, XeSS | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for unlocking DLSS inputs  |
