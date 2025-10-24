@@ -42,6 +42,10 @@ a|
 * https://github.com/user-attachments/assets/fbea815d-1dd0-4311-9aa8-004ff352b19f[Folder screenshot], https://github.com/user-attachments/assets/aed19ee2-4ca8-4a63-9c46-6f5c94188586[Game screenshot 1], https://github.com/user-attachments/assets/0604f795-35f4-4ce3-9203-32382f765506[Game screenshot 2]
 
 ---
+
+* If you intend on using https://www.nexusmods.com/sekiro/mods/6[*Sekiro Mod Engine*], rename the *Ultimate ASI Loader* from **`dinput8.dll`** to **`winmm.dll`**!
+
+---
 * For FPS Unlocker mod, use https://github.com/cathyjf/SekiroFpsUnlockDll[SekiroFpsUnlockDll]
 * Readme and usage - https://github.com/cathyjf-forks/SekiroFpsUnlockAndMore/tree/bd80d2f1fc97be67611ccdc69b94ddc9fe618608?tab=readme-ov-file#usage[link]
 
