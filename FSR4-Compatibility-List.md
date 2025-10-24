@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **463**  
+> **Working** :muscle: – **465**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -557,7 +557,8 @@ TEMPLATE FOR NEW ENTRIES
 | [The Medium](The-Medium) | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | [The Midnight Walk](https://github.com/optiscaler/OptiScaler/wiki/The-Midnight-Walk) |  ✔️  |  | DLSS, FSR3.1 | Requires checking the [Wiki entry](https://github.com/optiscaler/OptiScaler/wiki/The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51) [2](https://github.com/user-attachments/assets/65b3f21a-8daf-4e91-8d58-06967764bada) [3](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
-| The Outer Worlds Spacer Choice Edition | ✔️ | ✅  | FSR2 |   | 🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
+| The Outer Worlds Spacer Choice Edition | ✔️ | ✅ | FSR2 |   | 🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
+| The Outer Worlds 2 | ✔️ |  | DLSS, XeSS, FSR3.1 |   | [1](https://github.com/user-attachments/assets/81a66e84-f590-4fc8-8c55-0234631a2869) [2](https://github.com/user-attachments/assets/b4db3010-3d49-40c3-8649-052a5192e79e) [3](https://github.com/user-attachments/assets/c9f801b3-b4ee-466b-b54c-531a4a4475ff) |
 | The Rift | | ✅ | DLSS | (Demo) | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Riftbreaker | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b)|
 | The RPG | ✔️ | | FSR | Unity **DX11**, DLSS/XESS/FSR is shown in one menu option but cannot choose between them so enabled input depends on gpu manufacturer | [1](https://github.com/user-attachments/assets/09b687db-e2de-452a-8b95-c4006c246f06)|
@@ -573,6 +574,7 @@ TEMPLATE FOR NEW ENTRIES
 | Togges | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1301e2c9-20cd-459d-9a47-b5ac4b1d2dd9)|
 | Tokyo Xtreme Racer | ✔️ | | DLSS | [1](https://github.com/user-attachments/assets/bfceebae-1de8-49f1-ae70-8a593a7be6db) |
 | [Tony Hawk's Pro Skater 3 + 4](https://github.com/optiscaler/OptiScaler/wiki/Tony-Hawk's-Pro-Skater-3-4)  | ✔️ |  | DLSS  | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11)  |  [1](https://github.com/user-attachments/assets/bf564780-a5d7-4983-af71-107aae6cb8fc) |
+| Tormented Souls 2 | ✔️ |  | DLSS | DX11 game - check [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11), or use `-dx12` as launch command | [1](https://github.com/user-attachments/assets/3c4fc234-e288-4eae-bda4-2ece56200b13) |
 | Trail Out |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/98dcea97-626e-427a-8038-f6aba37fcf46) |
 | Trepang2 | ✔️ |  | DLSS | Recommended to use `-dx12` as launch command to force Dx12. Game tends to reset the preset to „Performance“ every time it is launched, despite of the preset specified in video settings (can be checked in Opti overlay). In this case, it is sufficient to switch the preset back and forth. | [1](https://github.com/user-attachments/assets/40c5cec5-3726-4030-b9e4-f5add2e4276e) [2](https://github.com/user-attachments/assets/ea913ae0-91c7-4b74-bad2-880924791c5c) |
 | Trine 5 | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. NO IN-GAME OPTION FOR DLSS, just from INI. **NEEDS SETTING FIRST**: Open %APPDATA%\Trine5\ -> options.txt -> "setOption(rendererModule, "DlssMode", x)" -> where X to be set from: 0 to 4 = Performance, Balanced, Quality, Ultra Performance, Ultra Quality | [1](https://github.com/user-attachments/assets/27cb8786-000c-464e-8a08-ca2c98e60751) |
