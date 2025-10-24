@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [**In-Game Menu**](#in-game-menu)  
+* [**Steam Input and Overlays Disabled**](#steam-input-and-overlays-disabled)  
 * [**Resource Barriers**](#resource-barriers)  
 * [**Exposure Texture**](#exposure-texture)  
 * [**XeSS issues**](#xess-issues)  
@@ -15,7 +16,7 @@
 ---
 
 ## In-Game Menu
-* If you are using RTSS (MSI Afterburner, CapFrameX), please try enabling this setting in Setup/Settings and/or try updating RTSS if not working.
+* If you are using RTSS (MSI Afterburner, CapFrameX), please **enable Use MS Detours API hooking** in RTSS Setup/Settings (and try updating RTSS also if possible).
 
 ![image](https://github.com/optiscaler/OptiScaler/assets/35529761/8afb24ac-662a-40ae-a97c-837369e03fc7)
 
@@ -24,6 +25,11 @@
 > * For some games (e.g. Dying Light 2), **mouse doesn't work in the overlay**, so **keyboard navigation** is required - Arrow keys, Tab and Space
 > * Sometimes pressing **Esc** to pause the game unlocks the mouse input in the overlay  
   
+## Steam Input and Overlays Disabled
+> [!NOTE]
+> **IMPORTANT NOTES**
+> * Due to compatibility issues, Optiscaler automatically disables overlays when OptiFG is enabled (Steam, RTSS, Ubisoft, EA App, Overwolf).  
+> * _This seems to include **Steam Input**, which gets blocked too which can mess with controller layouts. If you're having **issues with your controller**, try setting `DisableOverlays=false` in `Optiscaler.ini`._  
 
 ## Resource Barriers
 * The Unreal Engine DLSS plugin is known to send DLSS resources in the wrong state.  
