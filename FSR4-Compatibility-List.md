@@ -600,7 +600,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Way of the Hunter](https://github.com/optiscaler/OptiScaler/wiki/Way-of-the-Hunter) |  ✔️  |  | DLSS, FSR2 | Run in DX12 (even FSR2 works), but FSR2 inputs crash the game in DX11 - `EnableFsr2Inputs=false`, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/c07c4966-0dd8-451c-a840-cdc1fcb09a46) |
 | Wayfinder |  ✔️  |  |  DLSS | | [1](https://github.com/user-attachments/assets/2f65e484-dccc-481f-9311-e0810984342e) |
 | Welcome to ParadiZe | ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
-| [Wild Hearts](https://github.com/optiscaler/OptiScaler/wiki/Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux with WIP FSR4 support as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
+| [Wild Hearts](https://github.com/optiscaler/OptiScaler/wiki/Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | Witchfire |  ✔️  |  | DLSS |   |   |
 | Wo Long: Fallen Dynasty | ✔️ | ✅ | DLSS, XeSS  | | [1](https://github.com/user-attachments/assets/3ea4f2fa-04e8-41f8-8e9e-9629f3017298) <br>🐧[1](https://github.com/user-attachments/assets/de32bf22-4af1-4645-a281-d64979b09051) | 
 | Wolfenstein: Youngblood |  ❌  |  | DLSS | Vulkan – Optiscaler Nvidia GPU spoofing can’t expose ray tracing option on AMD/Intel – game uses early draft Nvidia Vulkan RT extensions |  |
