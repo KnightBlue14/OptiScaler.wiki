@@ -259,7 +259,7 @@ TEMPLATE FOR NEW ENTRIES
 | Echoes of Yi: Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) [2](https://github.com/user-attachments/assets/4ff9edfb-6c1b-449e-b3dd-72d1bcd6629d) |
 | Edge of Eternity | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c0059e05-f134-46af-8b85-aa00234ca702)|
-| [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✔️ | | FSR3 | Use ERSS-FG mod as basis for Upscaling and FG  | [1](https://github.com/user-attachments/assets/deaab6a1-376f-4655-af10-9a111e3afd4e) |
+| [Elden Ring](Elden-Ring-(ERSS‐FG)) | ✔️ | | FSR3 | Use ERSS-FG mod as basis for Upscaling and FG. Seems to look best with [Non-Linear PQ Input](#Image-Quality)  | [1](https://github.com/user-attachments/assets/deaab6a1-376f-4655-af10-9a111e3afd4e) |
 | Empire of the Ants|  ✔️  | |   DLSS |  Copy files into<br>`.\Empire of the Ants\Empire\Binaries\Win64\` |[1](https://github.com/user-attachments/assets/9204d23d-c9a1-4b1a-a9f7-53d4350f08e9)|
 | Empyreal | ✔️ | | FSR3, XeSS | | [1](https://github.com/user-attachments/assets/2ded9213-b865-484b-b7f2-7df797f2991f)|
 | Enshrouded  |  ❌  | |  DLSS  | Vulkan, shimmering grass and fog. |
