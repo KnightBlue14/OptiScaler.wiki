@@ -1,29 +1,33 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.0-pre71
+|v0.7.0-pre71, 0.9-pre5
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|Windows 10
+|Win 10/11
 
 |**GPU**
-|AMD
+|AMD, RX 9070XT
 
 |**Settings**
-a| Need to set `Dxgi=false` under `[Spoofing]`
+a| Set `Dxgi=false` under `[Spoofing]`
 
 |**FG-Settings**
 |-
 
 |**Known Issues**
-|-
+a|
+* Game suffers from wrong mipmap bias when using upscalers, textures are blurry - use the MipMap Bias override and the calculator in Opti overlay for setting values
+* Might also require setting Anisotropic Filtering to 16x (available also in the overlay)
 
 |**Notes**
-|-
+a|
+* AL2 (probably XeLL too) can be used with Fakenvapi and Reflex Force Enabled option
+* DLSS inputs are exposed without the need for spoofing - say No to DLSS inputs when asked, or set `Dxgi=false` under `[Spoofing]` in OptiScaler.ini
 
 |**Reported By**
-|BayuPratama
+|BayuPratama, TheRazerMD
 |=== 
