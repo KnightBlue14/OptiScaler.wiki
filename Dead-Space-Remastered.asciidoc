@@ -12,6 +12,9 @@
 |**GPU**
 |AMD, RX 9070XT
 
+|**Inputs**
+|DLSS, FSR2
+
 |**Settings**
 a| Set `Dxgi=false` under `[Spoofing]`
 
