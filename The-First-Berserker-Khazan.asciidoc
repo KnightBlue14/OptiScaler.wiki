@@ -21,6 +21,7 @@
 |**FG-Settings**
 a|* DLSSG Streamline -> XeFG
 * Native coupled FSR 3.1 FG, replace upscaler if needed
+* FSR 3.1 FG -> XeFG works too, but XeLL doesn't work. Not recommended
 
 |**Known Issues**
 |-
