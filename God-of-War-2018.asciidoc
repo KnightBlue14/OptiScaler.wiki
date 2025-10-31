@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre4/5
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, FSR2 (not supported)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* Spoofing seems to have a big performance overhead - disable spoofing with `Dxgi=false` in OptiScaler.ini (or No to DLSS inputs)
+
+|**Notes**
+a|
+* Requires Fakenvapi for DLSS inputs, but no spoofing is required to access DLSS inputs - `Dxgi=false` in OptiScaler.ini (or No to DLSS inputs)
+
+|**Reported By**
+|TheRazerMD
+|=== 
