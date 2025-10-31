@@ -23,6 +23,7 @@ a| Set `Dxgi=false` under `[Spoofing]`
 
 |**Known Issues**
 a|
+* Disable *Motion Blur* to fix ghosting around Isaac’s head.  
 * *Game suffers from wrong Mipmap LOD Bias when using upscalers, textures are blurry* - use the MipMap Bias override with the `+Calculate Mipmap Bias+` option in Opti overlay for setting values, along with `+MB Fixed Override+` (might also require `+MB Override All Textures+` if not applying properly) -  https://github.com/user-attachments/assets/45a3d63c-45f7-49e9-9654-45a5321db4ee[example for Quality preset]  
 * *XeFG* requires setting `+OverrideVsync=true+` in *OptiScaler.ini* (and *Vsync Off* under V-Sync Settings in Opti Overlay if you want to go over your monitor's Vsync FPS cap)
 
