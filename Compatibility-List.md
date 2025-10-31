@@ -46,7 +46,7 @@
 
 ## D
 [Dead Island 2](Dead-Island-2)  
-[Dead Space Remastered](Dead-Space-Remastered)  
+[Dead Space (2023)](Dead-Space-Remake)  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
 [Diablo 4](Diablo-4)  
 [Directorate Novitiate](Directorate-Novitiate)   
