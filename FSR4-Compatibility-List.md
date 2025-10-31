@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **466**  
+> **Working** :muscle: – **467**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 30 October 2025_
+> _Last updated – 31 October 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -425,6 +425,7 @@ TEMPLATE FOR NEW ENTRIES
 | Nobody Wants To Die | ✔️ | ✅ | DLSS, FSR3, XeSS | OptiFG works with both DLSS and FSR, HUDFix 1(?) is enough for UI. | [1](https://github.com/user-attachments/assets/c31e3cbf-dba8-4ed0-b4cc-3372f2793f43) [2](https://github.com/user-attachments/assets/73a2d6d4-f68d-445c-b175-29f5b6149d07)  |
 | [No Man’s Sky](https://github.com/optiscaler/OptiScaler/wiki/No-Man's-Sky) |  ❌  | |    | Vulkan |
 | No Rest For The Wicked | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) <br>🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
+| NORSE : Oath of Blood | ✔️ | | DLSS, FSR3.1, XeSS | demo | [1](https://github.com/user-attachments/assets/25569cdb-6b36-416b-97d6-4be3b4c5fde3) [2](https://github.com/user-attachments/assets/1c3c0616-6eff-4ef1-97ab-b4e7b1ba5b67)|
 | Observer: System Redux | ✔️ |  | DLSS  | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
 | Oddsparks: An Automation Adventure | ✔️ | | DLSS | Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b)|
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
