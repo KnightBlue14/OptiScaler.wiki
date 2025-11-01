@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **468**  
+> **Working** :muscle: – **471**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -517,6 +517,7 @@ TEMPLATE FOR NEW ENTRIES
 | Starfield |  ✔️  | ✅ | DLSS  | | [1](https://github.com/user-attachments/assets/cb33af99-56a6-4c18-991a-ed5a6ff3564d) <br>🐧[1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | Star Overdrive | ✔️ | ✅ | FSR3,DLSS | | [1](https://github.com/user-attachments/assets/fdb8ef53-7277-4ac2-b634-749d8b4483cd) <br>🐧[1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
 | [Star Wars Jedi: Survivor](https://github.com/optiscaler/OptiScaler/wiki/STAR-WARS-Jedi-Survivor) | ✔️  | ✅ | DLSS | Run in Fullscreen Windowed mode. May need to restart the game for DLSS toggle to function. | [1](https://github.com/user-attachments/assets/b5224b76-a86e-493f-8504-cf51a47fa3b3) <br>🐧[1](https://github.com/user-attachments/assets/ea7e8b65-be85-4323-b284-2a19adce66aa)|
+| [S.T.A.L.K.E.R. Enhanced Editions](STALKER-Enhanced-Editions) |  ✔️ <br> ✔️ <br> ✔️  |  | FSR3.1  | **Officially supported games**. Check [compatlist entry](STALKER-Enhanced-Editions) to make Opti menu work. | [1](https://github.com/user-attachments/assets/2c9d6688-82ad-4296-ba01-1d2aaa355fa7) |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl |  ✔️  |  | FSR, DLSS  | **Officially supported game**. Also works for GamePass version with `dxgi.dll`. | [1](https://github.com/user-attachments/assets/51e2dc72-eb52-438d-8667-8c0ccc0f7345) [2](https://github.com/user-attachments/assets/1389534d-ceb1-44ab-9ccd-5cd98ec9629d) |
 | [Star Wars Outlaws](https://github.com/optiscaler/OptiScaler/wiki/Star-Wars-Outlaws) |  ✔️  | ✅ |  | **Officially supported game** (Whitelist not supported in the not updated demo due to FSR3.0 still). | 🐧[1](https://github.com/user-attachments/assets/f880beca-ea9a-40b7-8c62-c85636c6ce15) |
 | Stay in the Light | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/340d12d0-d5f9-40fc-a938-4b48486a7cb0)|
