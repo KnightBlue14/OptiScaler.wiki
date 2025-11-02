@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **471**  
+> **Working** :muscle: – **472**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 01 November 2025_
+> _Last updated – 02 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -179,6 +179,7 @@ TEMPLATE FOR NEW ENTRIES
 | Blacktail |  ✔️  |  | DLSS | Run Dx12 version, use [Fakenvapi](Fakenvapi), also requires a copy of `nvngx_dlss.dll` in<br>`.\BLACKTAIL\BLACKTAIL\Binaries\Win64`. | [1](https://github.com/user-attachments/assets/a3b0aee1-374d-4096-ad55-f0c10e8b7ca1) |
 | Blades of Fire |  ✔️  |  | DLSS | **Officially supported game**. Use keyboard to navigate through Opti overlay, mouse doesn’t work. | [1](https://github.com/user-attachments/assets/b34f676a-b32b-40eb-8fb3-de8d148f258c) |
 | Bleak Faith: Forsaken |  ✔️  |  | DLSS  | Launch game with `-dx12` parameter  | [1](https://github.com/user-attachments/assets/84936a42-aa0a-4c32-a5df-f63a904b59fb) |
+| Bleak Haven | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/1dcbf9f2-aca1-4c3e-b385-fd9fa4a1787f) [2](https://github.com/user-attachments/assets/034bc511-025a-4d44-bd1a-957c60fa519b)|
 | Blind Fate: Edo no Yami | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/02207259-81f7-416a-8004-b89d8ce63a39)|
 | Bloodhound | ✔️ | | DLSS, FSR3 | Create a shortcut with `-dx12` launch parameter |[1](https://github.com/user-attachments/assets/93a83d27-5fb3-4563-a6f6-10c9a149bda1)|
 | Blue Protocol: Star Resonance | ✔️ | | DLSS | **Unity Dx11 game**, use FSR3.X/4 w/Dx12. Shader compilation crashes if FSR4 selected. Compile shaders first, then change upscaler. | [1](https://github.com/user-attachments/assets/89e75bb2-5416-4ff3-92cb-d5f9a867ed86) [2](https://github.com/user-attachments/assets/b9ca8e77-74c0-4333-baf3-d3b0564e4470) |
