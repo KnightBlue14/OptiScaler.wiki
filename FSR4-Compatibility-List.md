@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **474**  
+> **Working** :muscle: – **475**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -275,6 +275,7 @@ TEMPLATE FOR NEW ENTRIES
 | Escape Simulator 2 | ✔️ | ✅ | DLSS | (Demo) forced Ultra Performance preset. Needs scale override, DLSS option is found in the dynamic resolution setting. | [1](https://github.com/user-attachments/assets/66116ee9-e432-4724-8843-45794e74bc21) <br>🐧[1](https://github.com/user-attachments/assets/ef7c2346-0d00-4d5c-9d20-116dcb5c181c) |
 | Eternal Strands |  ✔️  | |   DLSS, FSR, XeSS  |   | [1](https://github.com/user-attachments/assets/e0e90471-97d1-46cc-b076-b4446f9cbda6)|
 | Everspace 2 | ✔️ | |  DLSS, FSR3.1, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/8daeed33-599e-4cc9-aee9-446a73d5ed27) |
+| Everwind | ✔️ | | DLSS, XESS | demo | [1](https://github.com/user-attachments/assets/cb7d0dcd-37a7-42f4-aa4e-b956f87e75c0)|
 | Evil West |  ✔️  | |   DLSS  | Run game with `-dx12` launch option, Dx11 mode has low performance and severe shimmer. | [1](https://github.com/user-attachments/assets/54ab14aa-52fa-4f07-bf80-b611ff67e09d) |
 | EVOTINCTION | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/25ba74ff-6870-4e00-884f-65e570f6d6ea) |
 | F1 2020 | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/95f17dc5-fd23-4f1c-a85d-d8c95ee01b7f) |
