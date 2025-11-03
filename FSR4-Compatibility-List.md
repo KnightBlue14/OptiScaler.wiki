@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **472**  
+> **Working** :muscle: – **473**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 02 November 2025_
+> _Last updated – 03 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -427,8 +427,9 @@ TEMPLATE FOR NEW ENTRIES
 | [No Man’s Sky](No-Man's-Sky) |  ❌  | |    | Vulkan |
 | No Rest For The Wicked | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/dd0b99ca-9b03-4625-aeaf-7704b119b8ae) <br>🐧[1](https://github.com/user-attachments/assets/5d9a821c-1337-440e-93b4-f21b32823f7c) |
 | NORSE : Oath of Blood | ✔️ | | DLSS, FSR3.1, XeSS | demo | [1](https://github.com/user-attachments/assets/25569cdb-6b36-416b-97d6-4be3b4c5fde3) [2](https://github.com/user-attachments/assets/1c3c0616-6eff-4ef1-97ab-b4e7b1ba5b67)|
-| Observer: System Redux | ✔️ |  | DLSS  | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
+| Observer: System Redux | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
 | Oddsparks: An Automation Adventure | ✔️ | | DLSS | Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b)|
+| Of Ash and Steel Demo | ✔️ |  | DLSS | FSR2.1 inputs crash, requires setting `EnableFsr2Inputs = false` in OptiScaler.ini, also DX11 game - requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/6a9173aa-7dec-473b-9c49-0e28d6a05f13)|
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
 | Orbit.Industries | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
