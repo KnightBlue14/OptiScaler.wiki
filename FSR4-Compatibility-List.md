@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **473**  
+> **Working** :muscle: – **474**  
 > **Not working** :skull: – **12**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -573,6 +573,7 @@ TEMPLATE FOR NEW ENTRIES
 | [The Talos Principle 2](The-Talos-Principle-2) |  ✔️  |  | FSR3, XeSS | Use [OptiPatcher](https://github.com/optiscaler/OptiPatcher) for unlocking DLSS inputs  |
 | [The Thaumaturge](The-Thaumaturge) | ✔️ |  | DLSS, XeSS, FSR3 | FSR3 inputs require [FSR3 UE Tweaks](Unreal-Engine-Tweaks#when-using-fsr3-inputs-and-the-game-is-crashing) to stop crashing. Requires [Non-Linear or sRGB Input](#Image-Quality) to fix flickering screen during dialogue. | [1](https://github.com/user-attachments/assets/19cdd10a-25d0-436d-8bfd-58420591fd33) [2](https://github.com/user-attachments/assets/2da3fdf6-e1b7-445a-8c1c-670d8b526b3f) [3](https://github.com/user-attachments/assets/c003923c-6f20-4f4a-a5d9-9221e2528934) [4](https://github.com/user-attachments/assets/63755dcf-3ffc-46b4-9542-2e11808bf132) |
 | [The Witcher 3: Wild Hunt](The-Witcher-3-Wild-Hunt) |  ✔️  | ✅ | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/fdda1efd-5f81-4551-9df0-b215175cb91c) [2](https://github.com/user-attachments/assets/dde66cbf-a54f-46d0-9a78-05908dfe7803) <br>🐧[1](https://github.com/user-attachments/assets/743500cd-3b92-4d3d-be8d-79415d53cf78) |
+| Thief's Shelter | ✔️ | | DLSS | Unity  ** DX11** game | [1](https://github.com/user-attachments/assets/6e1bb9c0-605c-4b9b-a4f0-5bfb8d78327c)|
 | Time Breaker | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/802739e0-a700-4c9f-9eef-5e9555c151bc)|
 | [Tiny Tina’s Wonderlands](Tiny-Tinas-Wonderlands) | ✔️ | ✅ | FSR2  |   |  🐧[1](https://github.com/user-attachments/assets/b4d40542-00b7-4542-a0ec-a5bfc5c65104) |
 | Titan Station | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/c25a8c87-ad7b-4c46-b9b9-13d921b8844e)|
