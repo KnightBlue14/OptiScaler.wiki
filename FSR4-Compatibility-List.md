@@ -452,7 +452,7 @@ TEMPLATE FOR NEW ENTRIES
 | POOLS | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | [Prey 2017 Luma](Prey-Luma-Remastered-mod) | ✔️  | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
 | Project Borealis: Prologue |  ✔️  |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
-| Promise Mascot Agency | ✔️ | | DLSS, XeSS | | [Promise Mascot Agency](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b)|
+| Promise Mascot Agency | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b)|
 | Psycho Fear | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
