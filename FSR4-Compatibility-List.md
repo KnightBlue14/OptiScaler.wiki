@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **475**  
-> **Not working** :skull: – **12**  
+> **Working** :muscle: – **477**  
+> **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 03 November 2025_
+> _Last updated – 05 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -406,7 +406,7 @@ TEMPLATE FOR NEW ENTRIES
 | Menace |  ✔️  |   |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/f560e5a0-70c3-456f-90d0-20bc3ba29c86) |  
 | METAL EDEN |  ✔️  |  | DLSS, FSR, XeSS |  FSR3.1 inputs require `Engine.ini` commands from [Wiki link](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) [3](https://github.com/user-attachments/assets/c5e46ea3-77b0-4c5c-b879-8e5d58ec5951)|  
 | [Metal Gear Solid Delta: Snake Eater](Metal-Gear-Solid-%CE%94-Snake-Eater) |  ✔️  |  | DLSS | Be aware that the DLSS presets Quality (75%) and Balanced (67%) use higher internal resolutions than expected. Check OptiPatcher to see how to force FG, albeit it might not be implemented yet with reason, as it crashes at certain scenes. | [1](https://github.com/user-attachments/assets/f4c218e6-74f9-448e-8db8-2f9040e538ec) |
-| [Metro Exodus: Enhanced Edition](Metro-Exodus-Enhanced-Edition) |  ❌  |  | DLSS  | On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard. | [1](https://private-user-images.githubusercontent.com/29551044/490954939-ec28835c-4dc3-4462-9e93-246ca2321a5f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTgxOTA0NjYsIm5iZiI6MTc1ODE5MDE2NiwicGF0aCI6Ii8yOTU1MTA0NC80OTA5NTQ5MzktZWMyODgzNWMtNGRjMy00NDYyLTllOTMtMjQ2Y2EyMzIxYTVmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA5MTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwOTE4VDEwMDkyNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkY2YxODY4OWZkNDAzNDk5M2U3ZTczZjU5MGFjYjhmNGE4ZGVhM2M4MzRkMzExNDZjNDZhODAwNjVmMDQwY2UmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.c0yDbjDyW5VR5pRaB-mqZZJMucuTttFdxkSFRvFc0lI) |
+| [Metro Exodus: Enhanced Edition](Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | ~~On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard.~~ **Tested and confirmed fixed now on AMD 25.10.2 driver**, check the Compatibility Entry for more info | [1](https://github.com/user-attachments/assets/39b319ea-ed5a-440d-baf9-b01f549cb3f1) [2](https://github.com/user-attachments/assets/893c0d1c-329d-4733-aca8-15abc02475fe) |
 | [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020) |  ✔️  |   | DLSS  |  Works with Windows 11, crashes with Windows 10 even with [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). |
 | [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024) |  ✔️  |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | MindsEye |  ✔️  |  | FSR, DLSS, XeSS |  **Officially supported game**. ATM ships an unsigned `ffx.dll` which breaks FSR4 driver toggle – replace with Prebuilt Signed one. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) [2](https://github.com/user-attachments/assets/d41edbb9-6807-48ce-9937-a81a0ddcc36f) |
