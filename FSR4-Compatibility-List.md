@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **478**  
+> **Working** :muscle: – **479**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -407,7 +407,7 @@ TEMPLATE FOR NEW ENTRIES
 | Menace |  ✔️  |   |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/f560e5a0-70c3-456f-90d0-20bc3ba29c86) |  
 | METAL EDEN |  ✔️  |  | DLSS, FSR, XeSS |  FSR3.1 inputs require `Engine.ini` commands from [Wiki link](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) | [1](https://github.com/user-attachments/assets/9fb00197-1aba-4b7f-825e-2cbac4c38b1e) [2](https://github.com/user-attachments/assets/8739fd12-fb82-47d9-87f7-adc9b825a2b6) [3](https://github.com/user-attachments/assets/c5e46ea3-77b0-4c5c-b879-8e5d58ec5951)|  
 | [Metal Gear Solid Delta: Snake Eater](Metal-Gear-Solid-%CE%94-Snake-Eater) |  ✔️  |  | DLSS | Be aware that the DLSS presets Quality (75%) and Balanced (67%) use higher internal resolutions than expected. Check OptiPatcher to see how to force FG, albeit it might not be implemented yet with reason, as it crashes at certain scenes. | [1](https://github.com/user-attachments/assets/f4c218e6-74f9-448e-8db8-2f9040e538ec) |
-| [Metro Exodus: Enhanced Edition](Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | ~~On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard.~~ **Tested and confirmed fixed now on AMD 25.10.2 driver**, check the Compatibility Entry for more info | [1](https://github.com/user-attachments/assets/39b319ea-ed5a-440d-baf9-b01f549cb3f1) [2](https://github.com/user-attachments/assets/893c0d1c-329d-4733-aca8-15abc02475fe) |
+| [Metro Exodus: Enhanced Edition](Metro-Exodus-Enhanced-Edition) |  ✔️  |  | DLSS  | ~~On-screen corruption with all presets but best with Balanced/Ultra Performance, recommended to use FSR 4.0.0, as 4.0.1 is worse in that regard.~~ **Tested and confirmed fixed now on AMD 25.10.2 driver**, check the Compatibility Entry for more info | [1](https://github.com/user-attachments/assets/39b319ea-ed5a-440d-baf9-b01f549cb3f1) [2](https://github.com/user-attachments/assets/893c0d1c-329d-4733-aca8-15abc02475fe) [3](https://github.com/user-attachments/assets/caaf69a3-8cc7-439d-afc5-13e8b2fe23f6)|
 | [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020) |  ✔️  |   | DLSS  |  Works with Windows 11, crashes with Windows 10 even with [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). |
 | [Microsoft Flight Simulator 2024](Microsoft-Flight-Simulator-2024) |  ✔️  |  | DLSS |  Tested with Windows 11 | [1](https://github.com/user-attachments/assets/0b87c97a-a21a-4b3f-b5ed-c6d618d6b02c) |
 | MindsEye |  ✔️  |  | FSR, DLSS, XeSS |  **Officially supported game**. ATM ships an unsigned `ffx.dll` which breaks FSR4 driver toggle – replace with Prebuilt Signed one. | [1](https://github.com/user-attachments/assets/c2704807-c540-4321-a83f-59c99e9d282b) [2](https://github.com/user-attachments/assets/d41edbb9-6807-48ce-9937-a81a0ddcc36f) |
@@ -452,6 +452,7 @@ TEMPLATE FOR NEW ENTRIES
 | POOLS | ✔️ | | DLSS | **Dx11 Game**, Use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/c76d4c88-7ec8-4100-86e7-fc046176911a) |
 | [Prey 2017 Luma](Prey-Luma-Remastered-mod) | ✔️  | | DLSS | Requires Prey Luma Remastered mod and carefully reading the [compatibility entry](Prey-Luma-Remastered-mod) | [1](https://github.com/user-attachments/assets/b23c6598-44bd-4810-862d-424c73694e5b)|
 | Project Borealis: Prologue |  ✔️  |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/56f0f846-8b06-4ef3-874a-ce85f7ecc4d6) |
+| Promise Mascot Agency | ✔️ | | DLSS, XeSS | | [Promise Mascot Agency](https://github.com/user-attachments/assets/a24beb33-5887-4742-973d-a361cce2ea2b)|
 | Psycho Fear | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker | [1](https://github.com/user-attachments/assets/a4c50666-d12c-4bd7-80f5-9f04f6bc3784) |
 | Pumpkin Jack |  ✔️  |  | DLSS |   | [1](https://github.com/user-attachments/assets/e5bd1376-feac-4bea-b9da-165794efeaad) |
 | Q.U.B.E. 10th Anniversary | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4e467b99-7e4e-4f1d-8958-dc48196ceb80) |
