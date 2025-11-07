@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9.0-pre5
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11
+
+|**GPU**
+|AMD
+
+|**Inputs**
+|DLSS, FSR2, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+a|* DLSSG Streamline -> XeFG/FSRFG
+* `ForceBorderless = true` required for XeFG, run game in **Fullscreen** mode
+
+|**Known Issues**
+a|* In-game borderless setting isn't working properly for XeFG, workaround in the above section
+
+|**Notes**
+a|
+
+|**Reported By**
+|san9
+|=== 
