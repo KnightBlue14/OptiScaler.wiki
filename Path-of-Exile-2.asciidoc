@@ -1,6 +1,39 @@
 [cols="1,1"]
 |===
 |**Version**
+|0.9
+
+|**Filename**
+|dxgi.dll
+
+|**OS**
+|Linux
+
+|**GPU**
+|RX9070XT
+
+|**Inputs**
+|DLSS
+
+|**Settings**
+|Disable dynamic resolution for XeFG; doesn't apply to FSRFG
+
+|**FG-Settings**
+|OptiFG; Hudfix limit of 2
+
+|**Known Issues**
+|Dynamic resolution crashes with XeFG as XeFG doesn't support it
+
+|**Notes**
+|Game with streamline DLSS and Reflex so sl spoofing is enough. Weird to see it lacking DLSSG support.
+
+|**Reported By**
+|FakeMichau
+|=== 
+
+[cols="1,1"]
+|===
+|**Version**
 |0.7
 
 |**Filename**
