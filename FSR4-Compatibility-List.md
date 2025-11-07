@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **479**  
+> **Working** :muscle: – **480**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 05 November 2025_
+> _Last updated – 07 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -415,6 +415,7 @@ TEMPLATE FOR NEW ENTRIES
 | Monster Hunter Rise |  ✔️  |  | DLSS | Requires [Fakenvapi](Fakenvapi). Also delete `config.ini` if dlss in disabled when game is launched.| [1](https://github.com/user-attachments/assets/95e0eb92-6f3a-44eb-8e0b-ec464bb10344)|
 | [Monster Hunter Wilds](Monster-Hunter-Wilds) | ✔️ | ✅ | DLSS, FSR, XeSS | **Officially supported game**. Requires REFramework, set `Dxgi=false` in the OptiScaler.ini to avoid crashes. | |
 | Moroi | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/73ec4125-41be-4b7d-9bb1-246c9c499b9d)|
+| Mortal Kombat 1 | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/fd6e12e8-98aa-4e32-a447-6c9cf07f0255) |
 | Mortal Shell |  ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/05f80568-4d9f-40d8-a527-ec56373b63d6) [2](https://github.com/user-attachments/assets/93d17df9-8892-4976-b0c2-da0604e12cc4) |   
 | Mount & Blade II Bannerlord |  ✔️  |   |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/aebbc2cf-a601-4aaa-b97b-60ecf5d4978d)  [2](https://github.com/user-attachments/assets/f8d6154b-f5dc-4971-8660-26cd481fcc39) |  
 | MYST | ✔️ |  | DLSS | Only DLSS inputs work | [1](https://github.com/user-attachments/assets/6ef365b0-7a08-4615-a278-3190dc618522) [2](https://github.com/user-attachments/assets/81d0be54-3ac8-49c8-a41f-eed8672059f7)|
