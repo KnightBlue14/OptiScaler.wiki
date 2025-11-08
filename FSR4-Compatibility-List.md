@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **484**  
+> **Working** :muscle: – **485**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -490,6 +490,7 @@ TEMPLATE FOR NEW ENTRIES
 | Rune Factory: Guardians of Azuma | ✔️ | | DLSS | `EnableFsr3Inputs=false` must be set in OptiScaler.ini to prevent a crash during startup. | [1](https://github.com/user-attachments/assets/ac38a779-bfd0-4505-b874-329010af8c54)
 | Runescape: Dragonwilds | ✔️ | | DLSS, FSR3.1 | Early Access game - online co-op or offline singleplayer  | [1](https://github.com/user-attachments/assets/ddd88bf9-298c-4217-94e2-0c5b9b463f16) [2](https://github.com/user-attachments/assets/23fa56d6-bd9e-498d-8864-e5b0f5b2127c)|
 | Sackboy: A Big Adventure | ✔️ | ✅ |  DLSS |  | [1](https://github.com/user-attachments/assets/d0cb23bd-9d29-4cfc-86d9-f24509891106) [2](https://github.com/user-attachments/assets/f02d48fc-97d0-442b-97b6-6b618c40cabb) |
+| Sagas of Lumin | ✔️ | | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/93b4fe3e-954f-4233-a490-5281ca4335c6) [2](https://github.com/user-attachments/assets/9b0e845a-de03-4cba-ac84-da6359131766) |
 | Saints Row | ✔️ |  | FSR2 | Use Dx12, need to enable [Non-Linear sRGB Input](#Image-Quality). Works but not worth it because of bad image quality (ghosting). | [1](https://github.com/user-attachments/assets/5857a5e6-dc47-4bf8-9135-0256738295df) |  
 | Sands of Aura | ✔️ | | DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/edafadf5-f805-4b46-9975-d5e299c35ae7) |
 | Satisfactory | ✔️ | ✅ | FSR3, DLSS, XeSS | Use Dx12 and install to `Satisfactory/Engine/Binaries/Win64` rather than `Satisfactory/FactoryGame/Binaries/Win64`. | [1](https://github.com/user-attachments/assets/1052fc10-54fa-4106-a897-4eafb94070ad) [2](https://github.com/user-attachments/assets/658e63cf-85ab-4274-94fb-d94426324f40) <br>🐧[1](https://github.com/user-attachments/assets/93cffe3c-61b6-4937-83b6-acce739d50bd) [2](https://github.com/user-attachments/assets/d2c576a2-c76a-4515-9042-4d8f2c65454c) [3](https://github.com/user-attachments/assets/ac7335d5-e903-43c5-ab1f-b79e755e7c60) |
