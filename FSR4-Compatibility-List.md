@@ -568,12 +568,12 @@ TEMPLATE FOR NEW ENTRIES
 | The Last of Us Part I | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | The Last of Us Part II | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. | |
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
-| The Legend of Heroes: Trails through Daybreak II |  ✔️  |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0699ca00-d6f9-4ce3-9c5e-ad59900d9d33) |
-| The Lord of the Rings: Gollum | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
+| The Legend of Heroes: Trails through Daybreak II | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0699ca00-d6f9-4ce3-9c5e-ad59900d9d33) |
+| The Lord of the Rings: Gollum | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/170bf3e5-8f14-49c1-bda7-292ba95204d0) |
 | [The Medium](The-Medium) | ✔️ |  | DLSS | Run in Dx12 mode | [1](https://github.com/user-attachments/assets/c4b16935-68d9-4c5c-bdd7-1f5af3bc13d2) |
 | [The Midnight Walk](The-Midnight-Walk) |  ✔️  |  | DLSS, FSR3.1 | Requires checking the [Wiki entry](The-Midnight-Walk)! | [1](https://github.com/user-attachments/assets/bf11500c-025d-4fb9-aac6-901f6af7ff51) [2](https://github.com/user-attachments/assets/65b3f21a-8daf-4e91-8d58-06967764bada) [3](https://github.com/user-attachments/assets/dfae966d-20fd-435c-b955-932d4d944635) |
 | The Orville – Interactive Fan Experience | ✔️ | |  DLSS | Launch with Dx12 | [1](https://github.com/user-attachments/assets/42236d63-3a26-4346-ad31-dd4fe5036998) |
-| The Outer Worlds Spacer Choice Edition | ✔️ | ✅ | FSR2 |   | 🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
+| [The Outer Worlds Spacers Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition) | ✔️ | ✅ | FSR2 |  | [1](https://github.com/user-attachments/assets/ba29053a-0b96-4fad-afa6-db661baf02de) <br>🐧[1](https://github.com/user-attachments/assets/a98f92a9-0a31-4d42-a4bb-be01a9eb4ed0) |
 | The Outer Worlds 2 | ✔️ |  | DLSS, XeSS, FSR3.1 |   | [1](https://github.com/user-attachments/assets/81a66e84-f590-4fc8-8c55-0234631a2869) [2](https://github.com/user-attachments/assets/b4db3010-3d49-40c3-8649-052a5192e79e) [3](https://github.com/user-attachments/assets/c9f801b3-b4ee-466b-b54c-531a4a4475ff) |
 | The Rift | | ✅ | DLSS | (Demo) | 🐧[1](https://github.com/user-attachments/assets/a2987382-7678-4567-9e75-af50f8a899cc) |
 | The Riftbreaker | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/71eb832a-7d0b-4741-a198-52bcd009485b)|
