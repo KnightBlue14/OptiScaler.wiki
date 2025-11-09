@@ -125,7 +125,7 @@
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 08 November 2025_
+> _Last updated – 09 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -565,6 +565,7 @@ TEMPLATE FOR NEW ENTRIES
 | [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered) | ✔️ | ✅ | DLSS, FSR3, XeSS | **Officially supported game**, FSR3.1 inputs might require setting `StreamlineSpoofing=false` if crashing | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) <br>🐧[1](https://github.com/user-attachments/assets/e68b5965-a459-4215-bd3a-877b636123be) [2](https://github.com/user-attachments/assets/c3d0cafb-6804-4139-be79-3b0bbd18bdb7) [3](https://github.com/user-attachments/assets/a262eae7-d999-434c-878b-64558c515f48) |
 | [The First Berserker: Khazan](The-First-Berserker-Khazan) |  ✔️  |  | DLSS, FSR3.1, XeSS | **Officially supported game**. Requires [Fakenvapi](Fakenvapi) for DLSS inputs. | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
+| The Last Caretaker | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/4c12be72-2f81-4b22-a937-d4303e314d62) [2](https://github.com/user-attachments/assets/8dd79573-f6e9-41a6-8f25-5294465205ab) [3](https://github.com/user-attachments/assets/fd1ca388-634e-46d3-b035-308ae4f48075) |
 | The Last of Us Part I | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | The Last of Us Part II | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. | |
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
