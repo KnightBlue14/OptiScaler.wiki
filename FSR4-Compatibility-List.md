@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **486**  
+> **Working** :muscle: – **487**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -258,6 +258,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Dying Light The Beast](Dying-Light-The-Beast)  |  ✔️  |  |  DLSS, XeSS, FSR | | [1](https://github.com/user-attachments/assets/ee1cc337-ecea-4690-8302-5988652af483) [2](https://github.com/user-attachments/assets/d9f996fa-3ff5-4d0e-a3ab-e7d122d478f8) [3](https://github.com/user-attachments/assets/da207f5e-6368-4fd8-beda-de6ef83ab2eb) |
 | [DYNASTY WARRIORS: ORIGINS](DYNASTY-WARRIORS-ORIGINS) | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/da1badfb-5ba7-43c3-9d0b-847f2d5df6e1) [2](https://github.com/user-attachments/assets/c20fa435-831d-41bf-8df6-c09ac3f8b5dd) [3](https://github.com/user-attachments/assets/e95af4a0-b2c6-438a-9fb6-45db0cee4e2a)|
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown `.dlls` |
+| Eastern Era | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created in \AppData\Local\EasternEra\Saved\Config\Windows\ and made read-only | [1](https://github.com/user-attachments/assets/c05e08fc-1ac6-4268-bde7-58a74457fff7) [2](https://github.com/user-attachments/assets/90d97a50-099f-4aec-81b0-a66e28f40193)|
 | Echoes of the End | ✔️ | | DLSS, FSR3.1 | Use [Non-Linear sRGB Input](FSR4-Compatibility-List#Image-Quality) to fix screen flickering. Selecting FSR3.1 input causes a crash. To fix this, create an `Engine.ini` file in<br>`.\AppData\Local\TheDarken\Saved\Config\Windows\` and add the FSR3.1 commands from the [UE Tweaks](Unreal-Engine-Tweaks) page. NOTE: Set `Engine.ini` to read-only to prevent the game from deleting it on startup. | [1](https://github.com/user-attachments/assets/cbdcb032-cf75-445a-9477-8ba0cbe21165)|
 | Echoes of Yi: Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) [2](https://github.com/user-attachments/assets/4ff9edfb-6c1b-449e-b3dd-72d1bcd6629d) |
