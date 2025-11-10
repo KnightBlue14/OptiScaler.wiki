@@ -19,11 +19,11 @@
 |-
 
 |**FG-Settings**
-a|* DLSSG Streamline -> XeFG/FSRFG
-* `ForceBorderless = true` required for XeFG, run game in **Fullscreen** mode
+a|* Nukems FSR FG or OptiFG -> XeFG
+* If crashing with XeFG, force `ForceBorderless = true`, run game in **Fullscreen** mode
 
 |**Known Issues**
-a|* In-game borderless setting isn't working properly for XeFG, workaround in the above section
+a|* In-game borderless setting may not be working properly for XeFG, workaround in the above section
 
 |**Notes**
 a|
