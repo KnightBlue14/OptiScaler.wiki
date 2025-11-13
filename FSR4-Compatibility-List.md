@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **489**  
+> **Working** :muscle: – **490**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 11 November 2025_
+> _Last updated – 13 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -222,6 +222,7 @@ TEMPLATE FOR NEW ENTRIES
 | Crysis Remastered | ✔️ | ✅ | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/4ac94e13-eb44-468a-8545-331ac3d709ca) [2](https://github.com/user-attachments/assets/af4b8d79-e8f3-4b47-b4f5-8869cdb223b2) <br>🐧[1](https://github.com/user-attachments/assets/a0196327-c582-438c-a927-e0f221b8a2cb) |
 | Crysis 2 Remastered | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/5d7bcb18-cd7a-4bf4-9b94-f7140c92d50b) [2](https://github.com/user-attachments/assets/9cad3a53-bf6e-48b8-b3d5-27bb763196a4) |
 | [Crysis 3 Remastered](Crysis-3-Remastered) | ✔️ |  | DLSS | **Dx11 game**, use FSR3 w/Dx12. | [1](https://github.com/user-attachments/assets/3a411e35-874d-4ef5-92be-36238b04a087) |
+| Cursed Deal | ✔️| | DLSS, FSR3.1 | online co-op or solo with AI bots | [1](https://github.com/user-attachments/assets/7e57db94-448c-4ccb-bfcf-8bf4113cd534)|
 | Cyberpunk 2077 |  ✔️ | ✅ | FSR3, XeSS, DLSS, FSR4  | **Officially supported game**.<br> On Windows 10, [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) is required. If FSR3 inputs aren’t working, use XeSS inputs. When using [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG, please restart the game after enabling DLSS-FG in-game to apply the changes.<br>On Linux, DLSS inputs work fine. FSR4 in-game is a preset that can be exposed in-game from game ini when using Opti, regardless of the GPU hardware. It’s using FFX inputs (FSR3.1) – can also be used as an upscaler input for FSR3.1/XeSS/FSR4. | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) <br>🐧[1](https://github.com/user-attachments/assets/d1f01314-78aa-495a-8c40-2a5735e9e23a)|
 | Daemon x Machina Titanic Scion | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker if present | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe) [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
