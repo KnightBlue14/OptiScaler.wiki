@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.7-pre9_Daria
+|v0.7.7-pre9_Daria, 0.9-pre5
 
 |**Filename**
 |`dxgi.dll`
@@ -10,7 +10,7 @@
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 7900 XTX
+|Radeon RX 7900 XTX, 9070XT
 
 |**Inputs**
 |DLSS 4, FSR 3.1
@@ -19,10 +19,11 @@
 |-
 
 |**FG-Settings**
-|`FGType=nukems`
+|-
 
 |**Known Issues**
 a|
+* Game has a weird tendency to instacrash on boot when using OptiScaler for the first time, and works fine on next boot
 * OptiFG works, but there's ghosting around the HUD while panning the camera. If you toggle on `FG HUD Fix`, then it will cause the FG to feel jittery while playing.
 
 |**Notes**
