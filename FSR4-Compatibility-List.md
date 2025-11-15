@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **490**  
+> **Working** :muscle: – **491**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 13 November 2025_
+> _Last updated – 15 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -367,6 +367,7 @@ TEMPLATE FOR NEW ENTRIES
 | Influx Redux | ✔️| | DLSS, FSR3.1 | FSR3 Quality mode has flashing lights on water, use Balanced/Performance modes or DLSS. | [1](https://github.com/user-attachments/assets/9ec4242d-a4d0-475b-b329-b04b7faa3379)|
 | Into the Dead: Our Darkest Days |  ✔️  | |  DLSS | Use [Fakenvapi](Fakenvapi) for DLSS inputs |  [1](https://github.com/user-attachments/assets/53ca7450-fe94-4a8a-9da8-cba31e0e543d) |
 | inZOI |  ✔️  | |  DLSS, FSR | **Officially supported game**. Use [Fakenvapi](Fakenvapi) for DLSS inputs. |  [1](https://github.com/user-attachments/assets/cbef1271-b25b-41bd-910b-b5adec385247) |  
+| It Reaches | ✔️ | | DLSS, FSR3.1 | | [1](https://github.com/user-attachments/assets/b448f5a9-0093-4d94-88b2-05ae956c774e)  [2](https://github.com/user-attachments/assets/f8e1df42-f691-421f-9da4-0502c7659531) |
 | Jagged Alliance 3 | ✔️ | |  DLSS, XeSS | | [1](https://github.com/user-attachments/assets/7f082810-9f49-4bf2-956a-db825ef6d551) [2](https://github.com/user-attachments/assets/b7fa0722-5095-4d9d-afe3-517a123d0c27)   |
 | JDM: Japanese Drift Master | ✔️ | | DLSS, XeSS | Use DLSS for the best result |[1](https://github.com/user-attachments/assets/5ba61821-0b56-418c-a3c5-38043e55cdf0)|
 | Jotunnslayer - Hordes of Hel | ✔️ | | DLSS | Unity game. FSR3.1 and XeSS inputs are not detected by Optiscaler | [1](https://github.com/user-attachments/assets/56163ffb-683d-4a2e-bf2c-5d63753cceda)|
