@@ -121,7 +121,7 @@
 
 > [!TIP]  
 > **Working** :muscle: – **493**  
-> **Not working** :skull: – **11**  
+> **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
@@ -238,7 +238,7 @@ TEMPLATE FOR NEW ENTRIES
 | Dead Take | ✔️ | | DLSS, XeSS | enable Non-Linear sRGB input to fix flashing graphics | [1](https://github.com/user-attachments/assets/2eddc8e7-0594-4113-9fcf-416434c40e8c) [2](https://github.com/user-attachments/assets/fb833b76-80af-4ea3-a568-c83ba09d6b3d)|
 | Deadzone Rogue | ✔️ | |  DLSS, FSR3.1 |  | [1](https://github.com/user-attachments/assets/eea3fbdb-15d3-4cda-9063-7a2bb74df2be)|
 | Deathbound | ✔️ | | DLSS, FSR3 | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/73339e38-9f34-46f1-9b1c-4c0e20736f07) [2](https://github.com/user-attachments/assets/04a99059-132c-4dc9-80fc-707f1c8e7503)|
-| Deathloop |  ❌  |  |   | Built-in EAC, Opti doesn’t work on paid, up-to-date versions  |
+| Deathloop | ✔️ |  | DLSS | Game now works with OptiScaler (tested on 0.9-pre5), FSR2.0 inputs are not supported, but DLSS inputs work fine and don't require spoofing | [1](https://github.com/user-attachments/assets/d5237c62-d975-423c-bb9c-f3529d8d9d77) |
 | [Death Stranding: Director’s Cut](Death-Stranding-Director's-Cut)|  ✔️  | ✅ | XeSS, DLSS | Try [Non-Linear PQ Input](#Image-Quality) for better image quality. | [1](https://github.com/user-attachments/assets/c4b98e2d-fa4b-4c59-be28-92097aa4b715) <br>🐧[1](https://github.com/user-attachments/assets/54a1d125-6881-4c84-ae17-d500dd023295)   |
 | Deconstruction Simulator | ✔️ | | DLSS, XeSS | enable Non-Linear sRGB input to fix flashing graphics | [1](https://github.com/user-attachments/assets/18b41415-9760-4475-abee-2df9a9fe205e)|
 | Deep Rock Galactic | ✔️ | ✅ | DLSS, FSR2 | On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) | [1](https://github.com/user-attachments/assets/2704548d-8986-4992-b037-32765b9ca714) <br>🐧[1](https://github.com/user-attachments/assets/478f42e2-0ce4-4e5f-b549-565d0de82ba1) [2](https://github.com/user-attachments/assets/0187e472-0539-4221-a21a-8a6ec33d4a19) |
