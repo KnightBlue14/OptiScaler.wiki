@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler_0.7.9-RC3 
+|OptiScaler_0.7.9-RC3, 0.9-pre5
 
 |**Filename**
 |`dxgi.dll`, `winmm.dll`
@@ -16,29 +16,24 @@
 |DLSS
 
 |**Settings**
-|-
+|`+Dxgi=false+` since spoofing isn't required to see DLSS inputs
 
 |**FG-Settings**
-|OptiFG, `HUDfix limit` = 1 (might depend on GPU vendor), Hudfix needs default brightness settings.
+a|
+* OptiFG, `HUDfix limit` = 1 (might depend on GPU vendor), Hudfix needs default brightness settings
+** For OptiFG, requires *disabling Film Grain/Motion Blur/Vignette* (from renderer.ini in the same folder) - Film Grain and Motion Blur are in game settings, Vignette in renderer.ini
+** `+m_bFilmGrain": false+`, `+m_bVignette": false+`, `+m_eMotionBlur": 0+`
+** HUDFix 5 + Immediate Capture for Nvidia maybe 
+* Generally recommended to just use *OptiFG (Upscaler) -> XeFG* since XeFG seems to deal quite well with HUD interpolation and no HUDfix
 
 |**Known Issues**
 a|
 * To make **XeSS** work, requires updating the `dxcompiler.dll` - https://github.com/microsoft/DirectXShaderCompiler/releases[link], dxc_.zip - bin/x64 subfolder
-* For OptiFG, requires *disabling Film Grain/Motion Blur/Vignette* (from renderer.ini)
+
 
 |**Notes**
 |Since the latest update merged the unofficial HDR mod, Optiscaler should work fine on its own and OptiFG should also be fixed. Follow above steps for fixing XeSS. 
 
 |**Reported By**
-|PhazDelta, TheRazerMD, SuperVargen
-|=== 
-
-
-Control works with FSR4 and FSR4 4.0.2 now.
-
-
-1. Use OptiScaler_0.7.9-RC3 for FSR4 4.0.2
-2. Use option 1-1-2 during installation - should work without spoofing, but if not, then set `Dxgi=true` in Optiscaler.ini 
-4. When in game, turn on DLSS in game setting. Then switch to FSR3.X in Optiscaler UI. Now you you should see FSR4.
-5. Save to ini and close Optiscaler UI.
-6. Done.
+|PhazDelta, TheRazerMD, SuperVargen, Od1sseas
+|===
