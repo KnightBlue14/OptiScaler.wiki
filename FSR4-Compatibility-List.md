@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **493**  
+> **Working** :muscle: – **494**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -226,6 +226,7 @@ TEMPLATE FOR NEW ENTRIES
 | Cyberpunk 2077 |  ✔️ | ✅ | FSR3, XeSS, DLSS, FSR4  | **Officially supported game**.<br> On Windows 10, [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10) is required. If FSR3 inputs aren’t working, use XeSS inputs. When using [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG, please restart the game after enabling DLSS-FG in-game to apply the changes.<br>On Linux, DLSS inputs work fine. FSR4 in-game is a preset that can be exposed in-game from game ini when using Opti, regardless of the GPU hardware. It’s using FFX inputs (FSR3.1) – can also be used as an upscaler input for FSR3.1/XeSS/FSR4. | [1](https://github.com/user-attachments/assets/1fdb323e-7979-4338-a51b-53e8fa45347c) <br>🐧[1](https://github.com/user-attachments/assets/d1f01314-78aa-495a-8c40-2a5735e9e23a)|
 | Daemon x Machina Titanic Scion | ✔️ | | DLSS | Use [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker if present | [1](https://github.com/user-attachments/assets/9398300e-5059-4820-baa8-57f3c3139ffe) [2](https://github.com/user-attachments/assets/be17aa1f-47e7-4c2d-84f7-2ce4e28550c1) |
 | Dakar Desert Rally | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/bea14cc6-6766-4587-b8f3-8c442cf32517) |
+| Darkwatch | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/98f7da32-d7ef-470d-b024-6db03bdfe856)|
 | Daydream: Forgotten Sorrow | ✔️ | |  DLSS | | [1](https://github.com/user-attachments/assets/fa45b692-3264-47ec-ba19-c10fa692066c)|
 | Daymare - 1994 Sandcastle | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/f1928ce9-0e74-42a1-a47c-9bc2a8ddf391) [2](https://github.com/user-attachments/assets/82765d0f-1195-4b05-b809-a9d1691ab2b8)|
 | DCS World | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, install into `bin` folder, not `bin-mt` folder | [1](https://github.com/user-attachments/assets/3f00b18f-baaf-4671-8673-54b33d2c9794) [2](https://github.com/user-attachments/assets/caf32493-aaf4-429b-b109-9d8ab1a64788) |
