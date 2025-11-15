@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **492**  
+> **Working** :muscle: – **493**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -161,7 +161,7 @@ TEMPLATE FOR NEW ENTRIES
 | Assetto Corsa Competizione | ✔️ | ✅ | DLSS | Use `-dx12` to force Dx12 mode, default DX11 mode also works |  [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
 | Assetto Corsa EVO | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | [Assetto Corsa Rally](Assetto-Corsa-Rally) | ✔️ |  | DLSS, XeSS, FSR3.1 | FSR3.1 inputs require Engine.ini command to stop crashing, check [Compatibility entry](Assetto-Corsa-Rally) | [1](https://github.com/user-attachments/assets/a224f024-2556-4827-8785-46f861ac43f7) [2](https://github.com/user-attachments/assets/d857c027-0bb5-4e5d-bee8-28caee60344b) [3](https://github.com/user-attachments/assets/46311d02-62d5-4689-8ef5-288037b60cb0) |
-| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 | FSR quality setting needs to be changed in-game for Optiscaler to detect FSR2 input | [1](https://github.com/user-attachments/assets/ff7e5621-c3cf-47e0-8c53-8df344c4a7d6) [1](https://github.com/user-attachments/assets/130cdc96-56d7-4fe3-9267-db32121ed72b) 🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
+| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 | FSR quality setting needs to be changed in-game for Optiscaler to detect FSR2 input | [1](https://github.com/user-attachments/assets/ff7e5621-c3cf-47e0-8c53-8df344c4a7d6) [2](https://github.com/user-attachments/assets/130cdc96-56d7-4fe3-9267-db32121ed72b)   🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
 | Astrobotanica | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/957b5bc8-60fc-4e80-8664-55aefb3fc823) [2](https://github.com/user-attachments/assets/293daee0-11c4-45c9-b4ae-2d959580ec68)|
 | Atelier Yumia | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/888d2b59-b950-4450-9a5c-377edce8be0a) [2](https://github.com/user-attachments/assets/95294b65-a9ff-4d6d-a31a-fbae1d69f840) [3](https://github.com/user-attachments/assets/58e92ae9-6f15-4e5b-b020-1e3201052cce)|
 | Atomic Heart | ✔️ | ✅ | DLSS, FSR2 | Use `Fsr2Pattern=true` in the .ini for FSR2 inputs, if you cant turn FSR2 inputs on make sure ray tracing is off. | [1](https://github.com/user-attachments/assets/124b31af-8079-4397-abb0-b966772f729e) <br>🐧[1](https://github.com/user-attachments/assets/e59e1bf9-6c01-4160-89cb-f68142ae89d3) [2](https://github.com/user-attachments/assets/47974f31-b2fb-4aba-b171-1aece02c08f5) |
@@ -442,7 +442,7 @@ TEMPLATE FOR NEW ENTRIES
 | Observer: System Redux | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/42a2eda1-47a5-46cd-8e97-90705ac6e340)|
 | ODDRoom | ✔️ | | DLSS | If DLSS input doesn't work then create a shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/d8b2a785-566e-4a47-a7e2-52bd91ef4aeb) |
 | Oddsparks: An Automation Adventure | ✔️ | | DLSS | Enable Linear sRGB Input to fix flicker | [1](https://github.com/user-attachments/assets/ed3e28a1-790a-48a3-bb36-91652588759b)|
-| Of Ash and Steel Demo | ✔️ |  | DLSS | FSR2.1 inputs crash, requires setting `EnableFsr2Inputs = false` in OptiScaler.ini, also DX11 game - requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/6a9173aa-7dec-473b-9c49-0e28d6a05f13)|
+| Of Ash and Steel (demo) | ✔️ |  | DLSS, FSR2.1 | Create a shortcut with `-dx12` launch parameter to fix crashing when FSR is selected.  | [1](https://github.com/user-attachments/assets/b99caabf-daf3-4285-846b-8fcc030bc9b1) [2](https://github.com/user-attachments/assets/bb3b7f81-565d-4bdf-860d-920ed3a1fe33) |
 | Once Alive | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/3cd14a63-1da6-49c3-ad0c-6e9f381df326)|
 | Orbit.Industries | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/5bad06d7-7b2d-448a-be3e-4decb29fcd3a) |
 | Otherskin | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/672720b7-5df4-467f-a7a4-8b8ab943df52) |
