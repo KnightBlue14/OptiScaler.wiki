@@ -26,6 +26,7 @@
 [Alien: Rogue Incursion Evolved Edition](Alien-Rogue-Incursion-Evolved-Edition)   
 [Assassin’s Creed Mirage](Assassin’s-Creed-Mirage)    
 [Assassin’s Creed Shadows](Assassin’s-Creed-Shadows)  
+[Assetto Corsa Rally](Assetto-Corsa-Rally)  
 [Atelier Yumia: The Alchemist of Memories & the Envisioned Land](Atelier-Yumia-The-Alchemist-of-Memories-&-the-Envisioned-Land)  
 [Avatar Frontiers of Pandora](Avatar-Frontiers-of-Pandora)  
 [Avowed](Avowed)  
