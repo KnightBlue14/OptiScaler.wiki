@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **491**  
+> **Working** :muscle: – **492**  
 > **Not working** :skull: – **11**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -156,12 +156,13 @@ TEMPLATE FOR NEW ENTRIES
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
 | Ashgard : Infinity Mask | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c)|
 | ASKA | ✔️ | ✅ | DLSS, FSR |  **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/374bfd3d-c5e9-4d2c-9d06-2ad327160aa4) <br>🐧[1](https://github.com/user-attachments/assets/5865a7a3-cd82-4ea8-8f66-fb3dfbcf3eae) |
-| Assetto Corsa Competizione | ✔️  | ✅ | DLSS | Use `-dx12` to force Dx12 mode, default DX11 mode also works |  [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
-| Assetto Corsa EVO | ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
-| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 | Looks suprisingly good for FSR2 input | 🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
 | [Assassin’s Creed Mirage](Assassin%E2%80%99s-Creed-Mirage) |  ✔️  |  | DLSS, XeSS |   | 
 | [Assassin’s Creed Shadows](Assassin%E2%80%99s-Creed-Shadows) |  ✔️  |  | DLSS |  **Officially supported game**. Need to disable Ubisoft overlay. Click on your profile in the Ubisoft app, than settings, interface and uncheck `Enable overlay in the compatible games`. DLSS inputs and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG works without issues. Don’t use HDR, it causes extreme ghosting. | [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
+| Assetto Corsa Competizione | ✔️  | ✅ | DLSS | Use `-dx12` to force Dx12 mode, default DX11 mode also works |  [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
+| Assetto Corsa EVO | ✔️  |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | Asterigos | ✔️ | | FSR2 | FSR quality setting needs to be changed in-game for Optiscaler to detect FSR2 input | [1](https://github.com/user-attachments/assets/ff7e5621-c3cf-47e0-8c53-8df344c4a7d6) [2](https://github.com/user-attachments/assets/130cdc96-56d7-4fe3-9267-db32121ed72b)|
+| Asterigos: Curse of the Stars | ✔️ | ✅ | FSR2 | Looks suprisingly good for FSR2 input | 🐧[1](https://github.com/user-attachments/assets/ceebbada-ce42-4cff-865c-672a4f13c7eb) |
+| Astrobotanica | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/957b5bc8-60fc-4e80-8664-55aefb3fc823) [2](https://github.com/user-attachments/assets/293daee0-11c4-45c9-b4ae-2d959580ec68)|
 | Atelier Yumia | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/888d2b59-b950-4450-9a5c-377edce8be0a) [2](https://github.com/user-attachments/assets/95294b65-a9ff-4d6d-a31a-fbae1d69f840) [3](https://github.com/user-attachments/assets/58e92ae9-6f15-4e5b-b020-1e3201052cce)|
 | Atomic Heart | ✔️ | ✅ | DLSS, FSR2 | Use `Fsr2Pattern=true` in the .ini for FSR2 inputs, if you cant turn FSR2 inputs on make sure ray tracing is off. | [1](https://github.com/user-attachments/assets/124b31af-8079-4397-abb0-b966772f729e) <br>🐧[1](https://github.com/user-attachments/assets/e59e1bf9-6c01-4160-89cb-f68142ae89d3) [2](https://github.com/user-attachments/assets/47974f31-b2fb-4aba-b171-1aece02c08f5) |
 | Automate It : Factory Puzzle | ✔️  | | FSR3 | FSR needs setting to be changed for it to be detected, DLSS is not detected by Optiscaler | [1](https://github.com/user-attachments/assets/5ed624ee-2f7a-4abe-b7a0-d659e0ff35b5) |
