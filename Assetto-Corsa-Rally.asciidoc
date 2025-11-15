@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre5
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, XeSS, FSR3.1 (check below)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* FSR 3.1 inputs require https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[this 3.1 inputs crashing fix], otherwise crash on switch - or just disable them with `EnableFfxInputs=false` in **Optiscaler.ini**  
+
+|**Notes**
+|-
+
+|**Reported By**
+|TheRazerMD
+|=== 
