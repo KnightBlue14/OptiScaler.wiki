@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **498**  
+> **Working** :muscle: – **500**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -140,6 +140,7 @@ TEMPLATE FOR NEW ENTRIES
 | Achilles: Legends Untold | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f2c4a63e-b662-4216-9ed9-c33a2d321338) |
 | Ad Infinitum | ✔️ | | DLSS | Create a shortcut with `-dx12` launch parameter, also DX11 version - requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/6ecb1c94-fbdb-40da-be48-5e9e7717930a)|
 | [AI Limit](AI-Limit) | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/e726d30e-8143-4edc-96f2-a7361dee78cf) |
+| Airborne Empire | ✔️ | | XeSS | | [1](https://github.com/user-attachments/assets/9b66dbd7-9d19-4c6b-8f1b-b530dbbf8a73) |
 | AirportSim | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/f1f42cda-38e3-46ba-98bc-aa04d9a1a5ca)|
 | Akimbot | ✔️ |  | DLSS | Both TAA and DLSS must be enabled in game settings | [1](https://github.com/user-attachments/assets/66920e67-7064-49f1-9254-0c7d2c67e1d1)|
 | Alan Wake Remastered | ✔️ | ✅ | DLSS | Game suffers from blacks screens and vertex explosions on AMD Zen3 and newer CPUs, it’s fine on Intel. IT IS NOT an OptiScaler problem. | [1](https://github.com/user-attachments/assets/bbb496ec-fcee-494e-b9b9-68b053495696) |
@@ -148,6 +149,7 @@ TEMPLATE FOR NEW ENTRIES
 | Alone in the Dark (2024) | ✔️ |  | DLSS  | Launch executable with `-dx12` [launch option](https://github.com/user-attachments/assets/ac0dd6de-4f34-4f4b-bdf8-7e2a12eb347b), Opti does not enable FSR4 until DLSS mode is changed and applied in game settings. | [1](https://github.com/user-attachments/assets/5466b801-9c87-4894-857d-514d31c349de)|
 | Ambulance Life: A Paramedic Simulator | ✔️ | | DLSS, XeSS | | [1](https://github.com/user-attachments/assets/6353b20e-6362-4c16-93cd-eb361522e749) |
 | Amid Evil | ✔️ | ✅ | DLSS | Linux: use `dxgi.dll`, hudfix=true. | 🐧[1](https://github.com/user-attachments/assets/e24dd648-a7bd-4449-b488-95b8bd8b891c) |
+| Anchor Quest for Atlantis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/d4c0761c-5247-4e19-ac0c-4b4e0551f407) [2](https://github.com/user-attachments/assets/c1ad44b0-5e6b-4978-90ce-7abf2a26e8d5) |
 | [A Plague Tale: Requiem](A-Plague-Tale-Requiem) | ✔️ | ✅ | DLSS | Use [Fakenvapi](Fakenvapi), with [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG HUD will ghost due to no HUDless | [1](https://github.com/user-attachments/assets/83c3ee2d-0879-46a3-be14-d4e54b55c307) |
 | Apocalypse 2.0 | ✔️ | | DLSS | Disable Display Res.MV to fix shimmer issues| [1](https://github.com/user-attachments/assets/42efc3aa-d0eb-445d-860f-8c6114b1f995)|
 | A Quiet Place: The Road Ahead | ✔️  | ✅ |  DLSS | **Officially supported game**. Use OptiScaler as `winmm.dll`. | [1](https://github.com/user-attachments/assets/565ba961-fbf5-4542-8787-76b8b0e9823b) <br>🐧[1](https://github.com/user-attachments/assets/d26b051b-aaac-48ea-a91c-f08d63ac90c2) |
