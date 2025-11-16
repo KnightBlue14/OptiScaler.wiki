@@ -25,7 +25,7 @@
 a|
 * OptiFG HUDfix might not be working properly, depending on the version
 * *Spoofing to get DLSS inputs on AMD/Intel* causes *weird rendering artifacts/crashes* in certain places (like Valentine discoball artifact, or broken lights in cities) - **fixed when using https://github.com/optiscaler/OptiPatcher[OptiPatcher]** - check https://github.com/optiscaler/OptiScaler/issues/388#issuecomment-3121911286[comment]
-** Install **Optiscaler** as `Optiscaler.asi` + use **Ultimate ASI Loader x64** as `dinput8.dll` (also works as `version.dll`/`winmm.dll`) + put **OptiPatcher** `+.asi+` in a `plugins` folder
+** Install **Optiscaler** as `Optiscaler.asi` + use **Ultimate ASI Loader x64** as `dinput8.dll` (also works as `version.dll`/`winmm.dll`) + put **OptiPatcher** `+.asi+` in a `plugins` folder and set `LoadAsiPlugins=true` in OptiScaler.ini
 ** https://github.com/user-attachments/assets/4da7ca81-c7cc-4d5d-89d7-544844625dba[Folder screenshot]
 ** *ScriptHookRDR2 V2* can be used instead of Ultimate ASI Loader
 
