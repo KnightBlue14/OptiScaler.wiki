@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **495**  
+> **Working** :muscle: – **496**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 15 November 2025_
+> _Last updated – 16 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -512,6 +512,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Shadow of the Tomb Raider](Shadow-of-the-Tomb-Raider) |  ✔️  | ✅ | DLSS, XeSS | Requires [Fakenvapi](Fakenvapi) for DLSS inputs | [1](https://github.com/user-attachments/assets/1a018240-a621-48b5-a7bb-0ef1c829aae8) <br>🐧[1](https://github.com/user-attachments/assets/c52dc0de-2a94-4098-b7e8-27f3ba1f52b0) [2](https://github.com/user-attachments/assets/2b0de2ef-068e-4fc7-a42a-ee938450a886) |
 | Shadowgunners | ✔️ |  | DLSS  |  | [1](https://github.com/user-attachments/assets/20dea75b-7869-4328-b2f0-c30b743ed0ba) |
 | Shadows of Doubt | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/0f89d384-2cb5-4f65-a7ed-d458b2fc1cfe) [2](https://github.com/user-attachments/assets/2ada6f24-3f9b-40f7-a8aa-ccb12d0ef284) |
+| Shadow Project | ✔️ | | DLSS, XeSS | | (Demo) Unity game | [1](https://github.com/user-attachments/assets/ae7d1560-abb4-4fe4-8dc7-3a02b7114a95) |
 | Shatterline | ✔️ | | DLSS | DX11 game. Image quality looks worse than native with all upscalers | [1](https://github.com/user-attachments/assets/497f64cc-2687-4ca9-a882-6106cb0c7f22)|
 | Sherlock Holmes: The Awakened | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/77a466c1-d4e9-4a82-9a97-c2f0b9183eaa) [2](https://github.com/user-attachments/assets/5787301d-4480-4102-85d8-70be368f7227) |
 | Sifu | ✔️ |  | DLSS | Force Dx12 with `-dx12` launch option, otherwise requires [Fakenvapi](Fakenvapi) to fix performance. | [1](https://github.com/user-attachments/assets/18562049-e166-42ae-9eba-49ab57c59613) |
