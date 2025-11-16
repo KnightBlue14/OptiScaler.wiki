@@ -627,7 +627,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Way of the Hunter](Way-of-the-Hunter) | ✔️ |  | DLSS, FSR2 | Run in DX12 (even FSR2 works), but FSR2 inputs crash the game in DX11 - `EnableFsr2Inputs=false`, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/c07c4966-0dd8-451c-a840-cdc1fcb09a46) |
 | Wayfinder | ✔️ |  |  DLSS | | [1](https://github.com/user-attachments/assets/2f65e484-dccc-481f-9311-e0810984342e) |
 | Welcome to ParadiZe | ✔️ |  | FSR2 |  | [1](https://github.com/user-attachments/assets/08fd6925-1a9c-4f2b-ab37-cefffdfd1a44) |
-| Where Winds Meet| ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
+| Where Winds Meet| ✔️ | | DLSS | **Online game, use at your own risk!** | [1](https://github.com/user-attachments/assets/4bafb46b-445b-4397-8a5f-2500015de247) |
 | Whiskerwood | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/864fa962-3bfe-46fc-a53a-03fb7e22e95c) [2](https://github.com/user-attachments/assets/99fae769-88f0-45c5-9e24-34880a0c761f)|
 | [Wild Hearts](Wild-Hearts) |  ✔️  | ✅ | DLSS | Works on Linux as `winmm.dll`| [1](https://github.com/user-attachments/assets/092dd1f1-68a4-4a73-afa5-60d479600e68) <br>🐧[1](https://github.com/user-attachments/assets/20e5cda4-d1f5-4919-89e3-4594f022704b) |
 | Witchfire | ✔️ |  | DLSS, FSR2, XeSS |   | [1](https://github.com/user-attachments/assets/06b51c7e-a5e1-48a4-9d92-5fcc87809f48) [2](https://github.com/user-attachments/assets/9abbe95e-9c59-42dd-a79b-7e7b44bbade2) [3](https://github.com/user-attachments/assets/8960782d-225f-4f8e-8338-621d941a4f18) |
@@ -639,7 +639,7 @@ TEMPLATE FOR NEW ENTRIES
 | Wreckfest 2 | ✔️ |  | DLSS, FSR3 | **Officially supported game**. Update brought FSR/DLSS upscaling. | [1](https://github.com/user-attachments/assets/df03e183-8594-4a1b-9d0b-03c55aa488ec) |
 | Wrench | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/4acd382f-bd2f-4269-bcbf-3981c030ed04)|
 | [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers) | ✔️ |  | FSR3.1 | **Officially supported game**. | [1](https://github.com/user-attachments/assets/3c41e795-5959-424d-abf3-dae58882f501) |
-| [Wuthering Waves](Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 | Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
+| [Wuthering Waves](Wuthering-Waves) | ✔️ |  | DLSS, FSR3.1 |  **Online game, use at your own risk!** Works with `dxgi.dll ` or `winmm.dll ` in latest game update, launch game from `Client-Win64-Shipping.exe`. | [1](https://github.com/user-attachments/assets/9179f590-c6fb-471d-b66b-66f08169349e) |
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use Dx12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
 | Zombieville USA 3D | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
