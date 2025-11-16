@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **500**  
+> **Working** :muscle: – **501**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -265,6 +265,7 @@ TEMPLATE FOR NEW ENTRIES
 | [DYNASTY WARRIORS: ORIGINS](DYNASTY-WARRIORS-ORIGINS) | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/da1badfb-5ba7-43c3-9d0b-847f2d5df6e1) [2](https://github.com/user-attachments/assets/c20fa435-831d-41bf-8df6-c09ac3f8b5dd) [3](https://github.com/user-attachments/assets/e95af4a0-b2c6-438a-9fb6-45db0cee4e2a)|
 | EA Sports WRC | ❌ | |  DLSS, FSR2 | EA Anti-cheat blocks unknown `.dlls` |
 | Eastern Era | ✔️ | | DLSS, FSR3.1 | FSR crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created in \AppData\Local\EasternEra\Saved\Config\Windows\ and made read-only | [1](https://github.com/user-attachments/assets/c05e08fc-1ac6-4268-bde7-58a74457fff7) [2](https://github.com/user-attachments/assets/90d97a50-099f-4aec-81b0-a66e28f40193)|
+| Echo 91 | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/02ee1046-be27-4471-96be-24b06d3643df) [2](https://github.com/user-attachments/assets/0566e3ba-1a51-4c72-82a7-665c7db9c123) |
 | Echoes of the End | ✔️ | | DLSS, FSR3.1 | Use [Non-Linear sRGB Input](FSR4-Compatibility-List#Image-Quality) to fix screen flickering. Selecting FSR3.1 input causes a crash. To fix this, create an `Engine.ini` file in<br>`.\AppData\Local\TheDarken\Saved\Config\Windows\` and add the FSR3.1 commands from the [UE Tweaks](Unreal-Engine-Tweaks) page. NOTE: Set `Engine.ini` to read-only to prevent the game from deleting it on startup. | [1](https://github.com/user-attachments/assets/cbdcb032-cf75-445a-9477-8ba0cbe21165)|
 | Echoes of Yi: Samsara | ✔️ | |  DLSS | Create a shortcut with `-dx12` launch parameter  | [1](https://github.com/user-attachments/assets/92331d66-75bb-44cb-80ef-352f81a90f64) |
 | Echo Point Nova | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/2ba7e57b-e2d3-4321-a6bb-10b9a5877f4c) [2](https://github.com/user-attachments/assets/4ff9edfb-6c1b-449e-b3dd-72d1bcd6629d) |
@@ -576,7 +577,7 @@ TEMPLATE FOR NEW ENTRIES
 | [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered) | ✔️ | ✅ | DLSS, FSR3, XeSS | **Officially supported game**, FSR3.1 inputs might require setting `StreamlineSpoofing=false` if crashing | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) <br>🐧[1](https://github.com/user-attachments/assets/e68b5965-a459-4215-bd3a-877b636123be) [2](https://github.com/user-attachments/assets/c3d0cafb-6804-4139-be79-3b0bbd18bdb7) [3](https://github.com/user-attachments/assets/a262eae7-d999-434c-878b-64558c515f48) |
 | [The First Berserker: Khazan](The-First-Berserker-Khazan) |  ✔️  |  | DLSS, FSR3.1, XeSS | **Officially supported game**. Requires [Fakenvapi](Fakenvapi) for DLSS inputs. | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
-| The Last Caretaker | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/4c12be72-2f81-4b22-a937-d4303e314d62) [2](https://github.com/user-attachments/assets/8dd79573-f6e9-41a6-8f25-5294465205ab) [3](https://github.com/user-attachments/assets/fd1ca388-634e-46d3-b035-308ae4f48075) |
+| The Last Caretaker | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/45eb18d8-a1fa-4975-b5b7-58ae4833e848) [2](https://github.com/user-attachments/assets/e3c6fd4a-79ef-4a32-b138-5eb053a5f7b8) [3](https://github.com/user-attachments/assets/fd1ca388-634e-46d3-b035-308ae4f48075) |
 | The Last of Us Part I | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | The Last of Us Part II | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. | |
 | The Last Oricru | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/fe94d516-659e-455f-acbf-b91eb8b5c315)|
