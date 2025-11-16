@@ -27,15 +27,16 @@ a|
 * *Spoofing* to get DLSS inputs causes *weird rendering artifacts/crashes* in certain places (like Valentine discoball artifact, or broken lights in cities) - **fixed when using https://github.com/optiscaler/OptiPatcher[OptiPatcher]** - check https://github.com/optiscaler/OptiScaler/issues/388#issuecomment-3121911286[comment]
 ** Install **Optiscaler** as `Optiscaler.asi` + use **Ultimate ASI Loader x64** as `dinput8.dll` (also works as `version.dll`/`winmm.dll`) + put **OptiPatcher** `+.asi+` in a `plugins` folder
 ** https://github.com/user-attachments/assets/4da7ca81-c7cc-4d5d-89d7-544844625dba[Folder screenshot]
+** *ScriptHookRDR2 V2* can be used instead of Ultimate ASI Loader
 
 |**Notes**
 a|
 * **DirectX 12 is recommended**, Vulkan is problematic
-* Use Optiscaler as `winmm.dll` to successfully load, **AMD/Intel** users also need `Fakenvapi` if DLSS isn't exposed
+* Use Optiscaler as `winmm.dll` to successfully load, **AMD/Intel** users also need `Fakenvapi`
 * Renaming Optiscaler.dll to `OptiScaler.asi` and using https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[Ultimate ASI Loader x64] as `dinput8.dll` (also works as `version.dll`/`winmm.dll`) - **most compatible way, needed for OptiPatcher way due to RGL**
 * FSR2 inputs are questionable, Steam version crashes, so disable FSR2 in game settings before adding Optiscaler (or set `Fsr2=false` in Optiscaler.ini, automatically done in 0.7.7-pre12 and above) - recommended to use DLSS inputs
 * If Optiscaler isn't working (generally Vulkan), another possible way should be renaming Optiscaler.dll to `nvngx.dll` and using https://github.com/0x-FADED/RDR2-NVNGX-Loader[RDR2-NVNGX-Loader] with Optiscaler (overlay may not work). - **_FSR4 Upgrade not supported this way, also outdated thanks to OptiPatcher_**
-* Compatible with Lenny's Mod Loader
+* Compatible with Lenny's Mod Loader, ScriptHookRDR2 V2
 * Turning on NV Reflex with Fakenvapi can cause stutters.
 
 |**Reported By**
