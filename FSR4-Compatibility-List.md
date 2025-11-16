@@ -120,7 +120,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **496**  
+> **Working** :muscle: – **497**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -475,6 +475,7 @@ TEMPLATE FOR NEW ENTRIES
 | Redfall | ✔️ | ✅ | DLSS, XeSS | Might require using OptiScaler as `winmm.dll` | [1](https://github.com/user-attachments/assets/4f665fda-e172-4723-ba0c-926e61faec65) [2](https://github.com/user-attachments/assets/0ec95e63-a911-4565-9daf-770a34778cf4) <br>🐧[1](https://github.com/user-attachments/assets/3e8ae45f-b817-4189-b5a6-c558b4f86de8) |
 | Redout: Space Assault | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c390fe6-f8e3-416c-9e45-12b654c70ca8) |
 | [Redout 2](Redout-2) | ✔️ | | XeSS | Game has XeSS only. Black block artifacts on right side of screen in cutscenes and some levels | [1](https://github.com/user-attachments/assets/3c16a864-577c-4cfa-b485-8d7e8edfcb6c)|
+| Red Souls | ✔️ | | DLSS, FSR3.1 | demo | [1](https://github.com/user-attachments/assets/d038c6be-dc4a-4c46-b02b-adcbc2147db5) |
 | REFramework Games |  ✔️  |  | DLSS  |  See [Wiki](Resident-Evil-7-Biohazard) on how to set up |
 | Remnant II |  ✔️  |  | DLSS, FSR3, XeSS  | **Officially supported game** | [1](https://github.com/user-attachments/assets/76d067ce-0093-44f0-bdfa-17aa3dd4846f) | 
 | [Resident Evil 2](Resident-Evil-2) |  ✔️  |  | XeSS  | Requires REFramework (pd-upscaler branch) + PDUpscaler plugin + OptiScaler, check [Wiki](Resident-Evil-2)  | [1](https://github.com/user-attachments/assets/981a794b-ce09-4319-be7c-803252ca451c) [2](https://github.com/user-attachments/assets/380668f2-32b4-4864-86f6-a7c09c8c8630) [3](https://github.com/user-attachments/assets/94e3a15b-0b7c-46cc-8b2a-fdb84bdcdfa2) [4](https://github.com/user-attachments/assets/96d96f8b-7e0d-44a3-aae2-7c412ac3df3c) | 
