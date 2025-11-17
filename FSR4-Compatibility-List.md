@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **501**  
+> **Working** :muscle: – **506**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 16 November 2025_
+> _Last updated – 17 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -338,8 +338,9 @@ TEMPLATE FOR NEW ENTRIES
 | Grid Legends | ✔️ |  | XeSS | May need to force disable TAA if image looks blurry. Refer to the [PCGW entry](https://www.pcgamingwiki.com/wiki/GRID_Legends#Anti-aliasing_.28AA.29) | [1](https://github.com/user-attachments/assets/cc2fe998-4b22-478e-892d-09cda8c26c62) |  
 | Gripper | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/1e39b1c6-25ca-4759-a3f5-938709ab0069)|
 | [Guardians of the Galaxy](Guardians-of-the-Galaxy) |  ✔️  | |  DLSS | **Yes** to DLSS inputs and set `Dxgi=false` under `[Spoofing]` – critical for proper performance | [1](https://github.com/user-attachments/assets/2b5620bc-7a85-442c-ac68-7c6075fdbdec) |
-| Gungrave G.O.R.E | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
+| Gungrave G.O.R.E | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/19341cb7-2155-467b-82c7-f83f5f630c73) |
 | Gun Jam | ✔️ | | DLSS || [1](https://github.com/user-attachments/assets/abc80f9e-16bb-44ee-9309-6bd9b33410bd)|
+| GYLT | ✔️ | | FSR2 |  | [1](https://github.com/user-attachments/assets/55f3d192-d8a1-4e13-b8fc-57dc2f7849c4) |
 | Haste | ✔️ |  |  DLSS, FSR2 | **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/045adedd-69af-4e7d-bea8-8e3014c6d072)|
 | [Hellblade: Senua’s Sacrifice](Hellblade:-Senua's-Sacrifice) |  ✔️  | ✅ | DLSS | Use `dxgi.dll`, OptiFG, hudfix=true. | [1](https://github.com/user-attachments/assets/030309d2-1c6f-47d8-96fa-0b81635dc245) <br>🐧[1](https://github.com/user-attachments/assets/d8181e47-fb07-4ed6-a4fb-23f29209c26b) |
 | Hellbreak | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/b69fa37f-a831-4e54-9006-851b3e366446)|
@@ -393,9 +394,10 @@ TEMPLATE FOR NEW ENTRIES
 | Layers of Fear (2023) | ✔️ | |  DLSS, FSR2, XeSS |  | [1](https://github.com/user-attachments/assets/09784440-623a-415c-a20b-b26370e982bb) [2](https://github.com/user-attachments/assets/6631b63b-82d6-47a0-a908-162222293bae) [3](https://github.com/user-attachments/assets/3872ffa2-c664-483c-82cc-e6385152ea44) [4](https://github.com/user-attachments/assets/e5421668-fc0d-4f96-9db7-f262da0a899a) |
 | LEGO Builder’s Journey | ✔️ | ✅ |  DLSS | Requires [Fakenvapi](Fakenvapi) | [1](https://github.com/user-attachments/assets/d9bb1b0c-dd1f-4732-8f95-ff10b74980eb) <br>🐧[1](https://github.com/user-attachments/assets/753344dd-dbd6-4ddc-b0eb-835ad29f3312) |
 | LEGO Horizon Adventures | ✔️ | |  DLSS |   | [1](https://github.com/user-attachments/assets/58c86f9a-e77a-4dbd-8d1f-25c388b4483b)|
-| [Lies of P](Lies-of-P) |  ✔️  |  | DLSS, FSR3.1  | **Officially supported game** | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
+| [Lies of P](Lies-of-P) | ✔️ |  | DLSS, FSR3.1  | **Officially supported game** | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/b8dce327-5eec-47ea-aae8-5a19fdc2e278)|
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
-| Like A Dragon: Infinite Wealth |  ✔️  |  | DLSS  |   |
+| Like A Dragon: Infinite Wealth | ✔️ |  | DLSS |   |
+| Like a Dragon: Pirate Yakuza in Hawaii | ✔️ |  | DLSS, FSR2/3, XeSS |   | [1](https://github.com/user-attachments/assets/628f6e7c-2927-4542-a2e8-cdc00a36a13b) |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/e12d4159-c65c-48d0-b57f-6349fda85ffc) |
 | Liminalcore | ✔️ | | DLSS, FSR3 | FSR Inputs require [FSR3.1 inputs crash fix](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini  | [1](https://github.com/user-attachments/assets/ee1cd8f9-d829-40bf-bb16-01fc871b7e5f)|
 | Little Nightmares III |  ✔️  |  | DLSS, XeSS  |   | [1](https://github.com/user-attachments/assets/45e87563-2af0-4262-b854-605dd2ef78d7) [2](https://github.com/user-attachments/assets/da4b018f-ff41-4649-b317-4eff106f0c96) |
@@ -577,6 +579,7 @@ TEMPLATE FOR NEW ENTRIES
 | [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered) | ✔️ | ✅ | DLSS, FSR3, XeSS | **Officially supported game**, FSR3.1 inputs might require setting `StreamlineSpoofing=false` if crashing | [1](https://github.com/user-attachments/assets/910eba1e-451d-410a-9dd5-3295684747b6) [2](https://github.com/user-attachments/assets/54469105-b56c-4f32-b193-5b1976e2d6b0) <br>🐧[1](https://github.com/user-attachments/assets/e68b5965-a459-4215-bd3a-877b636123be) [2](https://github.com/user-attachments/assets/c3d0cafb-6804-4139-be79-3b0bbd18bdb7) [3](https://github.com/user-attachments/assets/a262eae7-d999-434c-878b-64558c515f48) |
 | [The First Berserker: Khazan](The-First-Berserker-Khazan) |  ✔️  |  | DLSS, FSR3.1, XeSS | **Officially supported game**. Requires [Fakenvapi](Fakenvapi) for DLSS inputs. | [1](https://github.com/user-attachments/assets/d72a50f5-848c-467e-9857-232a0e72f3be) |
 | The Invincible | ✔️ | ✅ | FSR2, DLSS | For DLSS Inputs please refer to [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/e3389d1a-6fd2-4e9b-93fd-c20c7a7c3a80) [2](https://github.com/user-attachments/assets/9ca9c9cc-740e-4753-b7ed-0fd03b22d1dc) |
+| The Killing Antidote | ✔️ | | DLSS |  | [1](https://github.com/user-attachments/assets/1b55745b-ad69-43e1-a3f2-85ddd0cffb1c) |
 | The Last Caretaker | ✔️ | | DLSS, FSR3.1, XeSS | | [1](https://github.com/user-attachments/assets/45eb18d8-a1fa-4975-b5b7-58ae4833e848) [2](https://github.com/user-attachments/assets/e3c6fd4a-79ef-4a32-b138-5eb053a5f7b8) [3](https://github.com/user-attachments/assets/fd1ca388-634e-46d3-b035-308ae4f48075) |
 | The Last of Us Part I | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. Use [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/751828bf-fb95-4bdf-b451-bb59d560c1d2) [2](https://github.com/user-attachments/assets/0ad76971-9ece-4f54-878e-b79a5a306c18) |
 | The Last of Us Part II | ✔️ |  | DLSS, FSR3.1 | **Officially supported game**. | |
@@ -616,13 +619,15 @@ TEMPLATE FOR NEW ENTRIES
 | Unholy | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/db10b55f-c66d-4034-ab0d-de4a07d08a38)  [2](https://github.com/user-attachments/assets/ca5127ff-aa46-4c65-ae84-ac358d221af6)|
 | Unknown 9: Awakening | ✔️ | | FSR2 | | [1](https://github.com/user-attachments/assets/01bc0198-9c3f-410b-9f07-b8db0722a6c7)|
 | Until Dawn | ✔️ | | DLSS | **Officially supported game**. Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker in some scenes. FSR3 crashes to desktop and will prevent loading of game unless `Fsr3=false` is set in OptiScaler.ini. | [1](https://github.com/user-attachments/assets/371976fb-a235-4920-a89c-138348144cdc)|
-| Valkyrie Elysium | ✔️ | |  DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
+| Valkyrie Elysium | ✔️ | | DLSS |     | [1](https://github.com/user-attachments/assets/0bedfb79-15a1-4705-9311-6182f93b4d6f) |
 | Valor Mortis (playtest) | ✔️ |  | DLSS, FSR 3.1, XeSS | | [1](https://github.com/user-attachments/assets/e8d71995-2f28-45b4-9901-46b7ee77d187) [2](https://github.com/user-attachments/assets/e9f5cb16-9ee4-43fd-8f0d-dd607d83cc66)|
 | Vampire: The Masquerade - Bloodlines 2 | ✔️ | | DLSS, FSR3.1 |     | [1](https://github.com/user-attachments/assets/b2210118-80d3-4453-8e01-4aeed9dadf3d) [2](https://github.com/user-attachments/assets/6444d5d8-5821-423b-9d66-cd5ba30c7f45) |
 | Vindictus: Defying Fate | ✔️ |  | DLSS | Choosing FSR in game will crash the game (Windows 11) |[1](https://github.com/user-attachments/assets/5c6193db-7c22-4672-b657-5b55008c3787) | 
-| Visions of Mana |  ✔️  |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in OptiScaler.ini |   |
-| VLADiK BRUTAL|  ✔️  | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/384d9f3c-c17f-4d85-a79d-b566f5d8deea) |
+| Virtua Fighter 5 R.E.V.O. World Stage | ✔️ | | DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/41a0b21c-39a7-41f6-ab12-cf59bc866b66) |
+| Visions of Mana | ✔️ |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in OptiScaler.ini |   |
+| VLADiK BRUTAL | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/384d9f3c-c17f-4d85-a79d-b566f5d8deea) |
 | VOID/BREAKER | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/318fdee5-4ca3-4f7b-a234-763698da0ff2) <br>🐧[1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
+| Voidtrain | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/ac40bd3a-a7fa-443d-bb33-fd7e38795a7f) |
 | VOIN | ✔️ | | DLSS, XESS | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/9a78ca81-44e5-49dd-8b26-8461403d8e30) [2](https://github.com/user-attachments/assets/c90b93e0-db13-44e3-9fa6-b5d9806b4e29)|
 | Wanted: Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide | ✔️ |  | FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [2](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) [3](https://github.com/user-attachments/assets/fd780d3a-8334-4efd-aba3-5faaa65c95b1) |
