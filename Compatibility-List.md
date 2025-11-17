@@ -184,6 +184,7 @@
 [The Callisto Protocol](The-Callisto-Protocol)  
 [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered)  
 [The First Berserker: Khazan](The-First-Berserker-Khazan)   
+[The Last of Us Part II Remastered](The-Last-of-Us-Part-II-Remastered)  
 [The Medium](The-Medium)   
 [The Midnight Walk](The-Midnight-Walk)  
 [The Outer Worlds: Spacer's Choice Edition](The-Outer-Worlds-Spacers-Choice-Edition)  
