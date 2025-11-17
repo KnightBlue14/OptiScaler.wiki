@@ -627,7 +627,7 @@ TEMPLATE FOR NEW ENTRIES
 | Visions of Mana | ✔️ |  | FSR2 | Check the FSR2 pattern matching under inputs or set `Fsr2Pattern=true` in OptiScaler.ini |   |
 | VLADiK BRUTAL | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/384d9f3c-c17f-4d85-a79d-b566f5d8deea) |
 | VOID/BREAKER | ✔️ | ✅ | DLSS |  | [1](https://github.com/user-attachments/assets/318fdee5-4ca3-4f7b-a234-763698da0ff2) <br>🐧[1](https://github.com/user-attachments/assets/a2d4de05-6d98-4342-823e-8317406350e9) |
-| Voidtrain | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/ac40bd3a-a7fa-443d-bb33-fd7e38795a7f) |
+| Voidtrain | ✔️ |  | DLSS | Use DX12 mode in settings, DX11 mode requires [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/ac40bd3a-a7fa-443d-bb33-fd7e38795a7f) |
 | VOIN | ✔️ | | DLSS, XESS | Create shortcut with -dx12 launch parameter | [1](https://github.com/user-attachments/assets/9a78ca81-44e5-49dd-8b26-8461403d8e30) [2](https://github.com/user-attachments/assets/c90b93e0-db13-44e3-9fa6-b5d9806b4e29)|
 | Wanted: Dead | ✔️ | |  DLSS |  | [1](https://github.com/user-attachments/assets/9b7ba1a1-f3c8-41a5-8617-a909a78dac5b)|
 | Warhammer 40,000: Darktide | ✔️ |  | FSR3, DLSS, XeSS | **Officially supported game** | [1](https://github.com/user-attachments/assets/9425d082-4300-4873-9874-6e0945bfb1ed) [2](https://github.com/user-attachments/assets/f8891c18-37c2-4907-a97e-4b2721f0faa7) [3](https://github.com/user-attachments/assets/fd780d3a-8334-4efd-aba3-5faaa65c95b1) |
