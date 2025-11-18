@@ -1,6 +1,52 @@
 [cols="1,1"]
 |===
 |**Version**
+|0.9-pre5
+
+|**Filename**
+|`+dxgi.dll+`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, XeSS, FSR3.1
+
+|**Settings**
+|`Dxgi=false` recommended for AMD/Intel
+
+|**FG-Settings**
+|-
+
+|**Known Issues** 
+a|
+* An annoying notification `Warning: You are running an unsupported video driver, please update your driver for optimal performance.` might show up and persist
+** Caused by Dxgi spoofing being enabled - recommended to disable with `+Dxgi=false+` in OptiScaler.ini (or No to DLSS inputs) and just use FSR3/XeSS inputs
+** or get rid of it by **disabling Ubisoft Overlay** - Click on your profile in the Ubisoft App, than settings, interface and uncheck Enable overlay in the compatible games
+* Spoofing doesn't unlock DLSS FG with Nukems nor DLSSG via SL
+* FSR 3.1 FG inputs are crashing
+
+|**Notes**  
+a| 
+* *Title Update 1.1.0 "VALLEY OF MEMORY"* added DLSS-FG, FSR FG and XeFG - OptiFG is no longer needed
+** To unlock XeFG for all GPUs, requires updating to latest XeSS 2.1 SDK files (bundled with latest Opti already)
+* *Recommended for AMD* - no spoofing, FSR3.1/XeSS inputs + native XeFG
+
+
+|**Reported By**
+|TheRazerMD
+|=== 
+
+---
+
+Old game versions
+
+[cols="1,1"]
+|===
+|**Version**
 |0.9.0-pre3 (20250911)
 
 |**Filename**
