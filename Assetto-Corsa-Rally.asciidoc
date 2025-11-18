@@ -24,6 +24,7 @@
 |**Known Issues**
 a|
 * FSR 3.1 inputs require https://github.com/optiscaler/OptiScaler/wiki/Unreal-Engine-Tweaks#when-using-fsr31-inputs-and-the-game-is-crashing[this 3.1 inputs crashing fix], otherwise crash on switch - or just disable them with `EnableFfxInputs=false` in **Optiscaler.ini**  
+** Create *Engine.ini* in `+%LOCALAPPDATA%\acr\Saved\Config\Windows+`, add the commands and make it *read-only*
 
 |**Notes**
 |-
