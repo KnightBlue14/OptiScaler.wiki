@@ -172,6 +172,7 @@
 [Silent Hill f](Silent-Hill-f)   
 [Skyrim Special Edition](Skyrim-SE)   
 [Spirit of the North 2](Spirit-of-the-North-2)  
+[S.T.A.L.K.E.R. 2: Heart of Chornobyl](S.T.A.L.K.E.R.-2-Heart-of-Chornobyl)   
 [STALKER "Enhanced" Editions](STALKER-Enhanced-Editions)  
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
