@@ -1,0 +1,36 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9.0-pre5
+
+|**Filename**
+|`dxgi.dll`, `winmm.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|AMD
+
+|**Inputs**
+|DLSS, XeSS, FSR3.1
+
+|**Settings**
+|`Dxgi = false` recommended for AMD/Intel
+
+|**FG-Settings**
+a|* FG Source: FSR 3.1 FG / DLSSG via Streamline
+* FG Output: XeFG
+
+|**Known Issues**
+a|* Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs instead with `Dxgi=false` or see the notes section for a workaround.
+
+
+|**Notes**
+a|* Recommend turning off spoofing for AMD/Intel and just using FSR3.1 upscaling/FG inputs
+* DLSS(G) inputs without the performance penalty require https://github.com/optiscaler/OptiPatcher[OptiPatcher].
+* XeSS input only works for XeSS output or FSR4 output.
+
+|**Reported By**
+|san9
+|=== 
