@@ -120,12 +120,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **506**  
+> **Working** :muscle: – **507**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 17 November 2025_
+> _Last updated – 20 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -158,8 +158,8 @@ TEMPLATE FOR NEW ENTRIES
 | Arons Adventure | ✔️ |  | DLSS, FSR2 | | [1](https://github.com/user-attachments/assets/d1116d3b-61e4-4a31-bd66-7010c555e6d4)|
 | Ashgard : Infinity Mask | ✔️ | | DLSS, FSR3.1, XESS | | [1](https://github.com/user-attachments/assets/3e58b6ad-24f6-49fe-9e26-c1188a0fe352) [2](https://github.com/user-attachments/assets/b40d21f3-7abe-4d3b-975a-e7d707e4fd5c)|
 | ASKA | ✔️ | ✅ | DLSS, FSR |  **Dx11 game**, use FSR3.X/4 w/Dx12. | [1](https://github.com/user-attachments/assets/374bfd3d-c5e9-4d2c-9d06-2ad327160aa4) <br>🐧[1](https://github.com/user-attachments/assets/5865a7a3-cd82-4ea8-8f66-fb3dfbcf3eae) |
-| [Assassin’s Creed Mirage](Assassin%E2%80%99s-Creed-Mirage) |  ✔️  |  | DLSS, XeSS |   | 
-| [Assassin’s Creed Shadows](Assassin%E2%80%99s-Creed-Shadows) |  ✔️  |  | DLSS |  **Officially supported game**. Need to disable Ubisoft overlay. Click on your profile in the Ubisoft app, than settings, interface and uncheck `Enable overlay in the compatible games`. DLSS inputs and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG works without issues. Don’t use HDR, it causes extreme ghosting. | [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
+| [Assassin’s Creed Mirage](Assassins-Creed-Mirage) | ✔️ |  | DLSS, XeSS, FSR3.1 | Recommended to disable spoofing, use FSR/XeSS inputs + native XeFG (requires updating XeSS files to latest 2.1 SDK, latest Opti already ships with them) | [1](https://github.com/user-attachments/assets/91fa1ece-3376-453e-9897-3defb2a45bb3) [2](https://github.com/user-attachments/assets/0b115930-9aa7-421e-9d47-c4d2687f5db4) [3](https://github.com/user-attachments/assets/8c35ac1e-2036-4e65-a552-392e776d09c3) |
+| [Assassin’s Creed Shadows](Assassins-Creed-Shadows) | ✔️ |  | DLSS, FSR 3.1, XeSS |  **Officially supported game**. Need to disable Ubisoft overlay. Click on your profile in the Ubisoft app, than settings, interface and uncheck `Enable overlay in the compatible games`. DLSS inputs and [Nukem’s](Nukem's-dlssg‐to‐fsr3) FG works without issues. Don’t use HDR, it causes extreme ghosting. | [1](https://github.com/user-attachments/assets/8917fa89-cb67-4e6e-9b96-402301c7ff89) |
 | Assetto Corsa Competizione | ✔️ | ✅ | DLSS | Use `-dx12` to force Dx12 mode, default DX11 mode also works |  [1](https://github.com/user-attachments/assets/6e6c391d-4971-4c6d-b692-c3d91a58aa1b) [2](https://github.com/user-attachments/assets/25eff92c-505f-4068-96c7-a15e30bcd5ab) <br>🐧[1](https://github.com/user-attachments/assets/bf621b61-704a-437f-8773-e316aea8d81f) |
 | Assetto Corsa EVO | ✔️ |  | DLSS |  | [1](https://github.com/user-attachments/assets/6f440340-b829-4502-b982-06467f37b35b) |
 | [Assetto Corsa Rally](Assetto-Corsa-Rally) | ✔️ |  | DLSS, XeSS, FSR3.1 | FSR3.1 inputs require Engine.ini command to stop crashing, check [Compatibility entry](Assetto-Corsa-Rally) | [1](https://github.com/user-attachments/assets/a224f024-2556-4827-8785-46f861ac43f7) [2](https://github.com/user-attachments/assets/d857c027-0bb5-4e5d-bee8-28caee60344b) [3](https://github.com/user-attachments/assets/46311d02-62d5-4689-8ef5-288037b60cb0) |
@@ -534,10 +534,11 @@ TEMPLATE FOR NEW ENTRIES
 | Soulmask | ✔️  |  | DLSS  | Use [Fakenvapi](Fakenvapi), need to enable DLSS from `GameUserSettings.ini` in `%LocalAppData%\WS\Saved\Config\WindowsNoEditor` | [1](https://github.com/user-attachments/assets/f0315d9f-c21f-4780-b5de-ac68612ab854) |
 | Soulslinger: Envoy of Death | ✔️ | | DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix screen flicker issues | [1](https://github.com/user-attachments/assets/035402d9-c057-4171-9640-f90201f98ba6)|
 | Soulstice | ✔️ |  |  DLSS | Run from shortcut with `-dx12` launch parameter, reduce antialiasing to get better quality. Graphics turn white with XeSS (may need rechecking). | [1](https://github.com/user-attachments/assets/dbf768c7-82ba-4983-806f-3304045a2cea)|
-| South of Midnight |  ✔️ | |   DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) [2](https://github.com/user-attachments/assets/d226f10e-f4f6-4e9a-9952-75b8403ebf2a) |
+| South of Midnight | ✔️ | | DLSS | Use [Fakenvapi](Fakenvapi) to expose DLSS input | [1](https://github.com/user-attachments/assets/1e755352-42e0-4cb6-9078-bcff0ae21541) [2](https://github.com/user-attachments/assets/d226f10e-f4f6-4e9a-9952-75b8403ebf2a) |
 | [Spirit of the North 2](Spirit-of-the-North-2) | ✔️ | | FSR3.1, DLSS | | [1](https://github.com/user-attachments/assets/c7beb266-6654-4393-9d1e-5521e47ac9c9) [2](https://github.com/user-attachments/assets/44565865-50d3-4a14-b3f1-14d09b8ca841) [3](https://github.com/user-attachments/assets/8d03b785-ad6f-4dc5-843c-e5baa1d33e96) |
 | Spirit X Strike | ✔️ | | FSR3.1 | | [1](https://github.com/user-attachments/assets/d0990699-e33d-4d1d-9fe9-32ea9a13239a) [2](https://github.com/user-attachments/assets/a3845681-ea10-4f97-ae2e-b41d34c29c40)|
 | Split Fiction |  ✔️  |  | FSR3 |   | [1](https://github.com/user-attachments/assets/17cecd7d-0c5a-4d9c-a96d-80e6dab1683a) |
+| SpongeBob SquarePants: Titans of the Tide | ✔️ | | DLSS, FSR3.1, XeSS |  | [1](https://github.com/user-attachments/assets/ca543bce-45de-4290-9efa-fd3cb23690f8) [2](https://github.com/user-attachments/assets/569e91af-18bf-42d8-9441-a9e56b2c2cb2) [3](https://github.com/user-attachments/assets/e9105e02-3952-4d22-b52c-c11f2b88ad1a) |
 | SPRAWL | ✔️ |  | DLSS |  Run from shortcut with `-dx12` launch parameter, DX11 version requires checking [UE DX11 note](#fsr4-shimmering-on-unreal-engine-dx11) | [1](https://github.com/user-attachments/assets/1359a50a-8a23-4575-a0a0-7bf9fbf1f956) [2](https://github.com/user-attachments/assets/67ab8000-0cd4-4a3a-8332-ab867a5b9d1f) [3](https://github.com/user-attachments/assets/1bb8c700-ffa0-485f-ad37-4c04ce9eb058) |
 | Starfield |  ✔️  | ✅ | DLSS  | | [1](https://github.com/user-attachments/assets/cb33af99-56a6-4c18-991a-ed5a6ff3564d) <br>🐧[1](https://github.com/user-attachments/assets/0e8cd439-d6e5-416f-88af-11b40a36b538) |
 | Star Overdrive | ✔️ | ✅ | FSR3,DLSS | | [1](https://github.com/user-attachments/assets/fdb8ef53-7277-4ac2-b634-749d8b4483cd) <br>🐧[1](https://github.com/user-attachments/assets/16f72d94-9d80-4718-8745-1d49b26e0a08) |
