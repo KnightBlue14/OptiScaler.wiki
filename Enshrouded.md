@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre5
+
+|**Filename**
+|`winmm.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, XeSS (only for Arc?), FSR3 (not supported)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* FSR 3.1 shimmers a lot - Velocity Texture Format unsupported
+
+|**Notes**
+a|
+* Game runs on Vulkan
+
+|**Reported By**
+|-
+|=== 
