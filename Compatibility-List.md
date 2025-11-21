@@ -61,7 +61,8 @@
 ## E
 [Echo Point Nova](Echo-Point-Nova)  
 [Echoes of the End](Echoes-of-the-End)  
-[Elden Ring](Elden-Ring-(ERSS‐FG))    
+[Elden Ring](Elden-Ring-(ERSS‐FG))  
+[Enshrouded](Enshrouded)  
 [Epic Mickey: Rebrushed](Epic-Mickey-Rebrushed)  
 [Escape from Tarkov (SPT)](Escape-from-Tarkov-(SPT))  
 
