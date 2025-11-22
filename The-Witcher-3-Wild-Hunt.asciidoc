@@ -23,7 +23,8 @@ a|* OptiFG -> XeFG: Resource Blocking enabled
 * FSR FG via Nukems
 
 |**Known Issues**
-|-
+a|
+* If you're trying to use OptiFG for XeFG, it requires using default Gamma
 
 |**Notes**
 a|* Run in DirectX 12 mode.
