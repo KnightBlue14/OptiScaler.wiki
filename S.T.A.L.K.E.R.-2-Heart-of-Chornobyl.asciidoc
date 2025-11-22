@@ -24,6 +24,7 @@ a|* FG Source: FSR 3.1 FG / DLSSG via Streamline
 
 |**Known Issues**
 a|* Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs instead with `Dxgi=false` or see the notes section for a workaround.
+* Intel Arc GPUs seem to present weird colour "rainbow" artifacts when spoofing. Set `Dxgi=false`.
 
 
 |**Notes**
