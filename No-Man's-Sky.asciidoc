@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre13
+|0.7.9, 0.9
 
 |**Filename**
 |`dbghelp.dll`
@@ -10,10 +10,10 @@
 |Win 11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950XT, 9070XT
 
 |**Inputs**
-|DLSS, FSR2 (not supported)
+|DLSS, FSR2 (not supported), XeSS
 
 |**Settings**
 |-
@@ -30,12 +30,14 @@ a|
 |**Notes**
 a|
 * Since the game was updated with XeSS, XeSS inputs can be used without spoofing
-* Pre12 and Pre13 Nightlies + Fakenvapi 1.3.4 + Nukems 0.130 seem to work fine for AMD/Intel, broken rendering and such issues when using DLSS inputs have been fixed
+* Pre12 and Pre13 Nightlies + Fakenvapi 1.3.4 + Nukems 0.130 seem to work fine for AMD/Intel, broken rendering and such issues when using DLSS inputs have been fixed - https://github.com/user-attachments/assets/073837d3-82fb-4457-892c-46872960ca32[Screenshot]
 
 
 |**Reported By**
 |TheRazerMD
 |=== 
+
+* Broken rendering examples - https://github.com/user-attachments/assets/8417f8b5-efdc-4f01-b1f3-0ee010164b7d[1], https://github.com/user-attachments/assets/1e48cb54-89d4-40c2-9890-98009280e343[2], https://github.com/user-attachments/assets/b622aab1-84ee-483f-9eaa-c69f60ad6595[3]
 
 ---
 
@@ -73,37 +75,3 @@ Playing on a 4K 240Hz monitor, FPS increased from approximately 100-120 FPS (usi
 |VeryInky
 |===
 
----
-
-[cols="1,1"]
-|===
-|**Version**
-|Nightly 2025 02 12
-
-|**Filename**
-|winmm.dll
-
-|**OS**
-|-
-
-|**GPU**
-|RTX 2070 Super
-
-|**Inputs**
-|DLSS
-
-|**Settings**
-|Either use the default settings for spoofing OR set both ``Dxgi`` and ``Vulkan`` to true.
-
-|**FG-Settings**
-|Nukem's dlssg-to-fsr3
-
-|**Known Issues**
-|FG constantly disabling itself. DLSS Upscaling by itself might cause low fps after alt-tabbing. Trying to open the Opti's overlay when DLSSG is active will freeze the game.
-
-|**Notes**
-|Wrong spoofing option will make DLSSG not show up in the options and you will see vulkan errors in the log.
-
-|**Reported By**
-|FakeMichau
-|===
