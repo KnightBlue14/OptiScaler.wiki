@@ -16,7 +16,7 @@
 |DLSS, XeSS, FSR3.1
 
 |**Settings**
-|`Dxgi = false` recommended for AMD/Intel
+|`Dxgi = false` for AMD/Intel
 
 |**FG-Settings**
 a|* FG Source: FSR 3.1 FG / DLSSG via Streamline
