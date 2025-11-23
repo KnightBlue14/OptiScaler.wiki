@@ -36,7 +36,7 @@
 >  <summary><b>Click here for more info</b></summary>
 >  
 > * _**FSR 4.0.2 requires [Proton-EM 10.0-2D](https://github.com/Etaash-mathamsetty/Proton/releases/tag/EM-10.0-2D) or any other newer which supports FSR 4.0.2/FFX SDK 2.0.0 in order to work**_  
-> * FFX SDK 2.0 (which Opti 0.7.9 uses) now comes with the Upscaler dll which contains built-in FSR 4.0.2 also. To downgrade back to FSR 4.0.0, you'll have to just replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8. 
+> * FFX 2.0 SDK (which Opti 0.7.9+ uses) now comes with the `Upscaler dll` which also contains built-in FSR 4.0.2. To downgrade back to FSR 4.0.0, you'll also have to replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8, along with providing the `amdxcffx64.dll`. 
 >  
 > Setup guide is for Linux Proton with FSR4 
 > * Use [ProtonUp-QT](https://github.com/DavidoTek/ProtonUp-Qt) or similar to download and install a supported version of proton for steam games. When installing a new version with steam make sure that steam is closed or restart steam to access the installed version.
@@ -83,6 +83,7 @@
 > * Not present in God of War Ragnarok  
 > 
 > **„FIX“** – either try switching to a lower preset like Quality/Balanced, or download the FSR4.0.0 `amdxcffx64.dll` and place it in the same folder as `OptiScaler.dll`. OptiScaler will use the local 4.0.0 DLL instead of the global driver 4.0.1 for that particular game.  
+> * _FFX 2.0 SDK (which Opti 0.7.9+ uses) now comes with the `Upscaler dll` which also contains built-in FSR 4.0.2. To downgrade back to FSR 4.0.0, you'll also have to replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8, along with providing the `amdxcffx64.dll`._  
  
 >  
 > </details>
