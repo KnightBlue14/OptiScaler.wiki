@@ -19,7 +19,9 @@
 |`Auto Exposure ON` for XeSS
 
 |**FG-Settings**
-|`FGType=optifg`
+a|
+* OptiFG needed
+* OptiFG -> XeFG requires disabling Dilated Motion Vectors (red text) - devs block this from Engine.ini, so requires using https://github.com/optiscaler/OptiPatcher[OptiPatcher]
 
 |**Known Issues**
 |XeSS needs **Auto Exposure ON** in overlay - otherwise flickery (or `Autoexposure=true` in nvngx.ini) 
