@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9.0-pre4
+|0.9-pre4, 0.9-pre5
 
 |**Filename**
 |`dxgi.dll`
@@ -19,12 +19,14 @@
 |-
 
 |**FG-Settings**
-a|* OptiFG -> XeFG: Resource Blocking enabled
-* FSR FG via Nukems
+a|
+* *OptiFG -> XeFG* + *HUDfix* active with limit 1 + *Resource Blocking* enabled (under Advanced OptiFG settings)
+** OptiFG also requires default Gamma/Brightness
+* *FSR FG via Nukems*
 
 |**Known Issues**
 a|
-* If you're trying to use OptiFG for XeFG, it requires using default Gamma
+* If you're trying to use OptiFG for XeFG, it requires using *default Gamma/Brightness*
 
 |**Notes**
 a|* Run in DirectX 12 mode.
