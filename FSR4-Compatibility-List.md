@@ -121,12 +121,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **508**  
+> **Working** :muscle: – **509**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 22 November 2025_
+> _Last updated – 27 November 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -399,6 +399,7 @@ TEMPLATE FOR NEW ENTRIES
 | [Lies of P](Lies-of-P) | ✔️ |  | DLSS, FSR3.1  | **Officially supported game** | [1](https://github.com/user-attachments/assets/21917947-d1e0-453e-8270-e4f6540a442a) [2](https://github.com/user-attachments/assets/07f93d6f-a635-4426-ab87-3bb93d857957) [3](https://github.com/user-attachments/assets/79cddf13-9434-4057-bfc6-22c52fd546a5) |
 | Lightyear Frontier | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/2c9b88ca-1dd3-4d1a-b526-ff4acbeaf941)|
 | Like A Dragon: Infinite Wealth | ✔️ |  | DLSS |   |
+| Like a Dragon: Ishin! | ✔️ |  | DLSS, XeSS |   | [1](https://github.com/user-attachments/assets/99a38571-97d0-40df-a216-69bfcb85a251) [2](https://github.com/user-attachments/assets/ca066e71-d0c5-4c93-b27f-7640462a16f5) |
 | Like a Dragon: Pirate Yakuza in Hawaii | ✔️ |  | DLSS, FSR2/3, XeSS |   | [1](https://github.com/user-attachments/assets/628f6e7c-2927-4542-a2e8-cdc00a36a13b) |
 | Like a Dragon Gaiden: The Man Who Erased His Name | ✔️ |  | DLSS | | [1](https://github.com/user-attachments/assets/e12d4159-c65c-48d0-b57f-6349fda85ffc) |
 | Liminalcore | ✔️ | | DLSS, FSR3 | FSR Inputs require [FSR3.1 inputs crash fix](Unreal-Engine-Tweaks#when-using-fsr31-inputs-game-is-crashing) or just disable them with `Fsr3=false` and `Ffx=false` in OptiScaler.ini  | [1](https://github.com/user-attachments/assets/ee1cd8f9-d829-40bf-bb16-01fc871b7e5f)|
