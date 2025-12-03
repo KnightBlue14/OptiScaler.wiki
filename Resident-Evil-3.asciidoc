@@ -23,7 +23,6 @@
 
 |**Known Issues**
 a|
-* FSR4 doesn't work, image corrupted
 * REF can't isolate the HUD, so HUD also gets upscaled
 
 |**Notes**
