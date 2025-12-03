@@ -13,7 +13,7 @@
 |RX 6950XT, 9070XT
 
 |**Inputs**
-|XeSS, DLSS
+|XeSS + DLSS with REFramework
 
 |**Settings**
 |`Dxgi=false` if on AMD/Intel
