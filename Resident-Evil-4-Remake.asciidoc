@@ -13,7 +13,7 @@
 |RX 6950XT, 9070XT
 
 |**Inputs**
-|Built-in FSR2.1 (not supported), XeSS, DLSS  
+|Built-in FSR2.1 (not supported), XeSS + DLSS with REFramework  
 
 |**Settings**
 |`Dxgi=false` if on AMD/Intel
