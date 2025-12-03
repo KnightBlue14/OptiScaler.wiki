@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|v0.7.7-pre12_20250630
+|v0.9-pre5
 
 |**Filename**
 |`dxgi.dll`
@@ -10,31 +10,50 @@
 |Windows 11 24H2
 
 |**GPU**
-|Radeon RX 7900 XTX
+|Radeon RX 7900 XTX, 9070XT
 
 |**Inputs**
 |DLSS 3.5, FSR 3.0
 
 |**Settings**
-|-
+|`Dxgi=false`
 
 |**FG-Settings**
-|Nukem's DLSSG
+a|
+* Nukem's DLSSG
+* DLSSG via SL -> FSR-FG/XeFG
 
 |**Known Issues**
 a|
 * If using DLSS inputs keeps crashing, try enabling `RestoreComputeSignature=true` or `RestoreGraphicSignature=true` in **Optiscaler.ini** (or `Restore Compute/Graphic Root Signature` under Root Signatures menu in Opti Overlay)  
-* For MH Rise, `RestoreComputeSignature=true` was enough to fix DLSS crashes  
 * To fix GUI with DLSS inputs (with/without FG), user reported `RestoreComputeSignature=true` was enough (or `Restore Compute Root Signature` under Root Signatures menu in Opti Overlay)
-* For this game, OptiFG works but it has a lot of ghosting/garbling around the HUD and characters. (Regardless of using FG HUD Fix; please see the Notes section for a solution.)
+* +++<del>For this game, OptiFG works but it has a lot of ghosting/garbling around the HUD and characters. (Regardless of using FG HUD Fix; please see the Notes section for a solution.)</del>+++ - *Outdated since the game has since then added DLSS-FG which can be used for converting to FSR-FG or XeFG*
+* DLSS preset scaling seems to be completely random - DD2 Ultra Performance in-game is Performance, Performance is Ultra Quality, Balanced is Quality, Quality is Balanced (e.g. _if you want Quality as 1.5 scaling, you need to select Balanced in-game - verifiable through Opti overlay in the bottom left_)
+** FSR 3.0 presets are completely fine
 
 |**Notes**
 a|
-* Requires REFramework to work
+* *Requires REFramework to work*
+* _Also *recommended to change REF overlay's shortcut to `Delete` or any other button* in `Configuration - Menu key` as both REF and Opti use *Insert* as the default shortcut key_
+
+---
+
+* *Install method*
+** Download **REFramework** https://github.com/praydog/REFramework-nightly/releases[REF Nightly] (_find the appropriate game file under Assets_)  
+** Extract *REFramework* and *OptiScaler files* to the game folder
+** Keep *REFramework* as default `dinput8.dll`
+** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
+** _Set `Dxgi=false` if on *AMD/Intel* as SL Spoof already unlocks everything DLSS related (Opti 0.9 already applies this)_
+** _https://github.com/user-attachments/assets/cda04c89-3c45-4937-bb98-f40f501aaa2d[Folder structure] example_
+
+* Optionally, *SpecialK* worked also by downloading it from https://github.com/SpecialKO/SpecialK/releases[SK Github], renaming `SpecialK64.dll` to `*dxgi.dll*` (_same name as OptiScaler_) and putting it in a `plugins` folder
+
+---
+
 * If you want to use Nukem's DLSS-to-FSRG, you'll need both `fakenvapi` and `dlss_to_fsr3_amd_is_better.dll` files within the root folder
-* When you're enabling Nvidia Frame Generation in settings, you cannot toggle Nvidia Low Latency mode when it's active. Instead, you can use LatencyFlex option to reduce the system latency
 * Guide for setting it up on Linux if no menus - https://github.com/optiscaler/OptiScaler/issues/606#issuecomment-3263399290[Linux guide]  
 
 |**Reported By**
 |Andy & btanis20
 |=== 
+
