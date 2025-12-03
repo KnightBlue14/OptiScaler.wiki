@@ -24,8 +24,9 @@
 |**Known Issues**
 a|
 * Game auto enables FSR3 for AMD users (maybe Intel too) which causes *the crash on boot* as their FSR3 inputs by default aren't compatible with Opti 
-** *FIX for stopping FSR3 inputs crashing* - add `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file (check screenshot below, located in `+_%LOCALAPPDATA%\Alabama\Saved\Config\Windows_+` or `+_WinGDK_+`) (might crash on switch to 3rd person perspective)
-** Or disable FSR3 inputs for Opti by setting `+EnableFsr3Inputs=false+` in *OptiScaler.ini* - in that case, you have to use DLSS inputs as they're the only other available (_recommended to use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to avoid spoofing overhead_)
+** *FIX* - *RECOMMENDED* - *Disable FSR3 inputs* for Opti by setting `EnableFsr3Inputs=false` in *OptiScaler.ini* and *use DLSS inputs* in-game as they're the only other available (_recommended to use https://github.com/optiscaler/OptiPatcher[*OptiPatcher*] to avoid spoofing overhead_)
+** Or if you specifically want FSR3 inputs - add `r.FidelityFX.FSR3.UseNativeDX12=1` to game's `Engine.ini` config file (check screenshot below, located in `+_%LOCALAPPDATA%\Alabama\Saved\Config\Windows_+` or `+_WinGDK_+`) and set `EnableFsr3Inputs=true` in *OptiScaler.ini* (might crash on switch to 3rd person perspective)
+
 * *To prevent crashing past loading screen* - set `ColorResourceBarrier=0` in `Optiscaler.ini` (_seems to be relevant only for DLSS inputs_)
 * *GamePass users* might have to delete the Config folder to reset settings if not working after everything
 * For fixing UW issues where upscaler context breaks in cutscenes/dialogues, check https://github.com/optiscaler/OptiScaler/issues/332#issuecomment-2940618823[link]
@@ -40,9 +41,10 @@ a|
 |congle & 𝔏𝔲𝔠𝔦𝔣𝔢𝔯, TheRazerMD
 |=== 
 
-image::https://github.com/user-attachments/assets/a199f6e4-9ba0-4df8-b275-dd7f1edbe00a[engine ini]
+* *These commands go at the bottom of the Engine.ini if there's text already*
+
+image::https://github.com/user-attachments/assets/f3b9c458-c401-4552-874b-8ed9d7897de6[engine ini]
 
 image::https://github.com/user-attachments/assets/9afccb44-8dad-474e-a56c-abefd1cdea5a[Menu]
-
 
 
