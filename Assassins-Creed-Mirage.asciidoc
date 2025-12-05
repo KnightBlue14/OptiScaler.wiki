@@ -19,7 +19,7 @@
 |`Dxgi=false` recommended for AMD/Intel
 
 |**FG-Settings**
-|-
+|Recommended to just use native XeFG, even FSR3.1 FG seems to be working fine
 
 |**Known Issues** 
 a|
@@ -27,7 +27,6 @@ a|
 ** Caused by Dxgi spoofing being enabled - recommended to disable with `+Dxgi=false+` in OptiScaler.ini (or No to DLSS inputs) and just use FSR3/XeSS inputs
 ** or get rid of it by **disabling Ubisoft Overlay** - Click on your profile in the Ubisoft App, than settings, interface and uncheck Enable overlay in the compatible games
 * Spoofing doesn't unlock DLSS FG with Nukems nor DLSSG via SL
-* FSR 3.1 FG inputs are crashing
 
 |**Notes**  
 a| 
