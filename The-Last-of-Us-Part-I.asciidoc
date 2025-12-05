@@ -1,0 +1,45 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre6
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, FSR 3.1 + FG
+
+|**Settings**
+|-
+
+|**FG-Settings**
+a|
+* FSR 3.1 FG -> XeFG/FSR-FG
+
+|**Known Issues**
+a|
+* Due to the game's skill issue code, *using XeFG requires a bit of extra work*
+
+* **How to use XeFG properly**
+** Rename `sl.common.dll` to something like `*sl.common.dll.bak*` - this will disable Streamline (and DLSS)
+** Use *FSR 3.1 in game settings* (which you can convert to DLSS in Opti Overlay if Nvidia)
+** Set *FG Source* to `FSR3.1 FG` and *FG Output* to `XeFG` in Opti Overlay, press *Save INI*
+** **Enable Frame Generation in game settings** and **restart the game**
+
+* Game's a bit busted, so it might crash when enabling FG in game settings, but should work fine on next boot
+* *Due to spaghetti code, game might send garbage HUDless initially* - can be verified with Show Detected UI option where Joel and co. will also be pink instead of just the HUD/UI
+** **Fixed with retoggling FG (or restarting the game)**
+
+|**Notes**
+a|
+* *_Spaghetti code!_*
+
+|**Reported By**
+|Bayu, Keu, TheRazerMD
+|=== 
