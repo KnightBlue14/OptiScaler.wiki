@@ -1,8 +1,9 @@
 > [!IMPORTANT]
-> **This is `not` a complete list of games supported by OptiScaler.**
+> **This is `not` a complete list of games supported by OptiScaler.**  
 >
 > OptiScaler is compatible with most games that support `DLSS 2+`, `FSR 2+` or `XeSS`.   
-> The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.
+> The list below includes tested games, configuration options and reported issues with possible workarounds shared by our community members.  
+> _**Click the game entry to open it!**_
 
 > [!TIP]
 > If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
@@ -11,7 +12,7 @@
 > For compatibility of Nukem's dlssg-to-fsr3, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
 
 > [!WARNING]
-> _Avoid using ":" in names for new game pages!_
+> _Avoid using `: or ™` and similar in names for new game pages!_
 
 **[Template](CL-Template) for entries**
 
@@ -186,6 +187,7 @@
 [The Callisto Protocol](The-Callisto-Protocol)  
 [The Elder Scrolls IV: Oblivion Remastered](The-Elder-Scrolls-IV-Oblivion-Remastered)  
 [The First Berserker: Khazan](The-First-Berserker-Khazan)   
+[The Last of Us Part I](The-Last-of-Us-Part-I)  
 [The Last of Us Part II Remastered](The-Last-of-Us-Part-II-Remastered)  
 [The Medium](The-Medium)   
 [The Midnight Walk](The-Midnight-Walk)  
