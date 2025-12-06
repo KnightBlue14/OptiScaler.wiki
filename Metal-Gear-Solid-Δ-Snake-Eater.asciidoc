@@ -23,7 +23,7 @@
 
 |**Known Issues**
 a|
-* After some brief testing, it appears that selecting `Optiscaler (Upscaler) -> XeFG` doesn't work. (See Notes section for a solution.)
+* DLSS presets are using different scaling ratios (Quality 75%, Balanced 67%) - can be fixed with https://www.nexusmods.com/metalgearsoliddeltasnakeeater/mods/27[MGSDeltaFix]
 * After extensively playing, it appears that using `Nukem's DLSSG -> FSR-FG via Nukem` is causing Improper Frame Pacing for every other third frame. Reverting to OptiFG alleviated this problem for my rig. (Your mileage may vary, considering that some people aren't experiencing this issue.)
 
 |**Notes**
