@@ -121,12 +121,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **511**  
+> **Working** :muscle: – **512**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 05 December 2025_
+> _Last updated – 08 December 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -657,3 +657,24 @@ TEMPLATE FOR NEW ENTRIES
 | Xuan-Yuan Sword VII | ✔️ | | DLSS | Use Dx12 mode |[1](https://github.com/user-attachments/assets/98b47db6-47fc-4b96-92c9-c7f3cea29f98) |
 | Zombieville USA 3D | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/7846e98d-3aec-4709-87e5-dccb0928e30e) |
 | Zoochosis | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/6d1c9ade-c178-4879-979f-28c10cbffd60) |
+
+---
+
+## Luma Unreal Engine
+
+Separate compatibility table for the pretty cool **Luma Framework** _generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, at the moment it requires DX11 (and might work in UE5 games too)._
+
+* Luma Framework's Github page - [Luma UE](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine)
+* **It's important to check their UE compatibility list as it mentions additional requirements per every tested game** - _adding commands to Engine.ini, requiring specific in-game AA settings etc._
+* Already autoapplied in latest OptiScaler builds, but Luma required `DontUseNTShared=true`, otherwise it would crash on switching to w/Dx12 upscalers
+
+<!--
+TEMPLATE FOR NEW ENTRIES
+| GAME NAME           | ✔️/❌ | ✅/⛔ | DLSS/FSR2/XeSS | Notes go here                | [#](url) |
+-->
+
+| Game | Win | Linux | Inputs | Notes   | Images | 
+| ---- | :-: | :---: | :----: | ------- | :----: |
+| [Remnant: From the Ashes]() | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
+
+
