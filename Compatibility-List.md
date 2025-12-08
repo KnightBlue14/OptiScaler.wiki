@@ -151,6 +151,7 @@
 [Red Dead Redemption](Red-Dead-Redemption)  
 [Red Dead Redemption II](Red-Dead-Redemption-II)  
 [Redout 2](Redout-2)  
+[Remnant From the Ashes](Remnant-From-the-Ashes)  
 [Resident Evil 2](Resident-Evil-2)  
 [Resident Evil 3](Resident-Evil-3)  
 [Resident Evil 4 Remake](Resident-Evil-4-Remake)  
