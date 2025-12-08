@@ -122,7 +122,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **512**  
+> **Working** :muscle: – **513**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -677,5 +677,5 @@ TEMPLATE FOR NEW ENTRIES
 | Game | Win | Linux | Inputs | Notes   | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
 | [Remnant: From the Ashes](Remnant-From-the-Ashes) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, **requires extra Engine.ini commands** - check Luma UE link | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
-
+| [STAR WARS Jedi: Fallen Order](STAR-WARS-Jedi-Fallen-Order) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/cc3f5b42-453c-45c8-a3c6-828b756331ac) [2](https://github.com/user-attachments/assets/82915fd2-8b3d-4503-ad31-1ba4e777bdfb) |
 
