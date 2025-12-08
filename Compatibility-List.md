@@ -47,6 +47,7 @@
 [Crysis 3 Remastered](Crysis-3-Remastered)  
 
 ## D
+[Darksiders III](Darksiders-3)  
 [Dead Island 2](Dead-Island-2)  
 [Dead Space (2023)](Dead-Space-Remake)  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
