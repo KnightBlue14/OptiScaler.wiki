@@ -382,12 +382,12 @@ TEMPLATE FOR NEW ENTRIES
 | Jump Space (formerly Jump Ship) | ✔️ | ✅ |  DLSS  | *Dx11* Online co-op Unity game (no anti-cheat), create shortcut with -force-d3d12 launch paramater to enable DX12 mode | [1](https://github.com/user-attachments/assets/7f3a7aa0-def6-4470-9144-8dd4b68b4ad9) [2](https://github.com/user-attachments/assets/8dc7f278-3bfb-4c01-b15a-7922983e1ae3) <br>🐧[1](https://github.com/user-attachments/assets/3fec454a-d5d0-4c96-b149-56786ea0e0c8) |
 | Jurassic World Evolution 2 | ✔️ |  |  DLSS | Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/6f002b67-474d-49b0-8f14-e19d02d8b917) |
 | Jurassic World Evolution 3 | ✔️ |  |  DLSS |  |  |
-| Jusant |  ✔️  | |  DLSS  | May requiring [Non-Linear sRGB Input](#Image-Quality) to fix flicker if present | [1](https://github.com/user-attachments/assets/f3b6c41b-f11a-4435-b7b3-1f94c4652f4b) |
+| Jusant | ✔️ | |  DLSS  | May requiring [Non-Linear sRGB Input](#Image-Quality) to fix flicker if present | [1](https://github.com/user-attachments/assets/f3b6c41b-f11a-4435-b7b3-1f94c4652f4b) |
 | KARMA: The Dark World | ✔️ | ✅ |  FSR3, DLSS, XeSS |  | [1](https://github.com/user-attachments/assets/4e50ebd2-a7ea-4dd1-aca2-d8fe3694311b)  <br>🐧[1](https://github.com/user-attachments/assets/16afad44-40d8-4f60-883c-a19ddd4ff3c2) |
-| [Keeper](Keeper) |  ✔️  | |  DLSS, XeSS, FSR3.1  | If you want FSR3.1 inputs, check the [Wiki entry](Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
-| Kena: Bridge of Spirits |  ✔️  | ✅ |  DLSS |   |
+| [Keeper](Keeper) | ✔️ | |  DLSS, XeSS, FSR3.1  | If you want FSR3.1 inputs, check the [Wiki entry](Keeper) | [1](https://github.com/user-attachments/assets/6df34cef-31d1-47ff-8a75-2adcd57a59c6) |
+| Kena: Bridge of Spirits | ✔️ | ✅ | DLSS |   | [1](https://github.com/user-attachments/assets/ed7c7de4-8281-4279-9198-51f3b47163a2) |
 | Kiborg | ✔️ | |  DLSS | Enable [Non-Linear sRGB Input](#Image-Quality) to fix flicker | [1](https://github.com/user-attachments/assets/75cfe7df-8d03-4b82-8e0e-8ee1c959576e)|
-| Kingdom Come: Deliverance II |  ✔️  | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). |
+| Kingdom Come: Deliverance II | ✔️ | |  DLSS, FSR3 | **Officially supported game**. On Windows 10 needs [FsrAgilitySDKUpgrade](#directx-12-agility-sdk-for-windows-10). |
 | Kitten Burst | ✔️ | | DLSS | DLSS always enabled no option in game menu | [1](https://github.com/user-attachments/assets/4fa95d5d-76c5-4e64-946d-cf64301ac574)|
 | Kunitsu-Gami: Path of the Goddess | ✔️ | | DLSS | Enable Restore Compute Root Signature to fix graphics corruption (Under Advanced Settings > Root Signatures), FSR3 input is not detected. | [1](https://github.com/user-attachments/assets/3f2a0f91-de63-4741-9689-9d8c59e50911) |
 | Land of the Vikings | ✔️ | | DLSS| Create a shortcut with `-dx12` launch parameter, use Model 5 to reduce shimmering trees. | [1](https://github.com/user-attachments/assets/f6a18948-5fe5-4912-83fd-5b6977167ac2)|
