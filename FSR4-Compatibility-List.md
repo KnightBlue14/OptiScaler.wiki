@@ -122,7 +122,7 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **514**  
+> **Working** :muscle: – **515**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
@@ -299,6 +299,7 @@ TEMPLATE FOR NEW ENTRIES
 | Faraday Protocol | ✔️ || DLSS | Create shortcut with `-dx12` launch parameter | [1](https://github.com/user-attachments/assets/9dc404a9-ca4f-4018-9ada-58eeb07164c4)|
 | Farming Simulator 22  | ✔️ | ✅ |  DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/27d3be1b-b8ad-4b6f-a5f0-6addb904629c) <br>🐧[1](https://github.com/user-attachments/assets/c3cd6d07-3919-4443-bd30-1ab90c02338a) |
 | Farming Simulator 25 | ✔️  | | DLSS, FSR3, XeSS | Ensure Detours API Hooking is enabled in RTSS overlay | [1](https://github.com/user-attachments/assets/4921cc63-d5ec-4bea-9e7f-69b8dbdbba20)|
+| Ferocious | ✔️ | | DLSS | Unity DX11 game | [1](https://github.com/user-attachments/assets/5e59c941-bf61-4dfa-840f-849ad12f02d0) [2](https://github.com/user-attachments/assets/d43b681b-5512-453b-ad09-ff4c3b23b519) |
 | [Final Fantasy VII Rebirth](FINAL-FANTASY-VII-REBIRTH) |  ✔️  | ✅ |  DLSS  | Spoofing within the mod will cause some stutter. It’s needed to be able to use DLSS inputs though. Turning off SAM will help reduce that. | [1](https://github.com/user-attachments/assets/6ee5e3f7-a3f5-47ab-b71f-d9b2e7a71756)  |
 | [Final Fantasy XIV](Final-Fantasy-XIV-Dawntrail) | ✔️ |  |  DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12. Requires [Fakenvapi](Fakenvapi). | [1](https://github.com/user-attachments/assets/86f03747-3a4c-4660-a464-1b9d408034f8) [2](https://github.com/user-attachments/assets/cfb4f0cd-03aa-4bf1-b09c-4b4fd857b188) |
 | [Final Fantasy XVI](FINAL-FANTASY-XVI) |  ✔️  | ✅ |  DLSS, FSR3  | Enable [Non-Linear PQ Input](#Image-Quality) for better image quality  | [1](https://github.com/user-attachments/assets/9295a4b7-3391-4773-8909-2d0abe625a17) [2](https://github.com/user-attachments/assets/4530911f-7c29-4f10-9e0a-e4b79fe69325) |
