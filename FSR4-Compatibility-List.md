@@ -8,6 +8,7 @@
 > * **Windows 10** might need Agility SDK, check [here](#directx-12-agility-sdk-for-windows-10) 
 > ---
 > * Please check the [general compatibility list](Compatibility-List) first for already documented fixes and workarounds (game titles are hyperlinked if existing)  
+> * For **Luma Unreal Engine**, check [Luma UE](#luma-unreal-engine)  
 > * If the game doesn’t expose DLSS inputs, most likely it requires [Fakenvapi](Fakenvapi)  
 > * **Linux** devs managed to get FSR4 FP8 working on RDNA3 – performance overhead explains why no official support (yet?) 
 
@@ -675,6 +676,6 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
-| [Remnant: From the Ashes]() | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
+| [Remnant: From the Ashes](Remnant-From-the-Ashes) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, **requires extra Engine.ini commands** - check Luma UE link | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
 
 
