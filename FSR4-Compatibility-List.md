@@ -122,12 +122,12 @@
 >  ### This is `not` a complete list of games supported by OptiScaler.
 
 > [!TIP]  
-> **Working** :muscle: – **515**  
+> **Working** :muscle: – **524**  
 > **Not working** :skull: – **10**  
 > 
 > _**ATM the only FSR4 games not working are either Anti-Cheat enabled or use Vulkan**_  
 > 
-> _Last updated – 08 December 2025_
+> _Last updated – 10 December 2025_
 
 <!--
 TEMPLATE FOR NEW ENTRIES
@@ -677,8 +677,17 @@ TEMPLATE FOR NEW ENTRIES
 
 | Game | Win | Linux | Inputs | Notes   | Images | 
 | ---- | :-: | :---: | :----: | ------- | :----: |
-| [Darksiders III](Darksiders-3) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/f74dfd85-8d27-44e6-a260-8c267c334abb) [2](https://github.com/user-attachments/assets/1b15141c-ac65-43f7-b6a8-fdee55504dca) |
-| [Remnant: From the Ashes](Remnant-From-the-Ashes) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, **requires extra Engine.ini commands** - check Luma UE link | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
+| [Darksiders III](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/f74dfd85-8d27-44e6-a260-8c267c334abb) [2](https://github.com/user-attachments/assets/1b15141c-ac65-43f7-b6a8-fdee55504dca) |
+| [Little Nightmares](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/f9d31465-d0b6-4d48-89d0-d0166dcb6dba) |
+| [Little Nightmares II](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/089af40d-bae4-41d6-9894-8c8f6999b1cd) |
+| [MOTHERGUNSHIP](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, **requires extra Engine.ini commands** - check Luma UE link | [1](https://github.com/user-attachments/assets/471b35a1-0d4e-4590-b4e3-519a15394034) |
+| [Psychonauts 2](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Requires Dx11**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/f8a80f48-787d-47e4-8a35-801cb08342b7) |
+| [Redeemer Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/95b29b79-3ac2-44be-836c-8a182c3d3993) |
+| [Redout Enhanced Edition](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Requires Dx11**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/ecd51629-9b3f-40ca-ac4e-48e8f9f11efb) |
+| [Remnant: From the Ashes](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, **requires extra Engine.ini commands** - check Luma UE link | [1](https://github.com/user-attachments/assets/8175337c-792d-446b-9bac-ba915071d888) [2](https://github.com/user-attachments/assets/311db8a2-86ac-442f-858b-a2e91f3dc1e2) |
+| [RUINER](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/2ffece28-4af4-47fb-a077-825a8e69ff70) |
+| [Spyro Reignited Trilogy](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/6d570b8b-7b7f-4885-8251-a46915658479) |
 | [STAR WARS Jedi: Fallen Order](STAR-WARS-Jedi-Fallen-Order) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12 | [1](https://github.com/user-attachments/assets/cc3f5b42-453c-45c8-a3c6-828b756331ac) [2](https://github.com/user-attachments/assets/82915fd2-8b3d-4503-ad31-1ba4e777bdfb) |
+| [Styx: Shards of Darkness](Luma-Unreal-Engine-Luma-UE) | ✔️ |  | DLSS | **Dx11 game**, use FSR3.X/4 w/Dx12, **requires extra Engine.ini commands** - check Luma UE link | [1](https://github.com/user-attachments/assets/9987e8f4-5459-464f-aa96-1ea8c6cbe101) |
 
 
