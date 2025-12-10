@@ -24,7 +24,7 @@ a|
 
 |**Known Issues**
 a|
--
+* *_Always check https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine[Luma UE] page if anything special is needed!_*
 
 |**Notes**
 a|
@@ -35,6 +35,7 @@ a|
 ---
 
 * _ASI Loader methods are generally the most compatible, especially if you're using multiple mods_
+* *Open Luma/Reshade overlay* with `Home` and set `Upscaler/Super Resolution` to *DLSS*
 
 ---
 
