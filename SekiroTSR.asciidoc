@@ -4,7 +4,7 @@
 |0.9-pre6
 
 |**Filename**
-|`OptiScaler.asi` recommended
+|_Check below for methods_
 
 |**OS**
 |Win 11 24H2
@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|May be incompatible with non-Steam versions of the game
+|
 
 |**Notes**
 a|
