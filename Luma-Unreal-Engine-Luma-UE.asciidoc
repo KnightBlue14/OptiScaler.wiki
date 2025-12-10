@@ -25,6 +25,7 @@ a|
 |**Known Issues**
 a|
 * *_Always check https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine[Luma UE] page if anything special is needed!_*
+* Might have to set *Vsync OFF* under Vsync Settings in Opti Overlay if there's a Vsync(-like) FPS cap - _seems to be caused by Luma_
 
 |**Notes**
 a|
