@@ -21,6 +21,7 @@
 |**FG-Settings**
 a|* FG Source: FSR 3.1 FG / DLSSG via Streamline
 * FG Output: XeFG
+* Enable NVIDIA Reflex in game settings for XeLL/AL2 injection
 
 |**Known Issues**
 a|* Spoofing for DLSS(G) inputs (`Dxgi=auto`) causes a ~9% performance penalty. Use different inputs instead with `Dxgi=false` or see the notes section for a workaround.
