@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre4
+|0.9-pre6
 
 |**Filename**
 |`OptiScaler.asi` recommended
@@ -26,24 +26,37 @@
 
 |**Notes**
 a|
-* Requires **SekiroTSR mod** to get DLSS inputs which are required for OptiScaler to work _(tested with 1.1.0 version)_
+* Requires **SekiroTSR mod** to get DLSS inputs which are required for OptiScaler to work _(tested with https://www.patreon.com/posts/sekirotsr-v1-1-0-126625276[1.1.0] version)_
 * Recommended to use **both TSR mod and OptiScaler** as **ASIs** with **Ultimate ASI Loader** for **best compatibility**
 
 ---
+* *METHOD 1 - using Ultimate ASI Loader*
 
 1. Extract **SekiroTSR** mod files into the root game folder (where sekiro.exe is located)
-2. Install **ReShade 6.3.3** or newer **with addon support**, which is required by the mod (Mod version 1.1.0 fixed ReShade 6.4+ support)
+2. Install **ReShade 6.3.3** or newer **with addon support**, which is required by the mod.
 3. **Rename** ReShade's `dxgi.dll` to **`ReShade.asi`**
-4. Install **OptiScaler** as **`OptiScaler.asi`** _(**No** to spoofing)_ or just rename `+OptiScaler.dll+`
+4. Install **OptiScaler** as **`OptiScaler.asi`** or just rename `+OptiScaler.dll+`
 5. Download https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[*Ultimate ASI Loader x64*] and extract it to game folder, leave as default **`dinput8.dll`**
 6. Boot the game, press `Home` and enable DLAA/DLSS through the mod's overlay
 7. Use wanted upscaler through Opti's Overlay
 
 * https://github.com/user-attachments/assets/fbea815d-1dd0-4311-9aa8-004ff352b19f[Folder screenshot], https://github.com/user-attachments/assets/aed19ee2-4ca8-4a63-9c46-6f5c94188586[Game screenshot 1], https://github.com/user-attachments/assets/0604f795-35f4-4ce3-9203-32382f765506[Game screenshot 2]
+* If you intend on using https://www.nexusmods.com/sekiro/mods/6[*Sekiro Mod Engine*], rename the *Ultimate ASI Loader* from **`dinput8.dll`** to **`winmm.dll`**!
 
 ---
+* *METHOD 2 - loading ReShade through OptiScaler*
 
-* If you intend on using https://www.nexusmods.com/sekiro/mods/6[*Sekiro Mod Engine*], rename the *Ultimate ASI Loader* from **`dinput8.dll`** to **`winmm.dll`**!
+* Can be used if method 1 crashes, on e.g. *non-steam* versions.
+
+1. Extract **SekiroTSR** mod files into the root game folder (where sekiro.exe is located)
+2. Install **ReShade 6.3.3** or newer **with addon support**, which is required by the mod.
+3. **Rename** ReShade's `dxgi.dll` to **`ReShade64.dll`**
+4. Install **OptiScaler** as **`dxgi.dll`** or just rename `+OptiScaler.dll+`
+5. In `OptiScaler.ini`, set `LoadReshade=true`
+6. Boot the game, press `Home` and enable DLAA/DLSS through the mod's overlay
+7. Use wanted upscaler through Opti's Overlay
+* https://github.com/user-attachments/assets/7734584d-074d-4e58-a923-b67b07d2cb40[Folder screenshot]
+
 
 ---
 * For FPS Unlocker mod, use https://github.com/cathyjf/SekiroFpsUnlockDll[SekiroFpsUnlockDll]
