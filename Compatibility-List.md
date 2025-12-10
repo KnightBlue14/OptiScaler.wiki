@@ -9,7 +9,8 @@
 > If **AMD/Intel** and **DLSS inputs** aren't visible even after selecting **Yes** during Install, game requires adding [Fakenvapi](https://github.com/optiscaler/OptiScaler/wiki/Fakenvapi)
 
 > [!NOTE]
-> For compatibility of Nukem's dlssg-to-fsr3, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)
+> For compatibility of **Nukem's dlssg-to-fsr3**, check [this wiki](https://github.com/Nukem9/dlssg-to-fsr3/wiki)  
+> For **Luma UE**, check [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)
 
 > [!WARNING]
 > _Avoid using `: or ™` and similar in names for new game pages!_
@@ -47,7 +48,6 @@
 [Crysis 3 Remastered](Crysis-3-Remastered)  
 
 ## D
-[Darksiders III](Darksiders-3)  
 [Dead Island 2](Dead-Island-2)  
 [Dead Space (2023)](Dead-Space-Remake)  
 [Death Stranding Director's Cut](Death-Stranding-Director's-Cut)  
@@ -113,7 +113,8 @@
 
 ## L
 [Lies of P](Lies-of-P)  
-[Lords of the Fallen](Lords-of-the-Fallen)
+[Lords of the Fallen](Lords-of-the-Fallen)  
+[Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)  
 
 ## M
 [Mafia: The Old Country](Mafia-‐-The-Old-Country)  
@@ -152,7 +153,6 @@
 [Red Dead Redemption](Red-Dead-Redemption)  
 [Red Dead Redemption II](Red-Dead-Redemption-II)  
 [Redout 2](Redout-2)  
-[Remnant From the Ashes](Remnant-From-the-Ashes)  
 [Resident Evil 2](Resident-Evil-2)  
 [Resident Evil 3](Resident-Evil-3)  
 [Resident Evil 4 Remake](Resident-Evil-4-Remake)  
