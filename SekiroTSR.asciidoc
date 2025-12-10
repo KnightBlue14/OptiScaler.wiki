@@ -22,7 +22,7 @@
 |-
 
 |**Known Issues**
-|
+|-
 
 |**Notes**
 a|
