@@ -27,7 +27,6 @@
 |**Notes**
 a|
 * Requires **SekiroTSR mod** to get DLSS inputs which are required for OptiScaler to work _(tested with https://www.patreon.com/posts/sekirotsr-v1-1-0-126625276[1.1.0] version)_
-* Recommended to use **both TSR mod and OptiScaler** as **ASIs** with **Ultimate ASI Loader** for **best compatibility**
 
 ---
 * *METHOD 1 - using Ultimate ASI Loader*
