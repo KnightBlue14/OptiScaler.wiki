@@ -4,7 +4,7 @@
 |0.9-pre6
 
 |**Filename**
-| _Check below for methods_
+|_Check below for methods_
 
 |**OS**
 |Win 11 24H2
