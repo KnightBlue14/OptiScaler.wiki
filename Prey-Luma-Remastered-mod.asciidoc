@@ -1,16 +1,16 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre13
+|0.7.7-pre13, 0.9-pre6
 
 |**Filename**
-|`OptiScaler.asi` for best compatibility
+|_Check below for methods_
 
 |**OS**
 |Win 11 24H2
 
 |**GPU**
-|RX 6950XT
+|RX 6950XT, 9070XT
 
 |**Inputs**
 |DLSS from LR mod
@@ -19,16 +19,33 @@
 |-
 
 |**FG-Settings**
-|-
+|N/A
 
 |**Known Issues**
 |-
 
 |**Notes**
 a|
-* Requires https://www.nexusmods.com/prey2017/mods/149[**Prey Remastered - Luma mod**], which requires **ReShade with Add-on support** (read the mod's Readme for installation steps)  
-* Recommended to use Opti as `OptiScaler.asi` + ReShade as `ReShade.asi` (rename Reshade's `dxgi.dll` to `ReShade.asi`) + https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[Ultimate ASI Loader x64] (works as default `dinput8.dll`)
-* https://github.com/user-attachments/assets/8028c9cc-08a7-4a96-944b-4df91e75e61e[Folder screenshot], https://github.com/user-attachments/assets/c9e57f70-1d31-4b08-b185-e87c9e90a833[Game screenshot]
+* Requires https://www.nexusmods.com/prey2017/mods/149[**Prey Remastered - Luma mod**], which requires **ReShade with Add-on support** (_read the mod's Readme for installation steps_)  
+
+---
+
+* *METHOD 1 - using Ultimate ASI Loader*
+
+** Rename *ReShade's* `dxgi.dll` to `*ReShade.asi*`
+** Either install *OptiScaler* as `*OptiScaler.asi*` or manually rename `OptiScaler.dll` to `*OptiScaler.asi*`
+** Download https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases[Ultimate ASI Loader x64], extract its `*dinput8.dll*` to game folder
+** UASI Loader works fine as default `dinput8.dll`
+** _https://github.com/user-attachments/assets/8028c9cc-08a7-4a96-944b-4df91e75e61e[Folder screenshot], https://github.com/user-attachments/assets/c9e57f70-1d31-4b08-b185-e87c9e90a833[Game screenshot]_
+
+---
+
+* *METHOD 2 - loading Luma (ReShade) through OptiScaler*
+
+** Rename *ReShade's* `dxgi.dll` to `*ReShade64.dll*`
+** Either install *OptiScaler* as `*dxgi.dll*` or manually rename `OptiScaler.dll` to `*dxgi.dll*`
+** In `OptiScaler.ini`, set `*LoadReshade=true*`
+** _https://github.com/user-attachments/assets/7a9e1173-b769-4b99-9a36-787f8024a4d2[Folder structure] example_
 
 |**Reported By**
 |TheRazerMD
