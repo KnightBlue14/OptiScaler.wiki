@@ -61,8 +61,8 @@ a|
 
 ---
 
-* For FPS Unlocker mod, use https://github.com/cathyjf/SekiroFpsUnlockDll[SekiroFpsUnlockDll] - either as `d3d11.dll` or `dinput8.dll`, depending on used method from above
-* Readme and usage - https://github.com/cathyjf-forks/SekiroFpsUnlockAndMore/tree/bd80d2f1fc97be67611ccdc69b94ddc9fe618608?tab=readme-ov-file#usage[link]
+* For *FPS Unlocker mod*, use https://github.com/cathyjf/SekiroFpsUnlockDll[SekiroFpsUnlockDll] - either as `d3d11.dll` or `dinput8.dll`, depending on used method from above
+** Readme and usage - https://github.com/cathyjf-forks/SekiroFpsUnlockAndMore/tree/bd80d2f1fc97be67611ccdc69b94ddc9fe618608?tab=readme-ov-file#usage[link]
 ** Worked something like this - boot game with the mod, switch from Fullscreen to *Windowed*, set `<cbBorderless>true</cbBorderless>` in *SekiroFpsUnlockAndMore.xml*, boot the game again and hopefully working, although might require repeating the steps again (game likes kicking into Fullscreen)
 ** For *AMD*, might require enabling *Enhanced Sync* in Adrenaline Sekiro profile too
 
