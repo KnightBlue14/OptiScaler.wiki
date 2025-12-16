@@ -209,7 +209,8 @@
 
 ## W
 [Way of the Hunter](Way-of-the-Hunter)   
-[Wild Hearts](Wild-Hearts)   
+[Wild Hearts](Wild-Hearts)  
+[Witchfire](Witchfire)  
 [WUCHANG: Fallen Feathers](WUCHANG-Fallen-Feathers)   
 [Wuthering Waves](Wuthering-Waves)
 ## X
