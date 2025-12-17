@@ -1,0 +1,37 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre7
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, FSR 3.1, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+|-
+
+|**Notes**
+a|
+* _Below commands might be useful for other Nixxes games too_
+* *Reflex* can be unlocked with the following launch commands
+** `-unlockReflexOptions` or `-unlockreflexoptions`
+* *DLSS-FG* can be unlocked with the following launch commands
+** `-disallowDLSSGOffInMenu` or `-disallowdlssgoffinmenu`
+
+|**Reported By**
+|TheRazerMD
+|=== 
