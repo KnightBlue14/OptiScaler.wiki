@@ -82,6 +82,7 @@
 ## G
 [Ghostrunner](Ghostrunner)  
 [Ghostrunner 2](Ghostrunner-2)  
+[Ghost of Tsushima DIRECTOR'S CUT](Ghost-of-Tsushima-DIRECTORS-CUT)  
 [God of War (2018)](God-of-War-2018)  
 [God of War Ragnarok](God-of-War-Ragnarok)  
 [Gotham Knights](Gotham-Knights)   
