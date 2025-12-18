@@ -1,16 +1,16 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.9
+|0.7.9, 0.9-pre7
 
 |**Filename**
 |`dxgi.dll`
 
 |**OS**
-|-
+|Win 11 24H2
 
 |**GPU**
-|-
+|RX 9070XT
 
 |**Inputs**
 |DLSS, FSR3.1, XeSS
@@ -23,10 +23,14 @@
 
 |**Known Issues**
 a|
-* Nukem mod not feeling correctly paced - disable in-game Sharpness as it seems to be included in the HUDless
+* Nukems mod not feeling correctly paced - disable in-game Sharpness as it seems to be included in the HUDless
+* Game seems to force extra sharpness depending on the upscaler preset - DLAA/Native AA no sharpening, Quality and below are full of it
 
 |**Notes**
-|-
+a|
+* _Below commands might be useful for other Nixxes games too_
+* *Reflex* can be unlocked with the following launch commands
+** `-unlockReflexOptions` or `-unlockreflexoptions`
 
 |**Reported By**
 |-
