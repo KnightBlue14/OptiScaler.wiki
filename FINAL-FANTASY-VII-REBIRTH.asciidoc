@@ -19,7 +19,9 @@
 |-
 
 |**FG-Settings**
-|-
+a|
+* Nukems
+* DLSSG via SL -> FSR-FG or XeFG
 
 |**Known Issues**
 a|
