@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre7
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, XeSS, FSR3 (not supported)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* Using RT while Spoofing ON seems to cause crashes - set `Dxgi=false` in OptiScaler.ini
+
+|**Notes**
+a|
+* -
+
+|**Reported By**
+|-
+|=== 
