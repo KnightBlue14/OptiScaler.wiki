@@ -55,6 +55,7 @@
 [Directorate Novitiate](Directorate-Novitiate)   
 [DOOM Eternal](DOOM-Eternal)  
 [Doom The Dark Ages](Doom-The-Dark-Ages)  
+[Dragon Age The Veilguard](Dragon-Age-The-Veilguard)  
 [Dragon's Dogma 2](Dragons-Dogma-2)  
 [Dying Light 2](Dying-Light-2)  
 [Dying Light The Beast](Dying-Light-The-Beast)  
