@@ -36,7 +36,7 @@
 > <details>
 >  <summary><b>Click here for more info</b></summary>
 >  
-> * _**FSR 4.0.2 requires [Proton-EM 10.0-2D](https://github.com/Etaash-mathamsetty/Proton/releases/tag/EM-10.0-2D) or any other newer which supports FSR 4.0.2/FFX SDK 2.0.0 in order to work**_  
+> * _**FSR 4.0.3 requires [Proton GE 10-27](https://github.com/GloriousEggroll/proton-ge-custom/releases) or any other newer which contains latest VKD3D which added FSR 4.0.3/FFX SDK 2.1 support in order to work**_  
 > * FFX 2.0 SDK (which Opti 0.7.9+ uses) now comes with the `Upscaler dll` which also contains built-in FSR 4.0.2. To downgrade back to FSR 4.0.0, you'll also have to replace the AMD files with the old ones from FFX SDK 1.1.4/Opti 0.7.8, along with providing the `amdxcffx64.dll`. 
 >  
 > Setup guide is for Linux Proton with FSR4 
