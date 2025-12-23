@@ -46,6 +46,7 @@
 [Control Ultimate Edition](Control-Ultimate-Edition)  
 [Cronos: The New Dawn](Cronos-The-New-Dawn)  
 [Crysis 3 Remastered](Crysis-3-Remastered)  
+[Cyberpunk 2077](Cyberpunk-2077)  
 
 ## D
 [Dead Island 2](Dead-Island-2)  
