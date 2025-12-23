@@ -1,0 +1,35 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre7
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, FSR2.1 (not supported), FSR3, FSR3.1/4, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* *Avoid using DLSS inputs on AMD/Intel* - game tries to force Nvidia denoiser or whatever and causes artifacts
+** Recommended to use either *FSR3/4 or XeSS inputs*
+
+|**Notes**
+a|
+* AMD currently crashes on RT Reflections/PT - _**known driver issue**_
+
+|**Reported By**
+|-
+|=== 
