@@ -4,6 +4,7 @@
 * If another mod is already using `dxgi.dll` for example, you can try renaming Optiscaler to another name, like `winmm.dll`  
 * Depending on the game and mods in question, not all names will work  
 
+---
 
 ## General "plugins" folder method
 
@@ -15,6 +16,8 @@ If there is another mod (e.g. **Reshade** etc.) that uses the same filename (e.g
 
 ![plugins](https://github.com/optiscaler/OptiScaler/assets/35529761/c4bf2a85-107b-49ac-b002-59d00fd06982)
 
+---
+
 ## Reshade
 Another option for **Reshade** 
 
@@ -25,6 +28,18 @@ If it's working successfully, you should see the Reshade boot notification.
 
 ![reshade64](https://github.com/user-attachments/assets/3d21a36d-a86d-418d-9a03-1e8b53cb3f6c)
 
+---
+
+## Ultimate ASI Loader method
+
+**1.** Rename **Reshade dll** (usually `dxgi.dll`) to `Reshade.asi` and put it next to Optiscaler  
+**2.** Either install OptiScaler as `OptiScaler.asi` or manually rename OptiScaler.dll to `OptiScaler.asi`  
+**3.** Download [Ultimate ASI Loader x64](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases), extract its `dinput8.dll` to game folder  
+  * Depending on the game, `dinput8.dll` might not work, so try `winmm.dll` too
+
+![UASI](https://github.com/user-attachments/assets/220fea26-2fd2-4cae-8524-773de1304d8d)
+
+---
 
 ## SpecialK
 
