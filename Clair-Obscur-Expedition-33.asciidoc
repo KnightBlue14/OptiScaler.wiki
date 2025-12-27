@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.7-pre9_Daria, 0.9-pre5
+|0.9-pre5, pre7
 
 |**Filename**
 |`dxgi.dll`, `Optiscaler.asi`
@@ -10,36 +10,37 @@
 |Windows 11 24H2
 
 |**GPU**
-|Intel Arc 140V (MSI Claw 8), NVIDIA Geforce GTX 1660 Ti Mobile, 9070XT
+|Intel Arc 140V (MSI Claw 8), GTX 1660 Ti Mobile, 9070XT
 
 |**Inputs**
-|DLSS, XeSS
+|DLSS, XeSS, FSR3.1/4
 
 |**Settings**
 |
 
 |**FG-Settings**
 a|
-* +++<del>OptiFG / Hudfix 1 / Async on</del>+++ - *outdated since Game Update 1.4.0*
-* Now recommended to either use Nukems, DLSSG via SL -> FSR-FG/XeFG or just native XeFG
+* Either use Nukems, DLSSG via SL -> FSR-FG/XeFG or just native XeFG
 
 |**Known Issues**
 a|
-* **Ultra Quality** presets seem to have the most issues - flickering and increased crashing (*_especially with FSR4_*)
+* **Ultra Quality** preset seem to have the most issues - flickering and increased crashing (*_especially with FSR4_*)
 * *Flickering with FSR4* can be "fixed" with `FSR4 non-linear sRGB option` enabled (cutscenes affected) - seems to cause more ghosting in dark areas on the other hand - recommended to just use another preset or set a custom preset ratio
-* Game has custom post-processing shaders and does something weird with monitor resolutions - most likely the reason for flickering on certain presets 
+* *Game update 1.5 added FSR-FG and AL2*, but since devs locked features per vendor and added special checks, you have to *delete the 4 `libxell/libxess` DLLs that come with Opti* for FSR-FG and AL2 to properly show up after adding Opti  
 
 |**Notes**
 a|
 * *Game update 1.4.0 added DLSS-FG and XeFG, so OptiFG is no longer recommended/required*
-** To access native XeFG, you have to update the XeSS files to latest 2.1 SDK in `Engine/Plugins/Marketplace/XeSS/Binaries/ThirdParty/Win64` (OptiScaler ships XeSS 2.1+ already, but might require setting `+StreamlineSpoofing=false+` in OptiScaler.ini if you can't see XeFG in game settings)
+** +++<del>To access native XeFG, you have to update the XeSS files to latest 2.1 SDK in `Engine/Plugins/Marketplace/XeSS/Binaries/ThirdParty/Win64` (OptiScaler ships XeSS 2.1+ already, but might require setting `+StreamlineSpoofing=false+` in OptiScaler.ini if you can't see XeFG in game settings)</del>+++
+** *Game update 1.5 added FSR-FG and AL2*, but devs locked features per vendor, meaning you can't access native XeFG anymore on non-Intel
+
 
 ---
 
 * Having https://www.nexusmods.com/clairobscurexpedition33/mods/24[Lyall ClairObscurFix MOD] is essential for HudFix to disable forced post-process sharpening
-* XeSS inputs are not useable with OptiFG (no depth)
+* XeSS inputs are not useable with OptiFG (no depth, just like every other UE game)
 
 
 |**Reported By**
-|onehoon, Astolfo, merlinch
+|onehoon, Astolfo, merlinch, TheRazerMD
 |=== 
