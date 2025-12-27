@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre4, 0.9-pre5
+|0.9-pre5, pre7
 
 |**Filename**
 |`dxgi.dll`
@@ -20,7 +20,7 @@
 
 |**FG-Settings**
 a|
-* *OptiFG -> XeFG* + *HUDfix* active with limit 1 + *Resource Blocking* enabled (under Advanced OptiFG settings)
+* *OptiFG -> XeFG/FSR4-FG* + *HUDfix* active with limit 1 + *Resource Blocking* enabled (under Advanced OptiFG settings)
 ** OptiFG also requires default Gamma/Brightness
 * *FSR FG via Nukems*
 
