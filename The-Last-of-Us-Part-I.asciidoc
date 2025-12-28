@@ -24,6 +24,12 @@ a|
 
 |**Known Issues**
 a|
+
+* Game seems to feed low health effects to the HUDless which stops FSR-FG from generating frames
+** *FIX* - Go to `Options > Accessibility > Motion Sickness` and disable the full-screen effects.
+
+---
+
 * Due to the game's skill issue code, *using XeFG requires a bit of extra work*
 
 * **How to use XeFG properly**
@@ -31,6 +37,8 @@ a|
 ** Use *FSR 3.1 in game settings* (which you can convert to DLSS in Opti Overlay if Nvidia)
 ** Set *FG Source* to `FSR3.1 FG` and *FG Output* to `XeFG` in Opti Overlay, press *Save INI*
 ** **Enable Frame Generation in game settings** and **restart the game**
+
+---
 
 * Game's a bit busted, so it might crash when enabling FG in game settings, but should work fine on next boot
 * *Due to spaghetti code, game might send garbage HUDless initially* - can be verified with Show Detected UI option where Joel and co. will also be pink instead of just the HUD/UI
