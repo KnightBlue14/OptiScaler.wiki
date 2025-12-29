@@ -27,7 +27,7 @@ a|
 * **Ultra Quality** preset seem to have the most issues - flickering and increased crashing (*_especially with FSR4_*)
 * *Flickering with FSR4* can be "fixed" with `FSR4 non-linear sRGB option` enabled (cutscenes affected) - seems to cause more ghosting in dark areas on the other hand - recommended to just use another preset or set a custom preset ratio
 * *Game update 1.5 added FSR-FG and AL2*, but since devs locked features per vendor and added special checks, you have to *delete the 4 `libxell/libxess` DLLs that come with Opti* for FSR-FG and AL2 to properly show up after adding Opti  
-** _Updating the XeSS files in the Engine-Plugins subfolder should be avoided also as it hides FSR-FG/AL2 too_
+** _Updating the XeSS files in the `Engine-Plugins` subfolder should be avoided also as it hides FSR-FG/AL2 too_
 
 |**Notes**
 a|
