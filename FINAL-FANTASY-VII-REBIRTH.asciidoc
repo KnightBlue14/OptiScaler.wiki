@@ -25,7 +25,6 @@ a|
 
 |**Known Issues**
 a|
-* +++<s>HUDfix doesn't work properly, so OptiFG -> FSR FG can't work without HUD ghosting or it just duplicates frames</s>+++ - *now irrelevant, check Notes*
 * Using `Output Scaling` (with DLSS) might cause graphical corruption after cutscenes
 * Spoofing to Nvidia may cause increased stutters or even crashes - use https://github.com/optiscaler/OptiPatcher[OptiPatcher] to unlock DLSS without spoofing
 
@@ -36,7 +35,7 @@ a|
 
 ---
 
-* OptiFG (Upscaler) -> XeFG should work more or less well if you want FG (XeFG interpolates HUD, but won't be perfect)
+* +++<s>OptiFG (Upscaler) -> XeFG should work more or less well if you want FG (XeFG interpolates HUD, but won't be perfect)</s>+++ - *now irrelevant*
 * GPUs without DirectX 12 Ultimate support should set `D3DFeatureLevel=true` in `OptiScaler.ini` - **only works for GTX 1600 series**, GTX 1000 series are not supported at all
 
 |**Reported By**
