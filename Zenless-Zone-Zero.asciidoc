@@ -1,33 +1,36 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre7
+| 0.9-pre7
 
 |**Filename**
-|`d3d12.dll` only
+| `d3d12.dll` only
 
 |**OS**
-|
+| Win 11 24H2
 
 |**GPU**
-|
+| RX 9070 XT, RTX 4070S
 
 |**Inputs**
-|
+| DLSS
 
 |**Settings**
-|
+| -
 
 |**FG-Settings**
-|
+| OptiFG -> XeFG, OptiFG -> FSR-FG
 
 |**Known Issues**
 a|
-* OptiScaler needs to be used as **`d3d12.dll`**, otherwise it's blocked!
+* *Hard-coded* upscale ratio of 1.4, regardless of preset.
+* When using FSR4, enable `non-linear sRGB` to fix *flickering*.
 
 |**Notes**
-|
+a|
+* Only *unblocked* file name for OptiScaler is `d3d12.dll`.
+* Launch in *DX12* mode with the `-use-d3d12` launch argument to use DLSS.
 
 |**Reported By**
-|TheRazerMD
+|onehoon, Saenu, PeterPaaaaarker
 |=== 
