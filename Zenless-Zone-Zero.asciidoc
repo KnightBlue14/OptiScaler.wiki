@@ -1,0 +1,33 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre7
+
+|**Filename**
+|`d3d12.dll` only
+
+|**OS**
+|
+
+|**GPU**
+|
+
+|**Inputs**
+|
+
+|**Settings**
+|
+
+|**FG-Settings**
+|
+
+|**Known Issues**
+a|
+* OptiScaler needs to be used as **`d3d12.dll`**, otherwise it's blocked!
+
+|**Notes**
+|
+
+|**Reported By**
+|TheRazerMD
+|=== 
