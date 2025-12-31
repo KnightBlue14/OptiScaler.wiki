@@ -181,6 +181,7 @@
 [Spirit of the North 2](Spirit-of-the-North-2)  
 [S.T.A.L.K.E.R. 2: Heart of Chornobyl](S.T.A.L.K.E.R.-2-Heart-of-Chornobyl)   
 [STALKER "Enhanced" Editions](STALKER-Enhanced-Editions)  
+[Starfield](Starfield)  
 [STAR WARS Jedi Fallen Order](STAR-WARS-Jedi-Fallen-Order)  
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
