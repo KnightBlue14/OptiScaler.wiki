@@ -24,12 +24,12 @@
 |**Known Issues**
 a|
 * *Hard-coded* upscale ratio of 1.4, regardless of preset.
-* When using FSR4, enable `non-linear sRGB` to fix *flickering*.
+* When using FSR4, enable `non-linear sRGB` to fix the *black screen output*.
 
 |**Notes**
 a|
-* Only *unblocked* file name for OptiScaler is `d3d12.dll`.
-* Launch in *DX12* mode with the `-use-d3d12` launch argument to use DLSS.
+* Only *unblocked* filename for OptiScaler is `d3d12.dll`.
+* Launch in *DX12* mode with the `-use-d3d12` launch argument to use *DLSS* input.
 
 |**Reported By**
 |onehoon, Saenu, PeterPaaaaarker
