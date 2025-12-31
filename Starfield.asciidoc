@@ -1,0 +1,40 @@
+[cols="1,1"]
+|===
+|**Version**
+|0.9-pre7, pre8
+
+|**Filename**
+|`dxgi.dll`
+
+|**OS**
+|Win 11 24H2
+
+|**GPU**
+|RX 9070XT
+
+|**Inputs**
+|DLSS, XeSS, FSR3 (not supported)
+
+|**Settings**
+|-
+
+|**FG-Settings**
+a|
+* DLSSG via SL -> XeFG/FSR4-FG
+* Nukems
+
+* DLSSG via SL -> FSR3.1-FG requires enabled `Set Depth as ValidNow` and `Set Velocity as ValidNow` to avoid visual artifacts
+** XeFG and FSR4-FG seem to work fine without it
+
+|**Known Issues**
+a|
+* FSR3 inputs don't work and end up crashing - use either DLSS or XeSS instead
+* FSR3.1-FG Output requires above mentioned commands
+
+|**Notes**
+a|
+* -
+
+|**Reported By**
+|Nitec, TheRazerMD
+|=== 
