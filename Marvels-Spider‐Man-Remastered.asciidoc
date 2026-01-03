@@ -1,33 +1,34 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.9-pre4
+| 0.9-pre4
 
 |**Filename**
-|`dxgi.dll`
+| `dxgi.dll`
 
 |**OS**
-|-
+| Win 11 25H2
 
 |**GPU**
-|-
+| RX 6700 XT, RX 6650 XT
 
 |**Inputs**
-|DLSS, FSR 3.1, XeSS
+| DLSS, FSR3.1, XeSS
 
 |**Settings**
 |-
 
 |**FG-Settings**
-|-
-
+a|
+. DLSSG via Streamline -> XeFG
+. DLSSG via Streamline -> FSR FG
+. FSR 3.1 FG -> XeFG (spoofing off)
 |**Known Issues**
 a|
-* Spoofing + RT combo seems to crash - avoid using RT when spoofing or disable spoofing
-
+* For AMD/Intel cards, spoofing with *ray tracing* enabled *crashes* the game at startup. Disable spoofing by setting `dxgi=false` at `OptiScaler.ini` and use *FSR 3.1 FG* as input.
 |**Notes**
-|-
+a|-
 
 |**Reported By**
-|Bayu
+| Bayu, Keu
 |=== 
