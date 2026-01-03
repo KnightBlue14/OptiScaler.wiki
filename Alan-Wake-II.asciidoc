@@ -27,10 +27,10 @@ a|
   ** Setting `DisableOverlays=true` at `OptiScaler.ini`
 +
 or
-  ** Renaming these two files located at `C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\Overlay` to any other name:
+  ** Renaming these two files located at `C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\Overlay` to any other name: +
 `EOSOverlayRenderer-Win64-Shipping.exe` +
-`EOSOverlayRenderer-Win32-Shipping.exe`
-* To reduce ghosting, you need to disable *lens distortion* in the game's configuration file located at `%LOCALAPPDATA%\Remedy\AlanWake2\renderer.ini` by setting the following `"m_bLensDistortion": false,`
+`EOSOverlayRenderer-Win32-Shipping.exe` +
+* To reduce *ghosting*, you need to disable *lens distortion* in the game's configuration file located at `%LOCALAPPDATA%\Remedy\AlanWake2\renderer.ini` by setting the following `"m_bLensDistortion": false,`
 
 |**Notes**
 a|
