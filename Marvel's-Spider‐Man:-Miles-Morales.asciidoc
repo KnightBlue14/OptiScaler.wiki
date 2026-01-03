@@ -1,0 +1,34 @@
+[cols="1,1"]
+|===
+|**Version**
+| 0.9-pre8
+
+|**Filename**
+| `dxgi.dll`
+
+|**OS**
+| Win 11 25H2
+
+|**GPU**
+| RX 6700 XT, RTX 5060 TI
+
+|**Inputs**
+| DLSS, FSR3.1, XeSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+a|
+. DLSSG via Streamline -> XeFG
+. DLSSG via Streamline -> FSR FG
+. FSR 3.1 FG -> XeFG (spoofing off)
+|**Known Issues**
+a|
+* For AMD/Intel cards, spoofing with *ray tracing* enabled *crashes* the game at startup. Disable spoofing by setting `dxgi=false` at `OptiScaler.ini` and use *FSR 3.1 FG* as input.
+|**Notes**
+a|-
+
+|**Reported By**
+| Bayu, Keu
+|=== 
