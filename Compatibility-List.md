@@ -96,7 +96,7 @@
 
 ## H
 [Hell is Us](Hell-is-Us)  
-[Hellblade: Senua's Sacrifice](Hellblade-Senua's-Sacrifice)  
+[Hellblade: Senua's Sacrifice](Hellblade-Senuas-Sacrifice)  
 [High on Life](High-on-Life)  
 [HITMAN 3/World of Assassination](HITMAN-3-World-of-Assassination)  
 [Hogwarts Legacy](Hogwarts-Legacy)  
@@ -120,10 +120,11 @@
 [Luma Unreal Engine - Luma UE](Luma-Unreal-Engine-Luma-UE)  
 
 ## M
-[Mafia: The Old Country](Mafia-‐-The-Old-Country)  
-[Marvel's Midnight Suns](Marvel's-Midnight-Suns)  
-[Marvel's Spider‐Man: Miles Morales](Marvel's-Spider‐Man-Miles-Morales)  
-[Marvel’s Spider-Man Remastered](Marvel's-Spider‐Man-Remastered)  
+[Mafia: The Old Country](Mafia-The-Old-Country)  
+[Marvel's Midnight Suns](Marvels-Midnight-Suns)  
+[Marvel's Spider‐Man: Miles Morales](Marvels-Spider‐Man-Miles-Morales)  
+[Marvel’s Spider-Man Remastered](Marvels-Spider‐Man-Remastered)  
+[Marvel's Spider‐Man 2](Marvels-Spider‐Man-2)  
 [Metal Gear Solid Δ: Snake Eater](Metal-Gear-Solid-Δ-Snake-Eater)  
 [Metro Exodus Enhanced Edition](Metro-Exodus-Enhanced-Edition)  
 [Microsoft Flight Simulator 2020](Microsoft-Flight-Simulator-2020)   
