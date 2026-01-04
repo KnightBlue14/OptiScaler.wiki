@@ -17,8 +17,8 @@
 
 |**Settings**
 a|
-* `Dxgi = false` for Intel/AMD: Spoofing unnecessary. 
-** DLSSG is unlocked without spoofing.
+* `Dxgi = false` for Intel/AMD as Spoofing is unnecessary. 
+** DLSSG is unlocked without Dxgi spoofing.
 ** DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
 
 |**FG-Settings**
