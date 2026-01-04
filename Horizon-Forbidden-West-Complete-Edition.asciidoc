@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|0.7.9, 0.9-pre7
+|0.9-pre7
 
 |**Filename**
 |`dxgi.dll`
@@ -16,7 +16,11 @@
 |DLSS, FSR3.1, XeSS
 
 |**Settings**
-|-
+a|
+* `Dxgi = false` for Intel/AMD as Spoofing is unnecessary 
+** DLSS-FG is unlocked already without Dxgi spoofing
+** DLSS is locked without spoofing, but FSR/XeSS upscaling inputs work just fine, use them instead.
+
 
 |**FG-Settings**
 |-
@@ -33,5 +37,5 @@ a|
 ** `-unlockReflexOptions` or `-unlockreflexoptions`
 
 |**Reported By**
-|-
+|TheRazerMD
 |=== 
