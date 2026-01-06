@@ -1,7 +1,7 @@
 [cols="1,1"]
 |===
 |**Version**
-|OptiScaler v0.7.7-pre9 (Daria)
+|0.9-pre8
 
 |**Filename**
 |`dxgi.dll`
@@ -16,20 +16,23 @@
 |FSR2
 
 |**Settings**
-|`Dxgi=false`
+|`Dxgi=false` for AMD/Intel _(Opti already autoapplies in 0.9 builds)_
 
 |**FG-Settings**
-|-
+a|
+* OptiFG (Upscaler) -> FSR-FG/XeFG + HUDfix limit 1
 
 |**Known Issues**
 a|
 * **Nvidia users need to add DLSS dll** since no nvngx_dlss.dll in the game -> simply download the file ( for example with DLSS Swapper / or copy it from the folder of any game that has DLSS ) and paste it next to Optiscaler
-* Autoswitching to DLSS on Nvidia causes a crash since no DLSS dll
+** Autoswitching to DLSS on Nvidia causes a crash since no DLSS dll
+* *Forcing 1.0 ratio for DLAA/Native AA disables the upscaler*
+** Use ratio `1.01` atleast, but since the game accepts ratio overrides realtime, try 1.1 first then add the 0 for 1.01
 
 |**Notes**
 a|
 * AMD/Intel users, select **No** when asked about DLSS inputs
-* During installation, selecting DLSS instead of FSR as inputs will break Screen Space Reflections from the middle of the screen. No issues playing online on Epic Games Store.
+
 
 |**Reported By**
 |Matze4100, Harbi117
