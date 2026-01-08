@@ -187,6 +187,7 @@
 [STAR WARS Jedi Fallen Order](STAR-WARS-Jedi-Fallen-Order)  
 [STAR WARS Jedi Survivor](STAR-WARS-Jedi-Survivor)  
 [Star Wars Outlaws](Star-Wars-Outlaws)  
+[Steelrising] (Steelrising)
 [Stellar Blade](Stellar-Blade)  
 [Still Wakes the Deep](Still-Wakes-the-Deep)   
 [Suicide Squad: Kill The Justice League](Suicide-Squad-Kill-The-Justice-League)  
