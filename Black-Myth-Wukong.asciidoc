@@ -34,6 +34,7 @@ a|
 |**Notes**
 a|* The game contains the FSR3.1 .dll, but only uses it for the FSR4 driver upgrade. FSR3.1 itself is not available to be used as an input for cards that don't support FSR4.
 * XeSS input only works for XeSS output or FSR4 output.
+* Spoofing on Linux may require changes in `dxvk.conf` for whatever reason - https://github.com/optiscaler/OptiScaler/blob/master/Spoofing.md#linux[link]
 
 |**Reported By**
 |san9
