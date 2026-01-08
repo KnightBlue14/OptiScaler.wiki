@@ -1,0 +1,38 @@
+#### Entry document format is **`AsciiDoc`**
+
+```
+[cols="1,1"]
+|===
+|**Version**
+|- 0.7.9
+
+|**Filename**
+|- dxgi.dll
+
+|**OS**
+|- Linux 6.18.3-201 / Nobara 43 w/ Proton-GE
+
+|**GPU**
+|- AMD RX 9070 XT
+
+|**Inputs**
+|- DLSS
+
+|**Settings**
+|-
+
+|**FG-Settings**
+|-
+
+|**Known Issues**
+a|
+* -
+
+|**Notes**
+a|
+* - Needed to install fakenvapi manually
+
+|**Reported By**
+|- KnightBlue14
+|=== 
+```
